@@ -1,6 +1,6 @@
 {
  "france": {
-  "count": 38,
+  "count": 40,
   "sample_fields": {
    "channel": [
     {
@@ -26,10 +26,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/france/ShampaininviteSTITCH281126(320).mp3"
+  "sample_url": "https://replay.rinse.fm/france/DubquakeWeekenderExcursion291126(VBR).mp3"
  },
  "kool": {
-  "count": 25,
+  "count": 19,
   "sample_fields": {
    "channel": [
     {
@@ -58,7 +58,7 @@
   "sample_url": "https://replay.rinse.fm/kool/RompasReggaeShack271126.mp3"
  },
  "swu": {
-  "count": 85,
+  "count": 88,
   "sample_fields": {
    "channel": [
     {
@@ -84,10 +84,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/swu/BenDaley271126.mp3"
+  "sample_url": "https://replay.rinse.fm/swu/ASagittariun171126.mp3"
  },
  "uk": {
-  "count": 33,
+  "count": 35,
   "sample_fields": {
    "channel": [
     {
@@ -113,6 +113,6 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/uk/SteelCityDanceDiscsTX191126.mp3"
+  "sample_url": "https://replay.rinse.fm/uk/Cinthie211126.mp3"
  }
 }

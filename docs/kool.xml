@@ -112,6 +112,16 @@
 <itunes:image href="https://image.rinse.fm/_/image0_2026-11-25-161657_emjh.png?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 <item>
+<title>DJ Brockie - 25/11/2026 - 17:00</title>
+<description>Kool FM, broadcast 25 Nov 2026 17:00</description>
+<enclosure url="https://replay.rinse.fm/kool/DJbrockie251126.mp3" length="287874367" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-287874367</guid>
+<pubDate>Wed, 25 Nov 2026 17:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/image0_2026-11-25-161657_emjh.png?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>L-Side - 24/11/2026 - 21:00</title>
 <description>Kool FM, broadcast 24 Nov 2026 21:00. Drum &amp; Bass, Jungle, Rollers</description>
 <enclosure url="https://replay.rinse.fm/kool/L-Side241126.mp3" length="288083326" type="audio/mpeg"/>
@@ -2999,16 +3009,6 @@
 <itunes:author>Kool FM</itunes:author>
 <itunes:duration>7200</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/DJ-Brockie-March-2023.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>blkout. - 08/09/2026 - 23:00</title>
-<description>Kool FM, broadcast 08 Sep 2026 23:00. Drum &amp; Bass, Jump Up, Dancefloor</description>
-<enclosure url="https://replay.rinse.fm/kool/blkout080926mp3.mp3" length="288426195" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288426195</guid>
-<pubDate>Tue, 08 Sep 2026 23:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/dnb-down-under-august-ft-jack-bussit-Daniel-Raschilla.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

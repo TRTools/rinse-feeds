@@ -95,6 +95,41 @@
   "size": 101919729,
   "title": "2much - 03/09/2026 - 20:00"
  },
+ "https://replay.rinse.fm/france/8BallRadioTakeovermausamB2BKYXM291126(320).mp3": {
+  "channel": "france",
+  "date": "2026-11-29T18:00:00+00:00",
+  "genres": [
+   "Bass",
+   "Broken Beat",
+   "Electro"
+  ],
+  "image": "https://image.rinse.fm/_/KYXM-_-mausam-Nov-26-8ball-Community.jpg",
+  "minutes": 60,
+  "size": 139739222,
+  "title": "8 Ball Radio - 29/11/2026 - 18:00"
+ },
+ "https://replay.rinse.fm/france/8BallRadioTakeovero.negativeJohnJohnson29112026(320).mp3": {
+  "channel": "france",
+  "date": "2026-11-29T19:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/8-Ball-Radio-Takeover-o.negative-John-Johnson-29112026.00_02_05_14.Still001.jpg",
+  "minutes": 60,
+  "size": 145232376,
+  "title": "8 Ball Radio - 29/11/2026 - 19:00"
+ },
+ "https://replay.rinse.fm/france/8BallRadioTakevoerTormentaB2Bbbyboi291126(320).mp3": {
+  "channel": "france",
+  "date": "2026-11-29T17:00:00+00:00",
+  "genres": [
+   "Experiental",
+   "Dance",
+   "Multigenre"
+  ],
+  "image": "https://image.rinse.fm/_/8-Ball-Radio-Takevoer-Tormenta-B2B-_bbyboi-291126.00_18_11_09.Still001.jpg",
+  "minutes": 60,
+  "size": 144642366,
+  "title": "8 Ball Radio - 29/11/2026 - 17:00"
+ },
  "https://replay.rinse.fm/france/ADRIXXXinviteTUKS211026(320).mp3": {
   "channel": "france",
   "date": "2026-10-21T16:00:00+01:00",
@@ -1691,6 +1726,18 @@
   "minutes": 60,
   "size": null,
   "title": "Dubquake Records - 25/10/2026 - 16:00"
+ },
+ "https://replay.rinse.fm/france/DubquakeWeekenderExcursion291126(VBR).mp3": {
+  "channel": "france",
+  "date": "2026-11-29T20:00:00+00:00",
+  "genres": [
+   "Dub",
+   "Reggae"
+  ],
+  "image": "https://image.rinse.fm/_/Dubquake-Records-Show_Novembre-2026-Zach-ODwyer.jpg",
+  "minutes": 60,
+  "size": 106227848,
+  "title": "Dubquake Records - 29/11/2026 - 20:00"
  },
  "https://replay.rinse.fm/france/ELECTRAFRIQUEinviteHARUNA130926(VBR).mp3": {
   "channel": "france",
@@ -5278,6 +5325,19 @@
   "size": 144850205,
   "title": "Ouanounou - 25/09/2026 - 14:00"
  },
+ "https://replay.rinse.fm/france/PACHANODATE(320).mp3": {
+  "channel": "france",
+  "date": "2026-11-29T15:00:00+00:00",
+  "genres": [
+   "Latin",
+   "Electronic",
+   "Dub"
+  ],
+  "image": "https://image.rinse.fm/_/Pacha-DJ-Novembre-2026-Pacha.jpg",
+  "minutes": 60,
+  "size": 144881018,
+  "title": "Rinse France Guest Show - 29/11/2026 - 15:00"
+ },
  "https://replay.rinse.fm/france/PALOMACOLOMBE081126(VBR).mp3": {
   "channel": "france",
   "date": "2026-11-08T17:00:00+00:00",
@@ -7369,6 +7429,19 @@
   "minutes": 60,
   "size": 124953029,
   "title": "Vanille - 05/09/2026 - 19:00"
+ },
+ "https://replay.rinse.fm/france/VieGarantie191126(VBR).mp3": {
+  "channel": "france",
+  "date": "2026-11-29T16:00:00+00:00",
+  "genres": [
+   "Electronic",
+   "Podcast",
+   "electronical"
+  ],
+  "image": "https://image.rinse.fm/_/IMG_3499-Vie-Garantie.jpeg",
+  "minutes": 60,
+  "size": 145565899,
+  "title": "Vie Garantie - 29/11/2026 - 16:00"
  },
  "https://replay.rinse.fm/france/VieGarantie230726(VBR).mp3": {
   "channel": "france",
@@ -10761,6 +10834,15 @@
   "minutes": 60,
   "size": 144559415,
   "title": "DJ Uno - 13/09/2026 - 22:00"
+ },
+ "https://replay.rinse.fm/kool/DJbrockie251126.mp3": {
+  "channel": "kool",
+  "date": "2026-11-25T17:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/image0_2026-11-25-161657_emjh.png",
+  "minutes": 120,
+  "size": 287874367,
+  "title": "DJ Brockie - 25/11/2026 - 17:00"
  },
  "https://replay.rinse.fm/kool/DRAII290926.mp3": {
   "channel": "kool",
@@ -23906,7 +23988,7 @@
    "Jungle",
    "Jump Up"
   ],
-  "image": "https://image.rinse.fm/_/Nicky-Blackmarket-2021-by-Chelone-Wolf_web-fb_007-Nicholas-Andersson-gylden.jpg",
+  "image": "https://image.rinse.fm/_/Nicky-Blackmarket-2021-by-Chelone-Wolf_web-fb_008-Nicholas-Andersson-gylden_2026-11-04-150813_cbdq.jpg",
   "minutes": 120,
   "size": 288010164,
   "title": "Nicky Blackmarket - 06/11/2026 - 14:00"
@@ -33708,7 +33790,7 @@
   "channel": "uk",
   "date": "2026-11-10T18:00:00+00:00",
   "genres": [],
-  "image": "https://image.rinse.fm/_/G33-August-2026_2026-08-16-142816_chpq.jpeg",
+  "image": "https://image.rinse.fm/_/G33-with-Duppy-Manga-Saint-Hilare-Razor-Website-Photo.png",
   "minutes": 60,
   "size": 144214594,
   "title": "G33 - 10/11/2026 - 18:00"
