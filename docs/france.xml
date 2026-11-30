@@ -12,6 +12,55 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/france.jpg?v=423662cb</url><title>Rinse France</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/france.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Catartsis - 30/11/2026 - 20:00</title>
+<description>Rinse France, broadcast 30 Nov 2026 20:00. Bass, Broken Beat, Techno</description>
+<enclosure url="https://replay.rinse.fm/france/Catartsis30112026(320).mp3" length="135854984" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-135854984</guid>
+<pubDate>Mon, 30 Nov 2026 20:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/rinse-demo-artwork-Mathieu-Bonnafous.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Rinse France Guest Show - 30/11/2026 - 18:00</title>
+<description>Rinse France, broadcast 30 Nov 2026 18:00. House, Breakbeat, Techno</description>
+<enclosure url="https://replay.rinse.fm/france/Azo30112026(320).mp3" length="142104570" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-142104570</guid>
+<pubDate>Mon, 30 Nov 2026 18:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Azo-by-Alexia-Chaudoir-24-Azo.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Rinse France Guest Show - 30/11/2026 - 17:00</title>
+<description>Rinse France, broadcast 30 Nov 2026 17:00. Electro, Techno, House</description>
+<enclosure url="https://replay.rinse.fm/france/SexFactory301126(320).mp3" length="138011268" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-138011268</guid>
+<pubDate>Mon, 30 Nov 2026 17:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/SexFactory112026-Aminata-Keita.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Divin0 - 30/11/2026 - 16:00</title>
+<description>Rinse France, broadcast 30 Nov 2026 16:00</description>
+<enclosure url="https://replay.rinse.fm/france/Divin0-301126(320).mp3" length="141868525" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-141868525</guid>
+<pubDate>Mon, 30 Nov 2026 16:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+</item>
+<item>
+<title>Maxye - 30/11/2026 - 14:00</title>
+<description>Rinse France, broadcast 30 Nov 2026 14:00</description>
+<enclosure url="https://replay.rinse.fm/france/swellcompilationtakeover301126(320).mp3" length="285747027" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-285747027</guid>
+<pubDate>Mon, 30 Nov 2026 14:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/BOX_MAXYE040622.png?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>Dubquake Records - 29/11/2026 - 20:00</title>
 <description>Rinse France, broadcast 29 Nov 2026 20:00. Dub, Reggae</description>
 <enclosure url="https://replay.rinse.fm/france/DubquakeWeekenderExcursion291126(VBR).mp3" length="106227848" type="audio/mpeg"/>
@@ -23,13 +72,13 @@
 </item>
 <item>
 <title>8 Ball Radio - 29/11/2026 - 19:00</title>
-<description>Rinse France, broadcast 29 Nov 2026 19:00</description>
+<description>Rinse France, broadcast 29 Nov 2026 19:00. Electronic, Experimental, Breakbeat</description>
 <enclosure url="https://replay.rinse.fm/france/8BallRadioTakeovero.negativeJohnJohnson29112026(320).mp3" length="145232376" type="audio/mpeg"/>
 <guid isPermaLink="false">rinse-size-145232376</guid>
 <pubDate>Sun, 29 Nov 2026 19:00:00 +0000</pubDate>
 <itunes:author>Rinse France</itunes:author>
 <itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/8-Ball-Radio-Takeover-o.negative-John-Johnson-29112026.00_02_05_14.Still001.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+<itunes:image href="https://image.rinse.fm/_/John-Johnson-o.negative-nov-2026-John-Anders-Johnson.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 <item>
 <title>8 Ball Radio - 29/11/2026 - 18:00</title>
@@ -2955,56 +3004,6 @@
 <itunes:author>Rinse France</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/PRESS-1-Rou-lita.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Scarlett - 24/09/2026 - 18:00</title>
-<description>Rinse France, broadcast 24 Sep 2026 18:00. Bass, Multigenre, Dance</description>
-<enclosure url="https://replay.rinse.fm/france/ScarlettSuperspeed240926(VBR).mp3" length="130887037" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-130887037</guid>
-<pubDate>Thu, 24 Sep 2026 18:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/WhatsApp-Image-2026-09-24-at-04.01.23-He%CC%81la-Savonniere.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Naomi - 24/09/2026 - 16:00</title>
-<description>Rinse France, broadcast 24 Sep 2026 16:00. Dancehall, Reggaeton, Bass</description>
-<enclosure url="https://replay.rinse.fm/france/Naomib2bSaari240926(VBR).mp3" length="136028781" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-136028781</guid>
-<pubDate>Thu, 24 Sep 2026 16:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Naomi-Septembre-2026.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Vie Garantie - 27/09/2026 - 14:00</title>
-<description>Rinse France, broadcast 24 Sep 2026 14:00. Multigenre</description>
-<enclosure url="https://replay.rinse.fm/france/V2TONAK.fmMusicForTheSoul21240926(320).mp3" length="272131766" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-272131766</guid>
-<pubDate>Thu, 24 Sep 2026 14:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Cover-Rinse-1_1-Septembre.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>De Grandi - 23/09/2026 - 20:00</title>
-<description>Rinse France, broadcast 23 Sep 2026 20:00. Techno, Bass, Experimental</description>
-<enclosure url="https://replay.rinse.fm/france/DeGrandi230926(VBR).mp3" length="145835170" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-145835170</guid>
-<pubDate>Wed, 23 Sep 2026 20:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/IMG_5569-Nicolas-De-Grandi.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Feadz - 23/09/2026 - 18:00</title>
-<description>Rinse France, broadcast 23 Sep 2026 18:00. Hiphop, Electronic, Experimental</description>
-<enclosure url="https://replay.rinse.fm/france/FEADZBellevilleMix230926(VBR).mp3" length="142230395" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-142230395</guid>
-<pubDate>Wed, 23 Sep 2026 18:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/FEADZ-RINSE-SEPT23-FEADZ.png?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

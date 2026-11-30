@@ -12,6 +12,26 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/swu.jpg?v=349c5b9a</url><title>SWU FM</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/swu.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Mike Shawe - 30/11/2026 - 13:00</title>
+<description>SWU FM, broadcast 30 Nov 2026 13:00</description>
+<enclosure url="https://replay.rinse.fm/swu/FeelTheReal101023.mp3" length="287830243" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-287830243</guid>
+<pubDate>Mon, 30 Nov 2026 13:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Mike-Shaw_OCT_2023_2026-11-28-133108_uaki.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Mike Shawe - 30/11/2026 - 10:00</title>
+<description>SWU FM, broadcast 30 Nov 2026 10:00</description>
+<enclosure url="https://replay.rinse.fm/swu/MikeShawe301126.mp3" length="431966113" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-431966113</guid>
+<pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>10800</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Mike-Shawe-1_2026-11-23-130222_zbqk.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>No Nation - 27/11/2026 - 16:00</title>
 <description>SWU FM, broadcast 27 Nov 2026 16:00. Jungle, Hip-Hop, Ambient</description>
 <enclosure url="https://replay.rinse.fm/swu/NoNationFIX271126.mp3" length="288010148" type="audio/mpeg"/>
@@ -2990,26 +3010,6 @@
 <itunes:author>SWU FM</itunes:author>
 <itunes:duration>7200</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/Rea_August_2026.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Aæe - 10/09/2026 - 18:00</title>
-<description>SWU FM, broadcast 27 Aug 2026 18:00. Bass, Dance, Latin</description>
-<enclosure url="https://replay.rinse.fm/swu/AAEE270826.mp3" length="144015000" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-144015000</guid>
-<pubDate>Thu, 27 Aug 2026 18:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/A%C3%86E_August_2026.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Belters - 27/08/2026 - 16:00</title>
-<description>SWU FM, broadcast 27 Aug 2026 16:00. Garage, Talk</description>
-<enclosure url="https://replay.rinse.fm/swu/Belters270826.mp3" length="286693379" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-286693379</guid>
-<pubDate>Thu, 27 Aug 2026 16:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Belters-August-2026-Miles-Arnold.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

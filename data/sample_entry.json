@@ -1,218 +1,136 @@
 {
  "entry": {
   "__typename": "episode_episode_Entry",
-  "artistTitle": null,
+  "artistTitle": "Sex Factory",
   "channel": [
    {
     "__typename": "channel_channel_Entry",
     "channelColour": [
      {
       "__typename": "colour_Entry",
-      "id": "1331125",
-      "slug": "swu-purple",
-      "title": "SWU Purple"
+      "id": "95203",
+      "slug": "rinse-steel",
+      "title": "Rinse Steel"
      }
     ],
-    "channelLaunchDateTime": "2023-09-09T11:00:00+00:00",
+    "channelLaunchDateTime": null,
     "channelPagePreviewDateTime": null,
-    "defaultTimezoneOffset": "Europe/London",
-    "extract": null,
-    "id": "1016220",
+    "defaultTimezoneOffset": "Europe/Paris",
+    "extract": "France Extract",
+    "id": "32",
     "isPermanentChannel": true,
-    "lft": 12,
-    "slug": "swu",
-    "streamerMountPoint": "https://admin.stream.rinse.fm/proxy/swu/stream",
-    "title": "SWU FM"
+    "lft": 4,
+    "slug": "france",
+    "streamerMountPoint": "https://radio10.pro-fhi.net/flux-trmqtiat/stream",
+    "title": "France"
    }
   ],
   "displayTitle": null,
-  "episodeDate": "2026-11-29T00:00:00+00:00",
-  "episodeLength": 120,
-  "episodeTime": "2026-11-29T23:00:00+00:00",
+  "episodeDate": "2026-11-30T00:00:00+00:00",
+  "episodeLength": 60,
+  "episodeTime": "2026-11-30T17:00:00+00:00",
   "extract": null,
-  "featuredImage": [],
-  "fileUrl": "https://replay.rinse.fm/swu/ASagittariun171126.mp3",
-  "genreTag": [],
-  "id": "2327476",
-  "isRebroadcast": true,
-  "originalEpisode": [
+  "featuredImage": [
    {
-    "__typename": "episode_episode_Entry",
-    "artistTitle": null,
-    "channel": [
-     {
-      "__typename": "channel_channel_Entry",
-      "channelColour": [
-       {
-        "__typename": "colour_Entry",
-        "id": "1331125",
-        "slug": "swu-purple",
-        "title": "SWU Purple"
-       }
-      ],
-      "channelLaunchDateTime": "2023-09-09T11:00:00+00:00",
-      "channelPagePreviewDateTime": null,
-      "defaultTimezoneOffset": "Europe/London",
-      "extract": null,
-      "id": "1016220",
-      "isPermanentChannel": true,
-      "lft": 12,
-      "slug": "swu",
-      "streamerMountPoint": "https://admin.stream.rinse.fm/proxy/swu/stream",
-      "title": "SWU FM"
-     }
+    "__typename": "media_Asset",
+    "filename": "SexFactory112026-Aminata-Keita.jpeg",
+    "focalPoint": [
+     0.5,
+     0.5
     ],
-    "displayTitle": "with Dave Angel",
-    "episodeDate": "2026-11-17T00:00:00+00:00",
-    "episodeLength": 120,
-    "episodeTime": "2026-11-29T23:00:00+00:00",
-    "extract": "A Sagittariun returns for another monthly session with 2 hours of Techno and Deep Electronica. UK Techno legend Dave Angel joins A Sagittariun in conversation this month, discussing his new album for R&S Records.",
-    "featuredImage": [
-     {
-      "__typename": "media_Asset",
-      "filename": "DaveAngel_NOV_2026_02.png",
-      "focalPoint": [
-       0.5,
-       0.5
-      ],
-      "hasFocalPoint": false,
-      "height": 1254,
-      "width": 1254
-     }
-    ],
-    "fileUrl": "https://replay.rinse.fm/swu/ASagittariun171126.mp3",
-    "genreTag": [
-     {
-      "__typename": "genre_Tag",
-      "isFeaturedTag": true,
-      "isVisibleTag": true,
-      "slug": "techno",
-      "title": "Techno"
-     },
-     {
-      "__typename": "genre_Tag",
-      "isFeaturedTag": false,
-      "isVisibleTag": true,
-      "slug": "electronic",
-      "title": "Electronic"
-     },
-     {
-      "__typename": "genre_Tag",
-      "isFeaturedTag": true,
-      "isVisibleTag": true,
-      "slug": "ambient",
-      "title": "Ambient"
-     }
-    ],
-    "id": "2321269",
-    "isRebroadcast": false,
-    "parentShow": [
-     {
-      "__typename": "show_show_Entry",
-      "channel": [
-       {
-        "__typename": "channel_channel_Entry",
-        "slug": "swu"
-       }
-      ],
-      "defaultEpisodeImage": [],
-      "extract": "\"A Sagittariun's long running Telepathic Heights show features the very best in upfront Techno and Electronica as well as a dig into the genre's long history.  A unique show split into two halves, with the first hour focusing on clubcentric and driving Techno, whilst the second hour goes deeper and more esoteric, into the 'outer limits'. \"",
-      "featuredImage": [
-       {
-        "__typename": "media_Asset",
-        "filename": "a-sagittariun-dj6226-copy-Nick-Harris-1.jpg",
-        "focalPoint": [
-         0.5,
-         0.5
-        ],
-        "hasFocalPoint": false,
-        "height": 575,
-        "width": 1338
-       }
-      ],
-      "genreTag": [
-       {
-        "__typename": "genre_Tag",
-        "slug": "electronic",
-        "title": "Electronic"
-       },
-       {
-        "__typename": "genre_Tag",
-        "slug": "techno",
-        "title": "Techno"
-       },
-       {
-        "__typename": "genre_Tag",
-        "slug": "ambient",
-        "title": "Ambient"
-       }
-      ],
-      "id": "1069740",
-      "showStatus": "highlighted",
-      "slug": "a-sagittariun",
-      "title": "A Sagittariun",
-      "url": "https://admin.rinse.fm/shows/a-sagittariun"
-     }
-    ],
-    "slug": "a-sagittariun-17-11-2026-2300",
-    "subtitle": null,
-    "title": "A Sagittariun - 17/11/2026 - 23:00",
-    "youtubeStreamUrl": null
+    "hasFocalPoint": false,
+    "height": 2239,
+    "width": 1960
    }
   ],
+  "fileUrl": "https://replay.rinse.fm/france/SexFactory301126(320).mp3",
+  "genreTag": [
+   {
+    "__typename": "genre_Tag",
+    "isFeaturedTag": true,
+    "isVisibleTag": true,
+    "slug": "electro",
+    "title": "Electro"
+   },
+   {
+    "__typename": "genre_Tag",
+    "isFeaturedTag": true,
+    "isVisibleTag": true,
+    "slug": "techno",
+    "title": "Techno"
+   },
+   {
+    "__typename": "genre_Tag",
+    "isFeaturedTag": true,
+    "isVisibleTag": true,
+    "slug": "house",
+    "title": "House"
+   }
+  ],
+  "id": "2328106",
+  "isRebroadcast": false,
+  "originalEpisode": [],
   "parentShow": [
    {
     "__typename": "show_show_Entry",
     "channel": [
      {
       "__typename": "channel_channel_Entry",
-      "slug": "swu"
+      "slug": "france"
      }
     ],
     "defaultEpisodeImage": [],
-    "extract": "\"A Sagittariun's long running Telepathic Heights show features the very best in upfront Techno and Electronica as well as a dig into the genre's long history.  A unique show split into two halves, with the first hour focusing on clubcentric and driving Techno, whilst the second hour goes deeper and more esoteric, into the 'outer limits'. \"",
+    "extract": null,
+    "featuredImage": [],
+    "genreTag": [],
+    "id": "2248073",
+    "showStatus": "hidden",
+    "slug": "guest-show",
+    "title": "Rinse France Guest Show",
+    "url": "https://admin.rinse.fm/shows/guest-show"
+   },
+   {
+    "__typename": "show_show_Entry",
+    "channel": [
+     {
+      "__typename": "channel_channel_Entry",
+      "slug": "france"
+     }
+    ],
+    "defaultEpisodeImage": [],
+    "extract": "Studio session with Rinse France residents and guests.",
     "featuredImage": [
      {
       "__typename": "media_Asset",
-      "filename": "a-sagittariun-dj6226-copy-Nick-Harris-1.jpg",
+      "filename": "Ondi-Kwa-Show-par-Lola-Ondi-Kwa-invite-Folies-Jahlys-SauvagEon-281026.00_50_42_24.Still004.jpg",
       "focalPoint": [
        0.5,
        0.5
       ],
       "hasFocalPoint": false,
-      "height": 575,
-      "width": 1338
+      "height": 1080,
+      "width": 1920
      }
     ],
     "genreTag": [
      {
       "__typename": "genre_Tag",
-      "slug": "electronic",
-      "title": "Electronic"
-     },
-     {
-      "__typename": "genre_Tag",
-      "slug": "techno",
-      "title": "Techno"
-     },
-     {
-      "__typename": "genre_Tag",
-      "slug": "ambient",
-      "title": "Ambient"
+      "slug": "multigenre",
+      "title": "Multigenre"
      }
     ],
-    "id": "1069740",
+    "id": "2316850",
     "showStatus": "highlighted",
-    "slug": "a-sagittariun",
-    "title": "A Sagittariun",
-    "url": "https://admin.rinse.fm/shows/a-sagittariun"
+    "slug": "rinse-france-live-from-the-studio",
+    "title": "Rinse France: Live From The Studio",
+    "url": "https://admin.rinse.fm/shows/rinse-france-live-from-the-studio"
    }
   ],
-  "slug": "a-sagittariun-29-11-2026-2300",
+  "slug": "rinse-france-guest-show-30-11-2026-1700",
   "subtitle": null,
-  "title": "A Sagittariun - 29/11/2026 - 23:00",
-  "youtubeStreamUrl": null
+  "title": "Rinse France Guest Show - 30/11/2026 - 17:00",
+  "youtubeStreamUrl": "0eLgBaTTD28"
  },
- "image": "https://image.rinse.fm/_/a-sagittariun-dj6226-copy-Nick-Harris-1.jpg",
- "image_found_at": ".parentShow.featuredImage.filename"
+ "image": "https://image.rinse.fm/_/SexFactory112026-Aminata-Keita.jpeg",
+ "image_found_at": ".featuredImage.filename"
 }

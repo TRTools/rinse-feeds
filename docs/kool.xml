@@ -12,6 +12,26 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/kool.jpg?v=33b207a6</url><title>Kool FM</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/kool.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Sheba Q - 27/11/2026 - 23:00</title>
+<description>Kool FM, broadcast 27 Nov 2026 23:00</description>
+<enclosure url="https://replay.rinse.fm/kool/ShebaTX271126.mp3" length="286410466" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-286410466</guid>
+<pubDate>Fri, 27 Nov 2026 23:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/DSC02394-Margaret-Atugonza.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Ibiza Records Show - 27/11/2026 - 16:00</title>
+<description>Kool FM, broadcast 27 Nov 2026 16:00</description>
+<enclosure url="https://replay.rinse.fm/kool/IbizaRecordsTX27112026.mp3" length="144440222" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144440222</guid>
+<pubDate>Fri, 27 Nov 2026 16:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/IMG-20220927-WA0000-Ibiza-Records_2026-11-30-144725_ftxa.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>Uncle Dugs - 27/11/2026 - 11:00</title>
 <description>Kool FM, broadcast 27 Nov 2026 11:00</description>
 <enclosure url="https://replay.rinse.fm/kool/UncleDugs271126.mp3" length="432278254" type="audio/mpeg"/>
@@ -59,7 +79,7 @@
 <pubDate>Thu, 26 Nov 2026 17:00:00 +0000</pubDate>
 <itunes:author>Kool FM</itunes:author>
 <itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/DC-Birthday-Benny-V-Mystery-Blacka-Shockin-B-Melo-D-Updated.png?w=1400&amp;h=1400&amp;fit=crop"/>
+<itunes:image href="https://image.rinse.fm/_/1000066851.png?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 <item>
 <title>100% - 08/04/2026 - 16:00</title>
@@ -2989,26 +3009,6 @@
 <itunes:author>Kool FM</itunes:author>
 <itunes:duration>7200</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/Bassi-Florian-Kaiser.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>DJ Flight - 09/09/2026 - 19:00</title>
-<description>Kool FM, broadcast 09 Sep 2026 19:00. Drum &amp; Bass, Jungle, Footwork</description>
-<enclosure url="https://replay.rinse.fm/kool/DJFlight090926_.mp3" length="288009831" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288009831</guid>
-<pubDate>Wed, 09 Sep 2026 19:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/FlightSept26-DJ-Flight.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>DJ Brockie - 09/09/2026 - 17:00</title>
-<description>Kool FM, broadcast 09 Sep 2026 17:00</description>
-<enclosure url="https://replay.rinse.fm/kool/DJBROCKIE090926.mp3" length="184496925" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-184496925</guid>
-<pubDate>Wed, 09 Sep 2026 17:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/DJ-Brockie-March-2023.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>
