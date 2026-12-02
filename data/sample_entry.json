@@ -1,63 +1,63 @@
 {
  "entry": {
   "__typename": "episode_episode_Entry",
-  "artistTitle": "Sex Factory",
+  "artistTitle": null,
   "channel": [
    {
     "__typename": "channel_channel_Entry",
     "channelColour": [
      {
       "__typename": "colour_Entry",
-      "id": "95203",
-      "slug": "rinse-steel",
-      "title": "Rinse Steel"
+      "id": "1331125",
+      "slug": "swu-purple",
+      "title": "SWU Purple"
      }
     ],
-    "channelLaunchDateTime": null,
+    "channelLaunchDateTime": "2023-09-09T11:00:00+00:00",
     "channelPagePreviewDateTime": null,
-    "defaultTimezoneOffset": "Europe/Paris",
-    "extract": "France Extract",
-    "id": "32",
+    "defaultTimezoneOffset": "Europe/London",
+    "extract": null,
+    "id": "1016220",
     "isPermanentChannel": true,
-    "lft": 4,
-    "slug": "france",
-    "streamerMountPoint": "https://radio10.pro-fhi.net/flux-trmqtiat/stream",
-    "title": "France"
+    "lft": 12,
+    "slug": "swu",
+    "streamerMountPoint": "https://admin.stream.rinse.fm/proxy/swu/stream",
+    "title": "SWU FM"
    }
   ],
   "displayTitle": null,
-  "episodeDate": "2026-11-30T00:00:00+00:00",
-  "episodeLength": 60,
-  "episodeTime": "2026-11-30T17:00:00+00:00",
-  "extract": null,
+  "episodeDate": "2026-12-01T00:00:00+00:00",
+  "episodeLength": 120,
+  "episodeTime": "2026-12-01T12:00:00+00:00",
+  "extract": "Beavs is back in the studio with fresh soulful cuts to warm up your December. This show is dedicated to the beloved Mike Shawe.",
   "featuredImage": [
    {
     "__typename": "media_Asset",
-    "filename": "SexFactory112026-Aminata-Keita.jpeg",
+    "filename": "Beavs_Nov_2026.jpg",
     "focalPoint": [
      0.5,
      0.5
     ],
     "hasFocalPoint": false,
-    "height": 2239,
-    "width": 1960
+    "height": 1365,
+    "width": 1365
    }
   ],
-  "fileUrl": "https://replay.rinse.fm/france/SexFactory301126(320).mp3",
+  "fileUrl": "https://replay.rinse.fm/swu/Beavs061026.mp3",
   "genreTag": [
    {
     "__typename": "genre_Tag",
-    "isFeaturedTag": true,
+    "isFeaturedTag": false,
     "isVisibleTag": true,
-    "slug": "electro",
-    "title": "Electro"
+    "slug": "soul",
+    "title": "Soul"
    },
    {
     "__typename": "genre_Tag",
     "isFeaturedTag": true,
     "isVisibleTag": true,
-    "slug": "techno",
-    "title": "Techno"
+    "slug": "disco",
+    "title": "Disco"
    },
    {
     "__typename": "genre_Tag",
@@ -67,70 +67,61 @@
     "title": "House"
    }
   ],
-  "id": "2328106",
+  "id": "2327682",
   "isRebroadcast": false,
-  "originalEpisode": [],
   "parentShow": [
    {
     "__typename": "show_show_Entry",
     "channel": [
      {
       "__typename": "channel_channel_Entry",
-      "slug": "france"
+      "slug": "swu"
      }
     ],
     "defaultEpisodeImage": [],
-    "extract": null,
-    "featuredImage": [],
-    "genreTag": [],
-    "id": "2248073",
-    "showStatus": "hidden",
-    "slug": "guest-show",
-    "title": "Rinse France Guest Show",
-    "url": "https://admin.rinse.fm/shows/guest-show"
-   },
-   {
-    "__typename": "show_show_Entry",
-    "channel": [
-     {
-      "__typename": "channel_channel_Entry",
-      "slug": "france"
-     }
-    ],
-    "defaultEpisodeImage": [],
-    "extract": "Studio session with Rinse France residents and guests.",
+    "extract": "Unwind, sway and groove to rare gems spanning across soul, funk, jazz and disco. Taking listeners around the world on a warm, eclectic and soulful journey.",
     "featuredImage": [
      {
       "__typename": "media_Asset",
-      "filename": "Ondi-Kwa-Show-par-Lola-Ondi-Kwa-invite-Folies-Jahlys-SauvagEon-281026.00_50_42_24.Still004.jpg",
+      "filename": "000031-Lauren-Beavis.jpeg",
       "focalPoint": [
        0.5,
        0.5
       ],
       "hasFocalPoint": false,
-      "height": 1080,
-      "width": 1920
+      "height": 3484,
+      "width": 2279
      }
     ],
     "genreTag": [
      {
       "__typename": "genre_Tag",
-      "slug": "multigenre",
-      "title": "Multigenre"
+      "slug": "soul",
+      "title": "Soul"
+     },
+     {
+      "__typename": "genre_Tag",
+      "slug": "disco",
+      "title": "Disco"
+     },
+     {
+      "__typename": "genre_Tag",
+      "slug": "funk",
+      "title": "Funk"
      }
     ],
-    "id": "2316850",
+    "id": "2195209",
     "showStatus": "highlighted",
-    "slug": "rinse-france-live-from-the-studio",
-    "title": "Rinse France: Live From The Studio",
-    "url": "https://admin.rinse.fm/shows/rinse-france-live-from-the-studio"
+    "slug": "beavs",
+    "title": "Beavs",
+    "url": "https://admin.rinse.fm/shows/beavs"
    }
   ],
-  "slug": "rinse-france-guest-show-30-11-2026-1700",
+  "slug": "beavs-01-12-2026-1200",
   "subtitle": null,
-  "title": "Rinse France Guest Show - 30/11/2026 - 17:00",
-  "youtubeStreamUrl": "0eLgBaTTD28"
+  "title": "Beavs - 01/12/2026 - 12:00",
+  "youtubeStreamUrl": null
  },
- "image": "https://image.rinse.fm/_/SexFactory112026-Aminata-Keita.jpeg",
+ "image": "https://image.rinse.fm/_/Beavs_Nov_2026.jpg",
  "image_found_at": ".featuredImage.filename"
 }

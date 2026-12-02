@@ -12,6 +12,86 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/france.jpg?v=423662cb</url><title>Rinse France</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/france.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Sauti - 02/12/2026 - 17:00</title>
+<description>Rinse France, broadcast 02 Dec 2026 17:00. House, Electronic, Talk</description>
+<enclosure url="https://replay.rinse.fm/france/Sauti-021126(VBR).mp3" length="135015744" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-135015744</guid>
+<pubDate>Wed, 02 Dec 2026 17:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/KAEZIFG-Heezy.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>MOMENTUM Highlight - 02/12/2026 - 14:00</title>
+<description>Rinse France, broadcast 02 Dec 2026 14:00</description>
+<enclosure url="https://replay.rinse.fm/france/MOMENTUM-LouiseAlbann&amp;Malcolm021226(320).mp3" length="111128605" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-111128605</guid>
+<pubDate>Wed, 02 Dec 2026 14:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/BannieE%CC%8Cre1.png?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>ey.rah - 01/12/2026 - 20:00</title>
+<description>Rinse France, broadcast 01 Dec 2026 20:00. Bass, Dubstep, Trap</description>
+<enclosure url="https://replay.rinse.fm/france/ey.rahpresentsjesterAllenMock011226.mp3" length="123347264" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-123347264</guid>
+<pubDate>Tue, 01 Dec 2026 20:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/JESTER-1-EYRAH.png?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>renoiterrible - 01/12/2026 - 18:00</title>
+<description>Rinse France, broadcast 01 Dec 2026 18:00. Ambient, Experimental, Footwork</description>
+<enclosure url="https://replay.rinse.fm/france/Dontstressbeblessedinvitentglennsincere011226(320).mp3" length="142281421" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-142281421</guid>
+<pubDate>Tue, 01 Dec 2026 18:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/4f0b027e-34a4-4fb5-bcdf-167c0265109d-mahoux-luna.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Restons Flex - 01/12/2026 - 17:00</title>
+<description>Rinse France, broadcast 01 Dec 2026 17:00</description>
+<enclosure url="https://replay.rinse.fm/france/RestonsFlex011226(VBR).mp3" length="122375731" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-122375731</guid>
+<pubDate>Tue, 01 Dec 2026 17:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/RestonsFlex011226.00_25_35_16.Still001.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Roi Luis - 01/12/2026 - 16:00</title>
+<description>Rinse France, broadcast 01 Dec 2026 16:00. Latin, Multigenre, Electronic</description>
+<enclosure url="https://replay.rinse.fm/france/RoiLuis-Cumbiaep2ConShilita011226(320).mp3" length="133927937" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-133927937</guid>
+<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Foto-PROMOCION-%40shilita-Luis-Malapa.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Izzy Lindqwister - 01/12/2026 - 15:00</title>
+<description>Rinse France, broadcast 01 Dec 2026 15:00. Dub, Experimental, Electronic</description>
+<enclosure url="https://replay.rinse.fm/france/IZZYLINDQWISTERwithNSDOS011226(320).mp3" length="127169918" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-127169918</guid>
+<pubDate>Tue, 01 Dec 2026 15:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/IMG_5703-IZZY-Lindqwister.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Lysiane Ngoye - 01/12/2026 - 14:00</title>
+<description>Rinse France, broadcast 01 Dec 2026 14:00</description>
+<enclosure url="https://replay.rinse.fm/france/DedicaceauGrooveavecLysianeN011226(320).mp3" length="87162197" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-87162197</guid>
+<pubDate>Tue, 01 Dec 2026 14:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Dedicace-au-Groove-avec-Lysiane-N011226.00_15_22_10.Still001.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>Catartsis - 30/11/2026 - 20:00</title>
 <description>Rinse France, broadcast 30 Nov 2026 20:00. Bass, Broken Beat, Techno</description>
 <enclosure url="https://replay.rinse.fm/france/Catartsis30112026(320).mp3" length="135854984" type="audio/mpeg"/>
@@ -2924,86 +3004,6 @@
 <itunes:author>Rinse France</itunes:author>
 <itunes:duration>7200</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/WhatsApp-Image-2026-09-23-at-19.34.06-Giorgi-Pipia.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>rougail space program - 25/09/2026 - 20:00</title>
-<description>Rinse France, broadcast 25 Sep 2026 20:00. House, Techno, Dance</description>
-<enclosure url="https://replay.rinse.fm/france/rougailspaceprogram250926(VBR).mp3" length="139981113" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-139981113</guid>
-<pubDate>Fri, 25 Sep 2026 20:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/rougail-space-program-septembre-2026-rougail-space-program.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>ASIAN CORE - 25/09/2026 - 19:00</title>
-<description>Rinse France, broadcast 25 Sep 2026 19:00. Multigenre, Ambient, Experimental</description>
-<enclosure url="https://replay.rinse.fm/france/ASIANCOREINVITENHUXUANHUA250926(VBR)mp3.mp3" length="144466251" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-144466251</guid>
-<pubDate>Fri, 25 Sep 2026 19:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/WhatsApp-Image-2026-09-23-at-23.50.04_2026-09-25-184914_izwa.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Ohjeelo - 25/09/2026 - 18:00</title>
-<description>Rinse France, broadcast 25 Sep 2026 18:00. Bass, Multigenre, Experimental</description>
-<enclosure url="https://replay.rinse.fm/france/OhjeeloinviteChinnamasta(320).mp3" length="159034768" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-159034768</guid>
-<pubDate>Fri, 25 Sep 2026 18:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Photo-26-8-2025-6-19-49-PM-1-Lore%CC%81lia.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>renoiterrible - 25/09/2026 - 16:00</title>
-<description>Rinse France, broadcast 25 Sep 2026 16:00. Rap, Mutligenre, Trap</description>
-<enclosure url="https://replay.rinse.fm/france/renoiterrible&amp;MissSheitanainviteUNISHAINNlabel250926(VBR).mp3" length="130081715" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-130081715</guid>
-<pubDate>Fri, 25 Sep 2026 16:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/818260750_1624502592662013_4844551198662779696_n-mahoux-luna.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Rinse France Guest Show - 25/09/2026 - 15:00</title>
-<description>Rinse France, broadcast 25 Sep 2026 15:00. Bass, Dubstep, Techno</description>
-<enclosure url="https://replay.rinse.fm/france/RAVL250926(320).mp3" length="120708678" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-120708678</guid>
-<pubDate>Fri, 25 Sep 2026 15:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/RAVL-09_2026-RAVL-MUSIC.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Ouanounou - 25/09/2026 - 14:00</title>
-<description>Rinse France, broadcast 25 Sep 2026 14:00. Bass, Breakbeat, Footwork</description>
-<enclosure url="https://replay.rinse.fm/france/Ouanounou250926(VBR).mp3" length="144850205" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-144850205</guid>
-<pubDate>Fri, 25 Sep 2026 14:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/IMG_1641-John.-O.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>To Van Kao - 24/09/2026 - 20:00</title>
-<description>Rinse France, broadcast 24 Sep 2026 20:00. Electro, Breakbeat, Bass</description>
-<enclosure url="https://replay.rinse.fm/france/ToVanKaoB2BUnklevonA4HLabellaunch240926(VBR).mp3" length="142928355" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-142928355</guid>
-<pubDate>Thu, 24 Sep 2026 20:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/808297926_1401995718782888_1653133764764718893_n-To-Van-Kao.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Roulita - 24/09/2026 - 19:00</title>
-<description>Rinse France, broadcast 24 Sep 2026 19:00. Techno</description>
-<enclosure url="https://replay.rinse.fm/france/RoulitainviteConceptual250626(320).mp3" length="147519995" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-147519995</guid>
-<pubDate>Thu, 24 Sep 2026 19:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/PRESS-1-Rou-lita.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

@@ -12,6 +12,46 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/swu.jpg?v=349c5b9a</url><title>SWU FM</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/swu.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Jurango - 01/12/2026 - 18:00</title>
+<description>SWU FM, broadcast 01 Dec 2026 18:00</description>
+<enclosure url="https://replay.rinse.fm/swu/Jurango011226.mp3" length="144009999" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144009999</guid>
+<pubDate>Tue, 01 Dec 2026 18:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Jurango-September-2023.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Dave Harvey - 01/12/2026 - 16:00</title>
+<description>SWU FM, broadcast 01 Dec 2026 16:00</description>
+<enclosure url="https://replay.rinse.fm/swu/DaveHarvey011226.mp3" length="288006544" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288006544</guid>
+<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/KG1_0975.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Felix Joy - 01/12/2026 - 10:00</title>
+<description>SWU FM, broadcast 01 Dec 2026 10:00</description>
+<enclosure url="https://replay.rinse.fm/swu/FelixJoy011226.mp3" length="288009874" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288009874</guid>
+<pubDate>Tue, 01 Dec 2026 10:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/FelixJoy2024.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Mike Shawe - 30/11/2026 - 15:00</title>
+<description>SWU FM, broadcast 30 Nov 2026 15:00</description>
+<enclosure url="https://replay.rinse.fm/swu/MikeShaweFTV301126.mp3" length="272570064" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-272570064</guid>
+<pubDate>Mon, 30 Nov 2026 15:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/IMG_8308-Mike-Shawe.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>Mike Shawe - 30/11/2026 - 13:00</title>
 <description>SWU FM, broadcast 30 Nov 2026 13:00</description>
 <enclosure url="https://replay.rinse.fm/swu/FeelTheReal101023.mp3" length="287830243" type="audio/mpeg"/>
@@ -30,6 +70,46 @@
 <itunes:author>SWU FM</itunes:author>
 <itunes:duration>10800</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/Mike-Shawe-1_2026-11-23-130222_zbqk.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Dani Whylie - 29/11/2026 - 00:00</title>
+<description>SWU FM, broadcast 29 Nov 2026 00:00. Electronic, Techno</description>
+<enclosure url="https://replay.rinse.fm/swu/DaniWhylie281126.mp3" length="144010404" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144010404</guid>
+<pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Dani-Whylie-Nov-2026.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Body Clinic - 28/11/2026 - 23:00</title>
+<description>SWU FM, broadcast 28 Nov 2026 23:00. House, Trance, Breakbeat</description>
+<enclosure url="https://replay.rinse.fm/swu/BodyClinic281126.mp3" length="144010403" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144010403</guid>
+<pubDate>Sat, 28 Nov 2026 23:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Body-Clinic-Nov-2026.png?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Bell Curve - 28/11/2026 - 19:00</title>
+<description>SWU FM, broadcast 28 Nov 2026 19:00. Bass, Dubstep, Garage</description>
+<enclosure url="https://replay.rinse.fm/swu/BellCurve281126.mp3" length="144010397" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144010397</guid>
+<pubDate>Sat, 28 Nov 2026 19:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Bell-Curve-Nov-2026.png?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Rukus &amp; A:sine - 28/11/2026 - 17:00</title>
+<description>SWU FM, broadcast 28 Nov 2026 17:00. Bass, Electro, Electronic</description>
+<enclosure url="https://replay.rinse.fm/swu/Rukus&amp;Asine281126.mp3" length="288009933" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288009933</guid>
+<pubDate>Sat, 28 Nov 2026 17:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Nadi_NOV_2026.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 <item>
 <title>No Nation - 27/11/2026 - 16:00</title>
@@ -159,7 +239,7 @@
 <pubDate>Tue, 24 Nov 2026 16:00:00 +0000</pubDate>
 <itunes:author>SWU FM</itunes:author>
 <itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Gallegos_Nov_2026.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+<itunes:image href="https://image.rinse.fm/_/Gallegos_JAN_2025.png?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 <item>
 <title>GLM - 23/11/2026 - 22:00</title>
@@ -2930,86 +3010,6 @@
 <itunes:author>SWU FM</itunes:author>
 <itunes:duration>7200</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/DAD_SEPT_2026.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Ollie Kirk - 02/09/2026 - 14:00</title>
-<description>SWU FM, broadcast 02 Sep 2026 14:00. House, dub techno, Ambient</description>
-<enclosure url="https://replay.rinse.fm/swu/OllieKirk020926.mp3" length="288009185" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288009185</guid>
-<pubDate>Wed, 02 Sep 2026 14:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Ollie-Kirk_Sept_26.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Felix Joy - 01/09/2026 - 10:00</title>
-<description>SWU FM, broadcast 01 Sep 2026 10:00</description>
-<enclosure url="https://replay.rinse.fm/swu/FelixJoy010926.mp3" length="288009986" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288009986</guid>
-<pubDate>Tue, 01 Sep 2026 10:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Print-Paradiso_August_26.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Deselecta - 28/08/2026 - 21:00</title>
-<description>SWU FM, broadcast 28 Aug 2026 21:00. Drum &amp; Bass, Old Skool, Techstep</description>
-<enclosure url="https://replay.rinse.fm/swu/Deselecta280826.mp3" length="288011787" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288011787</guid>
-<pubDate>Fri, 28 Aug 2026 21:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Deselecta_AUG_2026.JPEG?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>BRUK - 28/08/2026 - 20:00</title>
-<description>SWU FM, broadcast 28 Aug 2026 20:00</description>
-<enclosure url="https://replay.rinse.fm/swu/BRUK280826.mp3" length="143990576" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-143990576</guid>
-<pubDate>Fri, 28 Aug 2026 20:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Jai_Aug_2026.JPEG?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Ruggz - 28/08/2026 - 14:00</title>
-<description>SWU FM, broadcast 28 Aug 2026 14:00</description>
-<enclosure url="https://replay.rinse.fm/swu/Ruggz280826.mp3" length="281021643" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-281021643</guid>
-<pubDate>Fri, 28 Aug 2026 14:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/River-Chi_August_2026.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Western Lore - 27/08/2026 - 23:00</title>
-<description>SWU FM, broadcast 27 Aug 2026 23:00. Jungle, Breakbeat, Electronic</description>
-<enclosure url="https://replay.rinse.fm/swu/WesternLore270826.mp3" length="288009911" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288009911</guid>
-<pubDate>Thu, 27 Aug 2026 23:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/DeadMansChest_August_2026.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Disaffected - 27/08/2026 - 21:00</title>
-<description>SWU FM, broadcast 27 Aug 2026 21:00. Dance, Breakbeat, Bass</description>
-<enclosure url="https://replay.rinse.fm/swu/Disaffected270826.mp3" length="144011355" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-144011355</guid>
-<pubDate>Thu, 27 Aug 2026 21:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Disaffected_August_26.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Rea - 27/08/2026 - 19:00</title>
-<description>SWU FM, broadcast 27 Aug 2026 19:00</description>
-<enclosure url="https://replay.rinse.fm/swu/Rea270826.mp3" length="288012385" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288012385</guid>
-<pubDate>Thu, 27 Aug 2026 19:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Rea_August_2026.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>
