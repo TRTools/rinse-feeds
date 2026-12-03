@@ -12,6 +12,26 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/france.jpg?v=423662cb</url><title>Rinse France</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/france.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>2much - 03/12/2026 - 20:00</title>
+<description>Rinse France, broadcast 03 Dec 2026 20:00. Trance, Dance, Techno</description>
+<enclosure url="https://replay.rinse.fm/france/2muchinvite2hot2play070926(VBR).mp3" length="144121981" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144121981</guid>
+<pubDate>Thu, 03 Dec 2026 20:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Capture-d%E2%80%99e%CC%81cran-2026-12-01-a%CC%80-11.47.07-Karl-Die.png?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Lisa More - 02/12/2026 - 20:00</title>
+<description>Rinse France, broadcast 02 Dec 2026 20:00. electro clash, french touch</description>
+<enclosure url="https://replay.rinse.fm/france/LisaMoreb2blenaretrash021226(320).mp3" length="128178580" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-128178580</guid>
+<pubDate>Wed, 02 Dec 2026 20:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/SQUARE-LISA-TSUNAMI.png?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>Sauti - 02/12/2026 - 17:00</title>
 <description>Rinse France, broadcast 02 Dec 2026 17:00. House, Electronic, Talk</description>
 <enclosure url="https://replay.rinse.fm/france/Sauti-021126(VBR).mp3" length="135015744" type="audio/mpeg"/>
@@ -129,6 +149,7 @@
 <pubDate>Mon, 30 Nov 2026 16:00:00 +0000</pubDate>
 <itunes:author>Rinse France</itunes:author>
 <itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Divin0-301126.00_16_03_18.Still001.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 <item>
 <title>Maxye - 30/11/2026 - 14:00</title>
@@ -2984,26 +3005,6 @@
 <itunes:author>Rinse France</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/King-Doudou-sept-2026-hugo-passaquin.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Sevenbeatz - 26/09/2026 - 16:00</title>
-<description>Rinse France, broadcast 26 Sep 2026 16:00. Electro, EDM, Electronic</description>
-<enclosure url="https://replay.rinse.fm/france/Sevenbeatzinviteclarahddprerec16.09(VBR).mp3" length="133676688" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-133676688</guid>
-<pubDate>Sat, 26 Sep 2026 16:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/clara.hdd-Sevenbeatz.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Giorgi Pipia - 26/09/2026 - 14:00</title>
-<description>Rinse France, broadcast 26 Sep 2026 14:00. House, Electro, Techno</description>
-<enclosure url="https://replay.rinse.fm/france/GiorgiPipiab2bThirdSoul260926(VBR).mp3" length="111874438" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-111874438</guid>
-<pubDate>Sat, 26 Sep 2026 14:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/WhatsApp-Image-2026-09-23-at-19.34.06-Giorgi-Pipia.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

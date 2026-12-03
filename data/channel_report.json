@@ -1,6 +1,6 @@
 {
  "france": {
-  "count": 38,
+  "count": 37,
   "sample_fields": {
    "channel": [
     {
@@ -26,10 +26,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/france/Sauti-021126(VBR).mp3"
+  "sample_url": "https://replay.rinse.fm/france/2muchinvite2hot2play070926(VBR).mp3"
  },
  "kool": {
-  "count": 25,
+  "count": 22,
   "sample_fields": {
    "channel": [
     {
@@ -55,10 +55,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/kool/100AlexReece200426_.mp3"
+  "sample_url": "https://replay.rinse.fm/kool/Enta01122026.mp3"
  },
  "swu": {
-  "count": 91,
+  "count": 85,
   "sample_fields": {
    "channel": [
     {
@@ -84,10 +84,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/swu/Beavs061026.mp3"
+  "sample_url": "https://replay.rinse.fm/swu/FirenzePhoneix021226.mp3"
  },
  "uk": {
-  "count": 38,
+  "count": 42,
   "sample_fields": {
    "channel": [
     {
@@ -113,6 +113,6 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/uk/BrighterDaysFamily011226.mp3"
+  "sample_url": "https://replay.rinse.fm/uk/ESC021226.mp3"
  }
 }
