@@ -12,6 +12,26 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/kool.jpg?v=33b207a6</url><title>Kool FM</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/kool.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>North Base - 02/12/2026 - 23:00</title>
+<description>Kool FM, broadcast 02 Dec 2026 23:00. Jungle, Drum &amp; Bass</description>
+<enclosure url="https://replay.rinse.fm/kool/NorthBase021226.mp3" length="287522250" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-287522250</guid>
+<pubDate>Wed, 02 Dec 2026 23:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/HO25_Tuesday_NB_GB-4-NORTHBASETVUK.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>DJ Brockie - 02/12/2026 - 17:00</title>
+<description>Kool FM, broadcast 02 Dec 2026 17:00</description>
+<enclosure url="https://replay.rinse.fm/kool/DJBrockie021226_.mp3" length="288485659" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288485659</guid>
+<pubDate>Wed, 02 Dec 2026 17:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/DJ-Brockie-March-2023.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>Enta - 01/12/2026 - 23:00</title>
 <description>Kool FM, broadcast 01 Dec 2026 23:00. Neurofunk, Techstep, Darkstep</description>
 <enclosure url="https://replay.rinse.fm/kool/Enta01122026.mp3" length="287214199" type="audio/mpeg"/>
@@ -2989,26 +3009,6 @@
 <itunes:author>Kool FM</itunes:author>
 <itunes:duration>7200</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/BxP-KOOL-SEP-26-POR-Phil-Robinson.JPEG?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Millz - 13/09/2026 - 17:00</title>
-<description>Kool FM, broadcast 13 Sep 2026 17:00</description>
-<enclosure url="https://replay.rinse.fm/kool/Millz130926.mp3" length="288302834" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288302834</guid>
-<pubDate>Sun, 13 Sep 2026 17:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/DJ-Millz-March-2023_2026-03-04-104049_qjsk.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Bluck - 13/09/2026 - 16:00</title>
-<description>Kool FM, broadcast 13 Sep 2026 16:00. Drum &amp; Bass, Jungle</description>
-<enclosure url="https://replay.rinse.fm/kool/Bluck130926.mp3" length="145003470" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-145003470</guid>
-<pubDate>Sun, 13 Sep 2026 16:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/IMG_5096-Emma-Bluck.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

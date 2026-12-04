@@ -1,4 +1,42 @@
 {
+ "https://replay.rinse.fm/BulletTooth031226.mp3": {
+  "channel": "uk",
+  "date": "2026-12-03T20:00:00+00:00",
+  "genres": [
+   "Garage",
+   "House"
+  ],
+  "image": "https://image.rinse.fm/_/IMG_9470-bullet-tooth.JPG",
+  "minutes": 60,
+  "size": 126324300,
+  "title": "bullet tooth - 03/12/2026 - 20:00"
+ },
+ "https://replay.rinse.fm/Conducta031226.mp3": {
+  "channel": "uk",
+  "date": "2026-12-03T19:00:00+00:00",
+  "genres": [
+   "Bass",
+   "House",
+   "Breakbeat"
+  ],
+  "image": "https://image.rinse.fm/_/IMG_1371-Iona-Rae.png",
+  "minutes": 60,
+  "size": 144129926,
+  "title": "CONDUCTA - 03/12/2026 - 19:00"
+ },
+ "https://replay.rinse.fm/TomRavenscroft03122026.mp3": {
+  "channel": "uk",
+  "date": "2026-12-03T15:00:00+00:00",
+  "genres": [
+   "Ambient",
+   "Techno",
+   "Electronic"
+  ],
+  "image": "https://image.rinse.fm/_/2a97898b-40b4-430f-8d0a-26d9cbdc3862-thomas-ravenscroft_2026-12-03-153747_vzko.jpg",
+  "minutes": 120,
+  "size": 288091819,
+  "title": "Tom Ravenscroft - 03/12/2026 - 15:00"
+ },
  "https://replay.rinse.fm/france/+BabeCoreTakeoverKontranatura031026(320).mp3": {
   "channel": "france",
   "date": "2026-10-03T13:35:00+01:00",
@@ -1133,6 +1171,19 @@
   "size": 139633599,
   "title": "Rinse France Guest Show - 04/11/2026 - 18:00"
  },
+ "https://replay.rinse.fm/france/CRITICALHIT-ShxdexNaabxKozy856_031226(VBR).mp3": {
+  "channel": "france",
+  "date": "2026-12-03T17:00:00+00:00",
+  "genres": [
+   "Multigenre",
+   "Electronic",
+   "Trap"
+  ],
+  "image": "https://image.rinse.fm/_/CRITICAL-HIT-Shxde-x-Naab-x-Kozy856_031226.00_22_10_14.Still001.jpg",
+  "minutes": 60,
+  "size": 130814201,
+  "title": "Rinse France Guest Show - 03/12/2026 - 17:00"
+ },
  "https://replay.rinse.fm/france/CamionBazarVortex(VBR).mp3": {
   "channel": "france",
   "date": "2026-09-05T14:00:00+01:00",
@@ -1182,6 +1233,19 @@
   "minutes": 60,
   "size": 115803510,
   "title": "Carlos do Complexo - 04/09/2026 - 18:00"
+ },
+ "https://replay.rinse.fm/france/CarlosdoComplexoComplexcity041226(VBR).mp3": {
+  "channel": "france",
+  "date": "2026-12-04T18:00:00+00:00",
+  "genres": [
+   "Electronic",
+   "Latin",
+   "Techno"
+  ],
+  "image": "https://image.rinse.fm/_/12_CarlosDoComplexo_DEC2026-CDC-MGMT.jpg",
+  "minutes": 60,
+  "size": 118809387,
+  "title": "Carlos do Complexo - 04/12/2026 - 18:00"
  },
  "https://replay.rinse.fm/france/CarlosdoComplexoComplexcity06112026(VBR).mp3": {
   "channel": "france",
@@ -1569,6 +1633,19 @@
   "minutes": 60,
   "size": 137179809,
   "title": "Rinse France Guest Show - 15/11/2026 - 15:00"
+ },
+ "https://replay.rinse.fm/france/DOUBLE-O-THEATER_031226(VBR).mp3": {
+  "channel": "france",
+  "date": "2026-12-03T15:00:00+00:00",
+  "genres": [
+   "Electronic",
+   "Jazz",
+   "Rap"
+  ],
+  "image": "https://image.rinse.fm/_/DOT-202611-Square-Monsieur-Boo_2026-12-03-152115_kzwc.png",
+  "minutes": 60,
+  "size": 143651176,
+  "title": "Boo - 03/12/2026 - 15:00"
  },
  "https://replay.rinse.fm/france/DOUBLEOTHEATRE011026(VBR).mp3": {
   "channel": "france",
@@ -2277,6 +2354,19 @@
   "size": 142979545,
   "title": "Queer Cult Takeover - 29/06/2026 - 21:00"
  },
+ "https://replay.rinse.fm/france/FuriaCollective-Blaxad301126(320).mp3": {
+  "channel": "france",
+  "date": "2026-11-30T19:00:00+00:00",
+  "genres": [
+   "Electronic",
+   "techo",
+   "Breakbeat"
+  ],
+  "image": "https://image.rinse.fm/_/BLAXAD-28-of-1-Lucas-Sordier.jpeg",
+  "minutes": 60,
+  "size": 121216637,
+  "title": "Rinse France Guest Show - 30/11/2026 - 19:00"
+ },
  "https://replay.rinse.fm/france/GLITTER55PRÉSENTEATAYTIMEAVECHUSHHUSHAUMOGAFESTIVAL051026.mp3": {
   "channel": "france",
   "date": "2026-10-05T16:00:00+01:00",
@@ -2631,6 +2721,15 @@
   "minutes": 60,
   "size": 137529537,
   "title": "HALFPIPE RECORDS - 05/10/2026 - 20:00"
+ },
+ "https://replay.rinse.fm/france/Harounb2bNahash_041226(VBR).mp3": {
+  "channel": "france",
+  "date": "2026-12-04T20:00:00+00:00",
+  "genres": [],
+  "image": null,
+  "minutes": 60,
+  "size": 132994142,
+  "title": "Rinse France Guest Show - 04/12/2026 - 20:00"
  },
  "https://replay.rinse.fm/france/HewanAman021136(VBR).mp3": {
   "channel": "france",
@@ -3287,6 +3386,19 @@
   "size": 141724191,
   "title": "Queer Cult Takeover - 30/06/2026 - 14:00"
  },
+ "https://replay.rinse.fm/france/LACREOLEinviteMOUSTAFHA041226(VBR).mp3": {
+  "channel": "france",
+  "date": "2026-12-04T17:00:00+00:00",
+  "genres": [
+   "Drum & Bass",
+   "Funk",
+   "Footwork"
+  ],
+  "image": "https://image.rinse.fm/_/WhatsApp-Image-2026-07-03-at-10.47.59-VINCENT-FREDERIC-COLOMBO.jpeg",
+  "minutes": 60,
+  "size": 131272171,
+  "title": "LA CREOLE - 04/12/2026 - 17:00"
+ },
  "https://replay.rinse.fm/france/LACREOLEinviteSELZOU061126(VBR).mp3": {
   "channel": "france",
   "date": "2026-11-06T17:00:00+00:00",
@@ -3855,6 +3967,17 @@
   "size": 141224327,
   "title": "LeZduA - 07/10/2026 - 16:00"
  },
+ "https://replay.rinse.fm/france/LénaDanielinviteBEA031226(VBR).mp3": {
+  "channel": "france",
+  "date": "2026-12-03T14:00:00+00:00",
+  "genres": [
+   "Multigenre"
+  ],
+  "image": "https://image.rinse.fm/_/Capture-d%E2%80%99e%CC%81cran-2026-12-03-a%CC%80-14.28.04.png",
+  "minutes": 60,
+  "size": null,
+  "title": "Léna Daniel - 03/12/2026 - 14:00"
+ },
  "https://replay.rinse.fm/france/LénaDanielinviteLucasDupuy021126(VBR).mp3": {
   "channel": "france",
   "date": "2026-11-05T14:00:00+00:00",
@@ -4075,6 +4198,17 @@
   "size": null,
   "title": "Louis Roméo - 27/10/2026 - 16:00"
  },
+ "https://replay.rinse.fm/france/LouisePetrouchkaB2BViv_031226(VBR).mp3": {
+  "channel": "france",
+  "date": "2026-12-03T16:00:00+00:00",
+  "genres": [
+   "Multigenre"
+  ],
+  "image": "https://image.rinse.fm/_/Louise-Pe%CC%81trouchka-Viv-Decembre-2026-Louise-Denizard-Louise-Pe%CC%81trouchka.jpeg",
+  "minutes": 60,
+  "size": 136844921,
+  "title": "Louise Pétrouchka - 03/12/2026 - 16:00"
+ },
  "https://replay.rinse.fm/france/LouisePétrouchka-Ragefuelledlove051126(VBR).mp3": {
   "channel": "france",
   "date": "2026-11-05T16:00:00+00:00",
@@ -4219,6 +4353,15 @@
   "size": 143881714,
   "title": "MABOUL BASMATI - 17/09/2026 - 14:00"
  },
+ "https://replay.rinse.fm/france/MARIAD041226(VBR).mp3": {
+  "channel": "france",
+  "date": "2026-12-04T19:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/mariad1.jpg",
+  "minutes": 60,
+  "size": 144035156,
+  "title": "Mariad - 04/12/2026 - 19:00"
+ },
  "https://replay.rinse.fm/france/MARIAD260726(VBR).mp3": {
   "channel": "france",
   "date": "2026-07-26T18:00:00+01:00",
@@ -4343,8 +4486,12 @@
  "https://replay.rinse.fm/france/MOMENTUM-LouiseAlbann&Malcolm021226(320).mp3": {
   "channel": "france",
   "date": "2026-12-02T14:00:00+00:00",
-  "genres": [],
-  "image": "https://image.rinse.fm/_/BannieE%CC%8Cre1.png",
+  "genres": [
+   "Dancehall",
+   "Hip-Hop",
+   "Talk"
+  ],
+  "image": "https://image.rinse.fm/_/Capture-d%E2%80%99e%CC%81cran-2026-12-02-a%CC%80-21.26.59-Se%CC%81phora-Simounza.png",
   "minutes": 60,
   "size": 111128605,
   "title": "MOMENTUM Highlight - 02/12/2026 - 14:00"
@@ -5702,6 +5849,19 @@
   "minutes": 60,
   "size": 127427005,
   "title": "Pureblast (ex Baraka) - 13/07/2026 - 18:00"
+ },
+ "https://replay.rinse.fm/france/QueerCult-DJMoniqueinviteMokish041226(VBR).mp3": {
+  "channel": "france",
+  "date": "2026-12-04T16:00:00+00:00",
+  "genres": [
+   "House",
+   "Afrobeat",
+   "Multigenre"
+  ],
+  "image": "https://image.rinse.fm/_/933519751_1805941594045367_7416243901617169038_n-la-bambaataa.jpg",
+  "minutes": 60,
+  "size": 133535798,
+  "title": "Queer Cult - 04/12/2026 - 16:00"
  },
  "https://replay.rinse.fm/france/QueerCult-DJMoniqueinviteOsoloco201126(VBR).mp3": {
   "channel": "france",
@@ -7230,6 +7390,17 @@
   "size": 100957197,
   "title": "Technopol - 03/07/2026 - 14:00"
  },
+ "https://replay.rinse.fm/france/Technopol58RéduirelesjaugesetrepenserdenouveauxmodèlesdefêteavecleNAMEFestivalChâteauPerchéetLaMachineduMoulinRouge041226(VBR).mp3": {
+  "channel": "france",
+  "date": "2026-12-04T14:00:00+00:00",
+  "genres": [
+   "Talk"
+  ],
+  "image": "https://image.rinse.fm/_/2026_10_01_PEW%40Station-gare-des-mines_Romain-GUEDE_1088-Candice-Demirdjibashian.jpg",
+  "minutes": 60,
+  "size": null,
+  "title": "Technopol - 04/12/2026 - 14:00"
+ },
  "https://replay.rinse.fm/france/TeddyKitano070726(VBR).mp3": {
   "channel": "france",
   "date": "2026-07-07T19:00:00+01:00",
@@ -7314,6 +7485,15 @@
   "minutes": 60,
   "size": 143722165,
   "title": "The Iueke Show - 08/07/2026 - 19:00"
+ },
+ "https://replay.rinse.fm/france/TigersushiApolloNoirCanblasteretFionaWalden320.mp3": {
+  "channel": "france",
+  "date": "2026-12-04T15:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/TIGERSUSHI.png",
+  "minutes": 60,
+  "size": 151358748,
+  "title": "Tigersushi - 04/12/2026 - 15:00"
  },
  "https://replay.rinse.fm/france/TijoloRecordsinviteTheHolandes280726(VBR).mp3": {
   "channel": "france",
@@ -7706,6 +7886,17 @@
   "minutes": 60,
   "size": null,
   "title": "Vitaline - 10/09/2026 - 19:00"
+ },
+ "https://replay.rinse.fm/france/VonRiu031126(VBR).mp3": {
+  "channel": "france",
+  "date": "2026-12-03T19:00:00+00:00",
+  "genres": [
+   "minimal techno"
+  ],
+  "image": "https://image.rinse.fm/_/Von-Riu-031126.00_16_52_21.Still001_2026-12-03-201927_eqrl.jpg",
+  "minutes": 60,
+  "size": 138287741,
+  "title": "Rinse France Guest Show - 03/12/2026 - 19:00"
  },
  "https://replay.rinse.fm/france/WAHGWAANTYSHACEEINVITESANE100926(VBR).mp3": {
   "channel": "france",
@@ -10692,6 +10883,15 @@
   "minutes": 120,
   "size": 289104240,
   "title": "DJ Brockie - 02/09/2026 - 17:00"
+ },
+ "https://replay.rinse.fm/kool/DJBrockie021226_.mp3": {
+  "channel": "kool",
+  "date": "2026-12-02T17:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/DJ-Brockie-March-2023.jpeg",
+  "minutes": 120,
+  "size": 288485659,
+  "title": "DJ Brockie - 02/12/2026 - 17:00"
  },
  "https://replay.rinse.fm/kool/DJBrockie030724.mp3": {
   "channel": "kool",
@@ -14110,6 +14310,18 @@
   "size": 286306071,
   "title": "North Base - 02/09/2026 - 23:00"
  },
+ "https://replay.rinse.fm/kool/NorthBase021226.mp3": {
+  "channel": "kool",
+  "date": "2026-12-02T23:00:00+00:00",
+  "genres": [
+   "Jungle",
+   "Drum & Bass"
+  ],
+  "image": "https://image.rinse.fm/_/HO25_Tuesday_NB_GB-4-NORTHBASETVUK.jpg",
+  "minutes": 120,
+  "size": 287522250,
+  "title": "North Base - 02/12/2026 - 23:00"
+ },
  "https://replay.rinse.fm/kool/NorthBase030626.mp3": {
   "channel": "kool",
   "date": "2026-08-07T23:00:00+01:00",
@@ -16548,6 +16760,19 @@
   "size": 144010698,
   "title": "0079 - 18/09/2026 - 00:00"
  },
+ "https://replay.rinse.fm/swu/0079_031226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-03T21:00:00+00:00",
+  "genres": [
+   "Dubstep",
+   "Electronic",
+   "Dance"
+  ],
+  "image": "https://image.rinse.fm/_/0079_Dec_2026.jpg",
+  "minutes": 120,
+  "size": 288010138,
+  "title": "0079 - 03/12/2026 - 21:00"
+ },
  "https://replay.rinse.fm/swu/0079_051126.mp3": {
   "channel": "swu",
   "date": "2026-11-05T22:00:00+00:00",
@@ -17764,6 +17989,19 @@
   "size": 288008928,
   "title": "Ben Daley - 04/07/2026 - 07:00"
  },
+ "https://replay.rinse.fm/swu/BenDaley041226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-04T12:00:00+00:00",
+  "genres": [
+   "House",
+   "Garage",
+   "Old Skool"
+  ],
+  "image": "https://image.rinse.fm/_/BenDaley_DEC_2026.JPG",
+  "minutes": 120,
+  "size": 288010148,
+  "title": "Ben Daley - 04/12/2026 - 12:00"
+ },
  "https://replay.rinse.fm/swu/BenDaley070826.mp3": {
   "channel": "swu",
   "date": "2026-08-07T12:00:00+01:00",
@@ -18212,7 +18450,7 @@
    "Jungle",
    "Jump Up"
   ],
-  "image": "https://image.rinse.fm/_/Aries_NOV_2026.JPG",
+  "image": "https://image.rinse.fm/_/Aries_Dec_2026.JPG",
   "minutes": 120,
   "size": 288010176,
   "title": "Born On Road - 04/11/2026 - 21:00"
@@ -18299,6 +18537,19 @@
   "minutes": 120,
   "size": 288013105,
   "title": "Burt Cope - 04/09/2026 - 01:00"
+ },
+ "https://replay.rinse.fm/swu/BurtCope021226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-02T19:00:00+00:00",
+  "genres": [
+   "Garage",
+   "Bass",
+   "Electronic"
+  ],
+  "image": "https://image.rinse.fm/_/BURT-COPE-2ND-DECEMBER-2026-Burt-Cope.jpg",
+  "minutes": 120,
+  "size": 288009896,
+  "title": "Burt Cope - 02/12/2026 - 19:00"
  },
  "https://replay.rinse.fm/swu/BurtCope041126.mp3": {
   "channel": "swu",
@@ -18815,6 +19066,15 @@
   "minutes": 120,
   "size": 288012027,
   "title": "DJ Die presents GutterFunk - 25/11/2026 - 19:00"
+ },
+ "https://replay.rinse.fm/swu/DJLeeTX211224_FINAL.mp3": {
+  "channel": "swu",
+  "date": "2026-12-04T23:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/DJ-Lee.JPG",
+  "minutes": 60,
+  "size": 144012231,
+  "title": "Carbon Music with Jubei - 04/12/2026 - 23:00"
  },
  "https://replay.rinse.fm/swu/Daffy220826.mp3": {
   "channel": "swu",
@@ -19463,8 +19723,12 @@
  "https://replay.rinse.fm/swu/DontAdmitDefeat021226.mp3": {
   "channel": "swu",
   "date": "2026-12-02T16:00:00+00:00",
-  "genres": [],
-  "image": "https://image.rinse.fm/_/Apexape-May23-2.jpg",
+  "genres": [
+   "Disco",
+   "House",
+   "Multigenre"
+  ],
+  "image": "https://image.rinse.fm/_/DontAdmitDefeat_Dec_2026.png",
   "minutes": 120,
   "size": 288009895,
   "title": "Don't Admit Defeat - 02/12/2026 - 16:00"
@@ -20004,6 +20268,15 @@
   "size": 288009877,
   "title": "Felix Joy - 03/11/2026 - 10:00"
  },
+ "https://replay.rinse.fm/swu/FelixJoy031226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-03T10:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/FelixJoy2024.jpeg",
+  "minutes": 120,
+  "size": 288009877,
+  "title": "Felix Joy - 03/12/2026 - 10:00"
+ },
  "https://replay.rinse.fm/swu/FelixJoy040826.mp3": {
   "channel": "swu",
   "date": "2026-08-04T10:00:00+01:00",
@@ -20038,6 +20311,19 @@
   "minutes": 120,
   "size": 288008944,
   "title": "Felix Joy - 04/11/2026 - 10:00"
+ },
+ "https://replay.rinse.fm/swu/FelixJoy041226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-04T10:00:00+00:00",
+  "genres": [
+   "R&B",
+   "Disco",
+   "House"
+  ],
+  "image": "https://image.rinse.fm/_/FelixJoy_SEPTEMBER2024_2026-11-20-124331_xgws.png",
+  "minutes": 120,
+  "size": 288010178,
+  "title": "Felix Joy - 04/12/2026 - 10:00"
  },
  "https://replay.rinse.fm/swu/FelixJoy050826.mp3": {
   "channel": "swu",
@@ -23429,6 +23715,19 @@
   "size": 144009445,
   "title": "LMajor - 02/07/2026 - 23:00"
  },
+ "https://replay.rinse.fm/swu/LMajor031226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-03T23:00:00+00:00",
+  "genres": [
+   "Drum & Bass",
+   "Jungle",
+   "Bass"
+  ],
+  "image": "https://image.rinse.fm/_/LMajor_Dec_2026.png",
+  "minutes": 60,
+  "size": 144010665,
+  "title": "LMajor - 03/12/2026 - 23:00"
+ },
  "https://replay.rinse.fm/swu/LMajor051126.mp3": {
   "channel": "swu",
   "date": "2026-11-05T23:00:00+00:00",
@@ -23956,6 +24255,15 @@
   "minutes": 120,
   "size": 285610967,
   "title": "Marcus Nasty - 03/09/2026 - 14:00"
+ },
+ "https://replay.rinse.fm/swu/MarcusNasty031226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-03T14:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Marcus-Nasty-April-2025-Sarah-Poole.JPG",
+  "minutes": 120,
+  "size": 288009901,
+  "title": "Marcus Nasty - 03/12/2026 - 14:00"
  },
  "https://replay.rinse.fm/swu/MarcusNasty160726.mp3": {
   "channel": "swu",
@@ -24654,6 +24962,19 @@
   "size": 213375012,
   "title": "Neffa-T - 02/07/2026 - 18:00"
  },
+ "https://replay.rinse.fm/swu/NickyBlackmarket041226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-04T14:00:00+00:00",
+  "genres": [
+   "Drum & Bass",
+   "Jungle",
+   "Jump Up"
+  ],
+  "image": "https://image.rinse.fm/_/NickyBlackmarket_Dec_20226.jpg",
+  "minutes": 120,
+  "size": 288010164,
+  "title": "Nicky Blackmarket - 04/12/2026 - 14:00"
+ },
  "https://replay.rinse.fm/swu/NickyBlackmarket061126.mp3": {
   "channel": "swu",
   "date": "2026-11-06T14:00:00+00:00",
@@ -25160,6 +25481,19 @@
   "minutes": 120,
   "size": 288010200,
   "title": "PHIA500 - 17/09/2026 - 16:00"
+ },
+ "https://replay.rinse.fm/swu/PHIA500_031226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-03T16:00:00+00:00",
+  "genres": [
+   "Dance",
+   "Bass",
+   "Funky"
+  ],
+  "image": "https://image.rinse.fm/_/PRI_DEC_2026.jpg",
+  "minutes": 120,
+  "size": 288010168,
+  "title": "PHIA500 - 03/12/2026 - 16:00"
  },
  "https://replay.rinse.fm/swu/PHIA500_051126.mp3": {
   "channel": "swu",
@@ -26524,6 +26858,19 @@
   "size": 288010009,
   "title": "Ruth Royall & Euphonique - 20/11/2026 - 16:00"
  },
+ "https://replay.rinse.fm/swu/SALT031226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-03T12:00:00+00:00",
+  "genres": [
+   "Disco",
+   "House",
+   "Funky"
+  ],
+  "image": "https://image.rinse.fm/_/SALT_DEC_2026.jpeg",
+  "minutes": 120,
+  "size": 288009867,
+  "title": "SALT - 03/12/2026 - 12:00"
+ },
  "https://replay.rinse.fm/swu/SGP270726.mp3": {
   "channel": "swu",
   "date": "2026-07-27T19:00:00+01:00",
@@ -27863,6 +28210,17 @@
   "size": 299644622,
   "title": "Sufferah's Choice with Stryda - 23/09/2026 - 03:00"
  },
+ "https://replay.rinse.fm/swu/SubZero191224.mp3": {
+  "channel": "swu",
+  "date": "2026-12-04T00:00:00+00:00",
+  "genres": [
+   "Drum & Bass"
+  ],
+  "image": "https://image.rinse.fm/_/Copy-of-IMG_8908.jpg",
+  "minutes": 60,
+  "size": 144010793,
+  "title": "Born On Road - 04/12/2026 - 00:00"
+ },
  "https://replay.rinse.fm/swu/Submarine220626.mp3": {
   "channel": "swu",
   "date": "2026-06-22T21:00:00+01:00",
@@ -28355,6 +28713,15 @@
   "minutes": 120,
   "size": 288010943,
   "title": "The 3T'S - 12/08/2026 - 16:00"
+ },
+ "https://replay.rinse.fm/swu/TheSauce191223.mp3": {
+  "channel": "swu",
+  "date": "2026-12-04T19:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/2100-The-Sauce.jpg",
+  "minutes": 120,
+  "size": 288103918,
+  "title": "Sofa Sound Bristol - 04/12/2026 - 19:00"
  },
  "https://replay.rinse.fm/swu/Thys240724.mp3": {
   "channel": "swu",
@@ -33459,6 +33826,19 @@
   "size": 146686759,
   "title": "Eclecticist - 02/09/2026 - 13:00"
  },
+ "https://replay.rinse.fm/uk/Eclecticist021226.mp3": {
+  "channel": "uk",
+  "date": "2026-12-02T13:00:00+00:00",
+  "genres": [
+   "Dub",
+   "Bass",
+   "Presenters"
+  ],
+  "image": "https://image.rinse.fm/_/Eclecticist_021125_dsc02561-Eclectivity_2026-12-02-110556_uzwp.jpg",
+  "minutes": 60,
+  "size": 144666933,
+  "title": "Eclecticist - 02/12/2026 - 13:00"
+ },
  "https://replay.rinse.fm/uk/Eclecticist040226.mp3": {
   "channel": "uk",
   "date": "2026-10-14T12:00:00+01:00",
@@ -34332,6 +34712,19 @@
   "size": 144418302,
   "title": "Fever AM - 02/09/2026 - 22:00"
  },
+ "https://replay.rinse.fm/uk/FeverAM021226.mp3": {
+  "channel": "uk",
+  "date": "2026-12-02T22:00:00+00:00",
+  "genres": [
+   "Techno",
+   "Bass",
+   "Experimental"
+  ],
+  "image": "https://image.rinse.fm/_/FEVER-AM_RINSE-FM_CAPIUZ_SQ-Fever-AM.jpg",
+  "minutes": 60,
+  "size": 144030605,
+  "title": "Fever AM - 02/12/2026 - 22:00"
+ },
  "https://replay.rinse.fm/uk/FeverAM041126.mp3": {
   "channel": "uk",
   "date": "2026-11-04T22:00:00+00:00",
@@ -34714,6 +35107,19 @@
   "minutes": 60,
   "size": 144161197,
   "title": "George FitzGerald - 07/10/2026 - 19:00"
+ },
+ "https://replay.rinse.fm/uk/GeorgeFitzgerald021226.mp3": {
+  "channel": "uk",
+  "date": "2026-12-02T19:00:00+00:00",
+  "genres": [
+   "Electronic",
+   "House",
+   "Techno"
+  ],
+  "image": "https://image.rinse.fm/_/GeorgeFitz_Phonox_Nov26_%40benedictpriddy_-03696.jpg",
+  "minutes": 60,
+  "size": 144053333,
+  "title": "George FitzGerald - 02/12/2026 - 19:00"
  },
  "https://replay.rinse.fm/uk/Ghoulish050626.mp3": {
   "channel": "uk",
@@ -35966,6 +36372,18 @@
   "minutes": 60,
   "size": 119318763,
   "title": "Jumbi - 30/09/2026 - 13:00"
+ },
+ "https://replay.rinse.fm/uk/Jumbi021226.mp3": {
+  "channel": "uk",
+  "date": "2026-12-02T14:00:00+00:00",
+  "genres": [
+   "Afrobeat",
+   "Hip-Hop"
+  ],
+  "image": "https://image.rinse.fm/_/Copy-of-_MG_0419-Large-Rudi-Minto-De-Wijs.jpeg",
+  "minutes": 60,
+  "size": 144111883,
+  "title": "Jumbi - 02/12/2026 - 14:00"
  },
  "https://replay.rinse.fm/uk/Jumbi041126.mp3": {
   "channel": "uk",
@@ -37537,6 +37955,15 @@
   "minutes": 60,
   "size": 142266069,
   "title": "Mr. Redley - 03/09/2026 - 14:00"
+ },
+ "https://replay.rinse.fm/uk/MrRedley031226.mp3": {
+  "channel": "uk",
+  "date": "2026-12-03T14:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Mr-Redley-October-2023-1_2023-10-03-224856_xmes.jpeg",
+  "minutes": 60,
+  "size": 143872887,
+  "title": "Mr. Redley - 03/12/2026 - 14:00"
  },
  "https://replay.rinse.fm/uk/MrRedley040626.mp3": {
   "channel": "uk",
@@ -42233,6 +42660,19 @@
   "size": 289762562,
   "title": "Utopia Presents - 02/09/2026 - 15:00"
  },
+ "https://replay.rinse.fm/uk/UtopiaPresents021226.mp3": {
+  "channel": "uk",
+  "date": "2026-12-02T15:00:00+00:00",
+  "genres": [
+   "Soul",
+   "Jazz",
+   "House"
+  ],
+  "image": "https://image.rinse.fm/_/IMG_9652-Utopia-Presents.jpg",
+  "minutes": 120,
+  "size": 286499342,
+  "title": "Utopia Presents - 02/12/2026 - 15:00"
+ },
  "https://replay.rinse.fm/uk/UtopiaPresents041126.mp3": {
   "channel": "uk",
   "date": "2026-11-04T15:00:00+00:00",
@@ -42757,6 +43197,19 @@
   "minutes": 120,
   "size": 280228907,
   "title": "Yazmin Lacey - 03/09/2026 - 10:00"
+ },
+ "https://replay.rinse.fm/uk/YazminLacey031226.mp3": {
+  "channel": "uk",
+  "date": "2026-12-03T10:00:00+00:00",
+  "genres": [
+   "Dub",
+   "Latin",
+   "Jazz"
+  ],
+  "image": "https://image.rinse.fm/_/bonita_v1_-7-Santiago-Morales.JPG",
+  "minutes": 120,
+  "size": 287891061,
+  "title": "Yazmin Lacey - 03/12/2026 - 10:00"
  },
  "https://replay.rinse.fm/uk/YazminLacey060826.mp3": {
   "channel": "uk",
@@ -43321,6 +43774,18 @@
   "minutes": 60,
   "size": 144549922,
   "title": "Riria - 02/09/2026 - 20:00"
+ },
+ "https://replay.rinse.fm/uk/riria021226.mp3": {
+  "channel": "uk",
+  "date": "2026-12-02T20:00:00+00:00",
+  "genres": [
+   "Garage",
+   "Bass"
+  ],
+  "image": "https://image.rinse.fm/_/DSC02993-R-F.jpg",
+  "minutes": 60,
+  "size": 144352469,
+  "title": "Riria - 02/12/2026 - 20:00"
  },
  "https://replay.rinse.fm/uk/riria041126.mp3": {
   "channel": "uk",

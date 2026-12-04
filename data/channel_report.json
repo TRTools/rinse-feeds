@@ -1,6 +1,6 @@
 {
  "france": {
-  "count": 37,
+  "count": 43,
   "sample_fields": {
    "channel": [
     {
@@ -26,10 +26,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/france/2muchinvite2hot2play070926(VBR).mp3"
+  "sample_url": "https://replay.rinse.fm/france/Harounb2bNahash_041226(VBR).mp3"
  },
  "kool": {
-  "count": 22,
+  "count": 17,
   "sample_fields": {
    "channel": [
     {
@@ -55,10 +55,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/kool/Enta01122026.mp3"
+  "sample_url": "https://replay.rinse.fm/kool/NorthBase021226.mp3"
  },
  "swu": {
-  "count": 85,
+  "count": 95,
   "sample_fields": {
    "channel": [
     {
@@ -84,10 +84,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/swu/FirenzePhoneix021226.mp3"
+  "sample_url": "https://replay.rinse.fm/swu/SALT031226.mp3"
  },
  "uk": {
-  "count": 42,
+  "count": 48,
   "sample_fields": {
    "channel": [
     {
@@ -113,6 +113,6 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/uk/ESC021226.mp3"
+  "sample_url": "https://replay.rinse.fm/uk/HueyMnemonic061126.mp3"
  }
 }

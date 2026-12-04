@@ -12,6 +12,46 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/swu.jpg?v=349c5b9a</url><title>SWU FM</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/swu.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Carbon Music with Jubei - 04/12/2026 - 23:00</title>
+<description>SWU FM, broadcast 04 Dec 2026 23:00</description>
+<enclosure url="https://replay.rinse.fm/swu/DJLeeTX211224_FINAL.mp3" length="144012231" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144012231</guid>
+<pubDate>Fri, 04 Dec 2026 23:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/DJ-Lee.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Sofa Sound Bristol - 04/12/2026 - 19:00</title>
+<description>SWU FM, broadcast 04 Dec 2026 19:00</description>
+<enclosure url="https://replay.rinse.fm/swu/TheSauce191223.mp3" length="288103918" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288103918</guid>
+<pubDate>Fri, 04 Dec 2026 19:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/2100-The-Sauce.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>0079 - 03/12/2026 - 21:00</title>
+<description>SWU FM, broadcast 03 Dec 2026 21:00. Dubstep, Electronic, Dance</description>
+<enclosure url="https://replay.rinse.fm/swu/0079_031226.mp3" length="288010138" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288010138</guid>
+<pubDate>Thu, 03 Dec 2026 21:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/0079_Dec_2026.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>PHIA500 - 03/12/2026 - 16:00</title>
+<description>SWU FM, broadcast 03 Dec 2026 16:00. Dance, Bass, Funky</description>
+<enclosure url="https://replay.rinse.fm/swu/PHIA500_031226.mp3" length="288010168" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288010168</guid>
+<pubDate>Thu, 03 Dec 2026 16:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/PRI_DEC_2026.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>Jurango - 01/12/2026 - 18:00</title>
 <description>SWU FM, broadcast 01 Dec 2026 18:00</description>
 <enclosure url="https://replay.rinse.fm/swu/Jurango011226.mp3" length="144009999" type="audio/mpeg"/>
@@ -1069,7 +1109,7 @@
 <pubDate>Wed, 04 Nov 2026 21:00:00 +0000</pubDate>
 <itunes:author>SWU FM</itunes:author>
 <itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Aries_NOV_2026.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
+<itunes:image href="https://image.rinse.fm/_/Aries_Dec_2026.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 <item>
 <title>Scruz - 04/11/2026 - 18:00</title>
@@ -2970,46 +3010,6 @@
 <itunes:author>SWU FM</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/Ben-Daley-June-2023_1.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Rodney - 03/09/2026 - 12:00</title>
-<description>SWU FM, broadcast 03 Sep 2026 12:00</description>
-<enclosure url="https://replay.rinse.fm/swu/NYEtoNYDRodneyTX311224_FINAL.mp3" length="144011736" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-144011736</guid>
-<pubDate>Thu, 03 Sep 2026 12:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Rodney5-June-23-James-OHare.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Burt Cope - 04/09/2026 - 01:00</title>
-<description>SWU FM, broadcast 02 Sep 2026 19:00. Drum &amp; Bass, Bass, Dubstep</description>
-<enclosure url="https://replay.rinse.fm/swu/BurtCope020926.mp3" length="288013105" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288013105</guid>
-<pubDate>Wed, 02 Sep 2026 19:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/ANAIS-AUGUST-2026-Burt-Cope.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Scruz - 02/09/2026 - 18:00</title>
-<description>SWU FM, broadcast 02 Sep 2026 18:00. House, Garage</description>
-<enclosure url="https://replay.rinse.fm/swu/Scruz020926.mp3" length="144011464" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-144011464</guid>
-<pubDate>Wed, 02 Sep 2026 18:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/scruz-Sept-2026.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Don't Admit Defeat - 02/09/2026 - 16:00</title>
-<description>SWU FM, broadcast 02 Sep 2026 16:00. House, Disco, Multigenre</description>
-<enclosure url="https://replay.rinse.fm/swu/DontAdmitDefeat020926.mp3" length="288012070" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288012070</guid>
-<pubDate>Wed, 02 Sep 2026 16:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/DAD_SEPT_2026.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>
