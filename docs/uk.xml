@@ -12,6 +12,26 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/uk.jpg?v=543baf20</url><title>Rinse FM</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/uk.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Morf - 24/11/2026 - 13:00</title>
+<description>Rinse FM, broadcast 05 Dec 2026 13:00</description>
+<enclosure url="https://replay.rinse.fm/uk/Morf241126_.mp3" length="144453811" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144453811</guid>
+<pubDate>Sat, 05 Dec 2026 13:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/IMG_6005-Morfo-Peyiazis.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Hi-Fidelity - 14/03/2026 - 11:00</title>
+<description>Rinse FM, broadcast 05 Dec 2026 11:00</description>
+<enclosure url="https://replay.rinse.fm/uk/Hi-Fidelity140326.mp3" length="287900212" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-287900212</guid>
+<pubDate>Sat, 05 Dec 2026 11:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/1_2025-06-06-164623_tfye.png?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>bullet tooth - 03/12/2026 - 20:00</title>
 <description>Rinse FM, broadcast 03 Dec 2026 20:00. Garage, House</description>
 <enclosure url="https://replay.rinse.fm/BulletTooth031226.mp3" length="126324300" type="audio/mpeg"/>
@@ -2990,26 +3010,6 @@
 <itunes:author>Rinse FM</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/IMG_2005-Oscar-Farrell.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Ive Lovers - 17/10/2026 - 16:00</title>
-<description>Rinse FM, broadcast 17 Oct 2026 16:00. Garage, House, Oldskool</description>
-<enclosure url="https://replay.rinse.fm/uk/IveLovers171026_.mp3" length="142913561" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-142913561</guid>
-<pubDate>Sat, 17 Oct 2026 16:00:00 +0100</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/luuk-shoot-6-maes-doornbos.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Bruce Tantum - 17/10/2026 - 15:00</title>
-<description>Rinse FM, broadcast 17 Oct 2026 15:00. Talk, House, Soul</description>
-<enclosure url="https://replay.rinse.fm/uk/BruceTantum171026.mp3" length="143025414" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-143025414</guid>
-<pubDate>Sat, 17 Oct 2026 15:00:00 +0100</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Shot-by-Jihoon-Kang-001-Bruce-Tantum.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

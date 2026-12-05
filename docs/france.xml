@@ -12,13 +12,54 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/france.jpg?v=423662cb</url><title>Rinse France</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/france.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>RAAR - 05/12/2026 - 18:00</title>
+<description>Rinse France, broadcast 05 Dec 2026 18:00. Bass, Techno, Electro</description>
+<enclosure url="https://replay.rinse.fm/france/RAAR051226.mp3" length="77097777" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-77097777</guid>
+<pubDate>Sat, 05 Dec 2026 18:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/IMG_3551-LOUISAHHH-Pillot.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Rama - 05/12/2026 - 17:00</title>
+<description>Rinse France, broadcast 05 Dec 2026 17:00. Experiental, Rap, Bass</description>
+<enclosure url="https://replay.rinse.fm/france/Rama051226(VBR).mp3" length="120725122" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-120725122</guid>
+<pubDate>Sat, 05 Dec 2026 17:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Rama-Decembre-2026-Rama-Mahanna.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Rinse France Guest Show - 05/12/2026 - 15:00</title>
+<description>Rinse France, broadcast 05 Dec 2026 15:00. House</description>
+<enclosure url="https://replay.rinse.fm/france/Blackhouse051226(320).mp3" length="144719722" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144719722</guid>
+<pubDate>Sat, 05 Dec 2026 15:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Blackhouse-051226.00_48_42_11.Still001.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Rinse France Guest Show - 05/12/2026 - 14:00</title>
+<description>Rinse France, broadcast 05 Dec 2026 14:00. Bass, Dub, Electronic</description>
+<enclosure url="https://replay.rinse.fm/france/YOKOTHEMOON(320).mp3" length="137594594" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-137594594</guid>
+<pubDate>Sat, 05 Dec 2026 14:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/yokothemoon-2026-yoko-the-moon.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>Rinse France Guest Show - 04/12/2026 - 20:00</title>
-<description>Rinse France, broadcast 04 Dec 2026 20:00</description>
+<description>Rinse France, broadcast 04 Dec 2026 20:00. Drum &amp; Bass, Jungle, Bass</description>
 <enclosure url="https://replay.rinse.fm/france/Harounb2bNahash_041226(VBR).mp3" length="132994142" type="audio/mpeg"/>
 <guid isPermaLink="false">rinse-size-132994142</guid>
 <pubDate>Fri, 04 Dec 2026 20:00:00 +0000</pubDate>
 <itunes:author>Rinse France</itunes:author>
 <itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/IMG_6888-Haroun-Ben-Hmida.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 <item>
 <title>Mariad - 04/12/2026 - 19:00</title>
@@ -2964,46 +3005,6 @@
 <itunes:author>Rinse France</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/77f17e3d-7776-47e4-babc-ab0660b66528-Candice-Demirdjibashian.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Technopol - 30/09/2026 - 14:00</title>
-<description>Rinse France, broadcast 30 Sep 2026 14:00. Talk</description>
-<enclosure url="https://replay.rinse.fm/france/Technopol(VBR)300926.mp3" length="142055961" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-142055961</guid>
-<pubDate>Wed, 30 Sep 2026 14:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/WhatsApp-Image-2026-09-30-at-12.21.33-Candice-Demirdjibashian.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Samia - 29/09/2026 - 20:00</title>
-<description>Rinse France, broadcast 29 Sep 2026 20:00. Multigenre, Latin, House</description>
-<enclosure url="https://replay.rinse.fm/france/Samia290926(VBR).mp3" length="144289560" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-144289560</guid>
-<pubDate>Tue, 29 Sep 2026 20:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/SAMIA-2024-1-1-Good-Faces.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Rinse France Guest Show - 29/09/2026 - 19:00</title>
-<description>Rinse France, broadcast 29 Sep 2026 19:00. Bass, Electronic, Experimental</description>
-<enclosure url="https://replay.rinse.fm/france/TinaTornade290926(320).mp3" length="133767968" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-133767968</guid>
-<pubDate>Tue, 29 Sep 2026 19:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Artwork-Mala-Sangre-La-chambre-des-e%CC%81chos-Armelle.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>La Connect’ avec Le Kaiju - 29/09/2026 - 18:00</title>
-<description>Rinse France, broadcast 29 Sep 2026 18:00. Bass, Breakbeat, Mutligenre</description>
-<enclosure url="https://replay.rinse.fm/france/LeKaiju290926(320).mp3" length="126579086" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-126579086</guid>
-<pubDate>Tue, 29 Sep 2026 18:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Le-Kaiju-92026-Clem-Mbaye.png?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

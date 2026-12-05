@@ -1,7 +1,7 @@
 {
  "entry": {
   "__typename": "episode_episode_Entry",
-  "artistTitle": null,
+  "artistTitle": "Hi-Fidelity with Cafe 1001",
   "channel": [
    {
     "__typename": "channel_channel_Entry",
@@ -25,49 +25,15 @@
     "title": "UK"
    }
   ],
-  "displayTitle": "invites Something Blue",
-  "episodeDate": "2026-11-06T00:00:00+00:00",
-  "episodeLength": 60,
-  "episodeTime": "2026-12-04T23:00:00+00:00",
-  "extract": "Huey Mnemonic invites fellow Motor City sound purveyor Something Blue for a guest mix",
-  "featuredImage": [
-   {
-    "__typename": "media_Asset",
-    "filename": "somethingblue_rinse-Subsonic-Ebonics_2026-11-05-122306_dbhl.jpg",
-    "focalPoint": [
-     0.5,
-     0.5
-    ],
-    "hasFocalPoint": false,
-    "height": 1295,
-    "width": 1019
-   }
-  ],
-  "fileUrl": "https://replay.rinse.fm/uk/HueyMnemonic061126.mp3",
-  "genreTag": [
-   {
-    "__typename": "genre_Tag",
-    "isFeaturedTag": true,
-    "isVisibleTag": true,
-    "slug": "techno",
-    "title": "Techno"
-   },
-   {
-    "__typename": "genre_Tag",
-    "isFeaturedTag": true,
-    "isVisibleTag": true,
-    "slug": "electro",
-    "title": "Electro"
-   },
-   {
-    "__typename": "genre_Tag",
-    "isFeaturedTag": false,
-    "isVisibleTag": false,
-    "slug": "multigenre",
-    "title": "Multigenre"
-   }
-  ],
-  "id": "2321493",
+  "displayTitle": null,
+  "episodeDate": "2026-03-14T00:00:00+00:00",
+  "episodeLength": 120,
+  "episodeTime": "2026-12-05T11:00:00+00:00",
+  "extract": null,
+  "featuredImage": [],
+  "fileUrl": "https://replay.rinse.fm/uk/Hi-Fidelity140326.mp3",
+  "genreTag": [],
+  "id": "2249324",
   "isRebroadcast": false,
   "parentShow": [
    {
@@ -79,49 +45,33 @@
      }
     ],
     "defaultEpisodeImage": [],
-    "extract": "Hard music from a hard place.",
+    "extract": "Hi-Fidelity. A selection of some our favourite listening bars throughout London to take the reigns over the course of 2 hours. Lock in Saturdays 11AM-1PM.",
     "featuredImage": [
      {
       "__typename": "media_Asset",
-      "filename": "Huey-Mnemonic-May-2025.jpg",
+      "filename": "1_2025-06-06-164623_tfye.png",
       "focalPoint": [
        0.5,
        0.5
       ],
       "hasFocalPoint": false,
-      "height": 3744,
-      "width": 5616
+      "height": 600,
+      "width": 1050
      }
     ],
-    "genreTag": [
-     {
-      "__typename": "genre_Tag",
-      "slug": "techno",
-      "title": "Techno"
-     },
-     {
-      "__typename": "genre_Tag",
-      "slug": "electro",
-      "title": "Electro"
-     },
-     {
-      "__typename": "genre_Tag",
-      "slug": "multigenre",
-      "title": "Multigenre"
-     }
-    ],
-    "id": "2155101",
+    "genreTag": [],
+    "id": "2159022",
     "showStatus": "highlighted",
-    "slug": "huey-mnemonic",
-    "title": "Huey Mnemonic",
-    "url": "https://admin.rinse.fm/shows/huey-mnemonic"
+    "slug": "hi-fidelity",
+    "title": "Hi-Fidelity",
+    "url": "https://admin.rinse.fm/shows/hi-fidelity"
    }
   ],
-  "slug": "huey-mnemonic-06-11-2026-2300",
+  "slug": "hi-fidelity-14-03-2026-1100",
   "subtitle": null,
-  "title": "Huey Mnemonic - 06/11/2026 - 23:00",
+  "title": "Hi-Fidelity - 14/03/2026 - 11:00",
   "youtubeStreamUrl": null
  },
- "image": "https://image.rinse.fm/_/somethingblue_rinse-Subsonic-Ebonics_2026-11-05-122306_dbhl.jpg",
- "image_found_at": ".featuredImage.filename"
+ "image": "https://image.rinse.fm/_/1_2025-06-06-164623_tfye.png",
+ "image_found_at": ".parentShow.featuredImage.filename"
 }

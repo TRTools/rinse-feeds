@@ -973,6 +973,17 @@
   "size": null,
   "title": "Bé. - 19/07/2026 - 15:00"
  },
+ "https://replay.rinse.fm/france/Blackhouse051226(320).mp3": {
+  "channel": "france",
+  "date": "2026-12-05T15:00:00+00:00",
+  "genres": [
+   "House"
+  ],
+  "image": "https://image.rinse.fm/_/Blackhouse-051226.00_48_42_11.Still001.jpg",
+  "minutes": 60,
+  "size": 144719722,
+  "title": "Rinse France Guest Show - 05/12/2026 - 15:00"
+ },
  "https://replay.rinse.fm/france/BlacksquareClub080926(VBR).mp3": {
   "channel": "france",
   "date": "2026-09-09T14:00:00+01:00",
@@ -2725,8 +2736,12 @@
  "https://replay.rinse.fm/france/Harounb2bNahash_041226(VBR).mp3": {
   "channel": "france",
   "date": "2026-12-04T20:00:00+00:00",
-  "genres": [],
-  "image": null,
+  "genres": [
+   "Drum & Bass",
+   "Jungle",
+   "Bass"
+  ],
+  "image": "https://image.rinse.fm/_/IMG_6888-Haroun-Ben-Hmida.jpg",
   "minutes": 60,
   "size": 132994142,
   "title": "Rinse France Guest Show - 04/12/2026 - 20:00"
@@ -6177,6 +6192,19 @@
   "size": 140300801,
   "title": "Queer Cult - 18/09/2026 - 16:00"
  },
+ "https://replay.rinse.fm/france/RAAR051226.mp3": {
+  "channel": "france",
+  "date": "2026-12-05T18:00:00+00:00",
+  "genres": [
+   "Bass",
+   "Techno",
+   "Electro"
+  ],
+  "image": "https://image.rinse.fm/_/IMG_3551-LOUISAHHH-Pillot.jpeg",
+  "minutes": 60,
+  "size": 77097777,
+  "title": "RAAR - 05/12/2026 - 18:00"
+ },
  "https://replay.rinse.fm/france/RAARSHOWevilhostisback050926(VBR).mp3": {
   "channel": "france",
   "date": "2026-09-05T18:00:00+01:00",
@@ -6263,6 +6291,19 @@
   "minutes": 60,
   "size": 117066218,
   "title": "Rama - 05/09/2026 - 17:00"
+ },
+ "https://replay.rinse.fm/france/Rama051226(VBR).mp3": {
+  "channel": "france",
+  "date": "2026-12-05T17:00:00+00:00",
+  "genres": [
+   "Experiental",
+   "Rap",
+   "Bass"
+  ],
+  "image": "https://image.rinse.fm/_/Rama-Decembre-2026-Rama-Mahanna.jpg",
+  "minutes": 60,
+  "size": 120725122,
+  "title": "Rama - 05/12/2026 - 17:00"
  },
  "https://replay.rinse.fm/france/RamaTakeoverbyArturMPuga031026(VBR).mp3": {
   "channel": "france",
@@ -8100,6 +8141,19 @@
   "minutes": 60,
   "size": 82639223,
   "title": "WEDOMiEL - 25/11/2026 - 15:00"
+ },
+ "https://replay.rinse.fm/france/YOKOTHEMOON(320).mp3": {
+  "channel": "france",
+  "date": "2026-12-05T14:00:00+00:00",
+  "genres": [
+   "Bass",
+   "Dub",
+   "Electronic"
+  ],
+  "image": "https://image.rinse.fm/_/yokothemoon-2026-yoko-the-moon.jpg",
+  "minutes": 60,
+  "size": 137594594,
+  "title": "Rinse France Guest Show - 05/12/2026 - 14:00"
  },
  "https://replay.rinse.fm/france/YaelOhayon19926(320).mp3": {
   "channel": "france",
@@ -18211,6 +18265,19 @@
   "size": 288009924,
   "title": "Big Miz - 13/08/2026 - 03:00"
  },
+ "https://replay.rinse.fm/swu/BillyBunterTX241224_FINAL.mp3": {
+  "channel": "swu",
+  "date": "2026-12-05T21:00:00+00:00",
+  "genres": [
+   "Jungle",
+   "Hardcore",
+   "Breakbeat"
+  ],
+  "image": "https://image.rinse.fm/_/Billy-Daniel-Bunter.JPG",
+  "minutes": 60,
+  "size": 144010875,
+  "title": "Hardcore Energy - 24/12/2024 - 21:00"
+ },
  "https://replay.rinse.fm/swu/Blacksmith&Frenic011126.mp3": {
   "channel": "swu",
   "date": "2026-11-01T12:00:00+00:00",
@@ -21951,6 +22018,18 @@
   "size": 288010273,
   "title": "Hardcore Energy - 04/09/2026 - 21:00"
  },
+ "https://replay.rinse.fm/swu/HardcoreEnergy051225.mp3": {
+  "channel": "swu",
+  "date": "2026-12-05T00:00:00+00:00",
+  "genres": [
+   "Hardcore",
+   "Jungle"
+  ],
+  "image": "https://image.rinse.fm/_/Hardcore-Energy-3-w-Origin8a-Propa.jpg",
+  "minutes": 120,
+  "size": 288008930,
+  "title": "Hardcore Energy - 05/12/2026 - 00:00"
+ },
  "https://replay.rinse.fm/swu/HardcoreEnergy070826.mp3": {
   "channel": "swu",
   "date": "2026-08-07T21:00:00+01:00",
@@ -22947,6 +23026,19 @@
   "minutes": 60,
   "size": 144010423,
   "title": "Janaway - 06/09/2026 - 01:00"
+ },
+ "https://replay.rinse.fm/swu/Janaway041226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-04T20:00:00+00:00",
+  "genres": [
+   "Jungle",
+   "Drum & Bass",
+   "Electronic"
+  ],
+  "image": "https://image.rinse.fm/_/Janaway_SEPT_2026.jpg",
+  "minutes": 60,
+  "size": 144010426,
+  "title": "Janaway - 04/12/2026 - 20:00"
  },
  "https://replay.rinse.fm/swu/Janaway050626.mp3": {
   "channel": "swu",
@@ -26781,6 +26873,19 @@
   "minutes": 120,
   "size": 288009008,
   "title": "Ruth Royall, APH & Euphonique - 05/07/2026 - 03:00"
+ },
+ "https://replay.rinse.fm/swu/RuthRoyall041226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-04T16:00:00+00:00",
+  "genres": [
+   "Drum & Bass",
+   "Bass",
+   "Presenters"
+  ],
+  "image": "https://image.rinse.fm/_/Savannah_December_2026.jpg",
+  "minutes": 120,
+  "size": 288009979,
+  "title": "Ruth Royall & Euphonique - 04/12/2026 - 16:00"
  },
  "https://replay.rinse.fm/swu/RuthRoyall061126.mp3": {
   "channel": "swu",
@@ -35536,6 +35641,15 @@
   "size": 288216884,
   "title": "Hi-Fidelity - 11/04/2026 - 11:00"
  },
+ "https://replay.rinse.fm/uk/Hi-Fidelity140326.mp3": {
+  "channel": "uk",
+  "date": "2026-12-05T11:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/1_2025-06-06-164623_tfye.png",
+  "minutes": 120,
+  "size": 287900212,
+  "title": "Hi-Fidelity - 14/03/2026 - 11:00"
+ },
  "https://replay.rinse.fm/uk/Hi-Fidelity180426.mp3": {
   "channel": "uk",
   "date": "2026-08-29T11:00:00+01:00",
@@ -37846,6 +37960,15 @@
   "minutes": 60,
   "size": 141735427,
   "title": "Morf - 05/11/2025 - 13:00"
+ },
+ "https://replay.rinse.fm/uk/Morf241126_.mp3": {
+  "channel": "uk",
+  "date": "2026-12-05T13:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/IMG_6005-Morfo-Peyiazis.jpg",
+  "minutes": 60,
+  "size": 144453811,
+  "title": "Morf - 24/11/2026 - 13:00"
  },
  "https://replay.rinse.fm/uk/Morf25082026.mp3": {
   "channel": "uk",

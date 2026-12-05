@@ -12,6 +12,26 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/swu.jpg?v=349c5b9a</url><title>SWU FM</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/swu.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Hardcore Energy - 24/12/2024 - 21:00</title>
+<description>SWU FM, broadcast 05 Dec 2026 21:00. Jungle, Hardcore, Breakbeat</description>
+<enclosure url="https://replay.rinse.fm/swu/BillyBunterTX241224_FINAL.mp3" length="144010875" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144010875</guid>
+<pubDate>Sat, 05 Dec 2026 21:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Billy-Daniel-Bunter.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Hardcore Energy - 05/12/2026 - 00:00</title>
+<description>SWU FM, broadcast 05 Dec 2026 00:00. Hardcore, Jungle</description>
+<enclosure url="https://replay.rinse.fm/swu/HardcoreEnergy051225.mp3" length="288008930" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288008930</guid>
+<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Hardcore-Energy-3-w-Origin8a-Propa.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>Carbon Music with Jubei - 04/12/2026 - 23:00</title>
 <description>SWU FM, broadcast 04 Dec 2026 23:00</description>
 <enclosure url="https://replay.rinse.fm/swu/DJLeeTX211224_FINAL.mp3" length="144012231" type="audio/mpeg"/>
@@ -30,6 +50,16 @@
 <itunes:author>SWU FM</itunes:author>
 <itunes:duration>7200</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/2100-The-Sauce.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Ruth Royall &amp; Euphonique - 04/12/2026 - 16:00</title>
+<description>SWU FM, broadcast 04 Dec 2026 16:00. Drum &amp; Bass, Bass, Presenters</description>
+<enclosure url="https://replay.rinse.fm/swu/RuthRoyall041226.mp3" length="288009979" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288009979</guid>
+<pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Savannah_December_2026.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 <item>
 <title>0079 - 03/12/2026 - 21:00</title>
@@ -2980,36 +3010,6 @@
 <itunes:author>SWU FM</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/Dismantle_01.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>PHIA500 - 17/09/2026 - 16:00</title>
-<description>SWU FM, broadcast 03 Sep 2026 16:00. Jungle, Hardcore, Dance</description>
-<enclosure url="https://replay.rinse.fm/swu/PHIA500_030926.mp3" length="288010200" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288010200</guid>
-<pubDate>Thu, 03 Sep 2026 16:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/PHIA500-GRACE-WOLFE-sep-26-IDK-LOL.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Marcus Nasty - 03/09/2026 - 14:00</title>
-<description>SWU FM, broadcast 03 Sep 2026 14:00. Funky, Amapiano, Afrobeat</description>
-<enclosure url="https://replay.rinse.fm/swu/MarcusNasty030926.mp3" length="285610967" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-285610967</guid>
-<pubDate>Thu, 03 Sep 2026 14:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/MarcusNasty_Sept_26.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Ben Daley - 03/09/2026 - 13:00</title>
-<description>SWU FM, broadcast 03 Sep 2026 13:00</description>
-<enclosure url="https://replay.rinse.fm/swu/BenDaleyTX010125_FINAL.mp3" length="144015592" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-144015592</guid>
-<pubDate>Thu, 03 Sep 2026 13:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Ben-Daley-June-2023_1.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>
