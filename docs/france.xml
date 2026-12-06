@@ -12,6 +12,26 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/france.jpg?v=423662cb</url><title>Rinse France</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/france.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>kIM0 presents POV - 06/12/2026 - 17:00</title>
+<description>Rinse France, broadcast 06 Dec 2026 17:00. Electronic, Techno, Afrobeat</description>
+<enclosure url="https://replay.rinse.fm/france/kIM0inviteNOIZEYKIDS041226(VBR).mp3" length="145792324" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-145792324</guid>
+<pubDate>Sun, 06 Dec 2026 17:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/DSC09917-copy-Kim-Huynh.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>GEE LEE - 06/12/2026 - 16:00</title>
+<description>Rinse France, broadcast 06 Dec 2026 16:00. House, Disco, Hiphop</description>
+<enclosure url="https://replay.rinse.fm/france/GeeLee061226(320).mp3" length="152215398" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-152215398</guid>
+<pubDate>Sun, 06 Dec 2026 16:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/GEELEE_December-2026-Alexandra-Nadeau.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>RAAR - 05/12/2026 - 18:00</title>
 <description>Rinse France, broadcast 05 Dec 2026 18:00. Bass, Techno, Electro</description>
 <enclosure url="https://replay.rinse.fm/france/RAAR051226.mp3" length="77097777" type="audio/mpeg"/>
@@ -2985,26 +3005,6 @@
 <itunes:author>Rinse France</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/Screenshot-2026-09-30-at-16.34.39-Le%CC%81na-Daniel.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>PEW TAKEOVER - 30/09/2026 - 16:00</title>
-<description>Rinse France, broadcast 30 Sep 2026 16:00. Dubstep, Bass, Presenters</description>
-<enclosure url="https://replay.rinse.fm/france/FemmeBassMafia300926(VBR).mp3" length="286967176" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-286967176</guid>
-<pubDate>Wed, 30 Sep 2026 16:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Femme-Bass-Mafia-Septembre-2026-Lilia-van-Beukering.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>PEW TAKEOVER - 30/09/2026 - 15:00</title>
-<description>Rinse France, broadcast 30 Sep 2026 15:00. Techno</description>
-<enclosure url="https://replay.rinse.fm/france/PEW26TakeoverwGabborpourErrancesNocturnes300926.(VBR).mp3" length="144150418" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-144150418</guid>
-<pubDate>Wed, 30 Sep 2026 15:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/77f17e3d-7776-47e4-babc-ab0660b66528-Candice-Demirdjibashian.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

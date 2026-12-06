@@ -973,6 +973,15 @@
   "size": null,
   "title": "Bé. - 19/07/2026 - 15:00"
  },
+ "https://replay.rinse.fm/france/Bé_061226(VBR).mp3": {
+  "channel": "france",
+  "date": "2026-12-06T14:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/IMG_1592.jpeg",
+  "minutes": 60,
+  "size": null,
+  "title": "Bé. - 06/12/2026 - 14:00"
+ },
  "https://replay.rinse.fm/france/Blackhouse051226(320).mp3": {
   "channel": "france",
   "date": "2026-12-05T15:00:00+00:00",
@@ -2487,6 +2496,19 @@
   "minutes": 60,
   "size": 145173623,
   "title": "Rinse France Guest Show - 30/10/2026 - 15:00"
+ },
+ "https://replay.rinse.fm/france/GeeLee061226(320).mp3": {
+  "channel": "france",
+  "date": "2026-12-06T16:00:00+00:00",
+  "genres": [
+   "House",
+   "Disco",
+   "Hiphop"
+  ],
+  "image": "https://image.rinse.fm/_/GEELEE_December-2026-Alexandra-Nadeau.jpg",
+  "minutes": 60,
+  "size": 152215398,
+  "title": "GEE LEE - 06/12/2026 - 16:00"
  },
  "https://replay.rinse.fm/france/GiammarcoOrsinipresHypnoticaRomantica301026(VBR).mp3": {
   "channel": "france",
@@ -8516,6 +8538,19 @@
   "minutes": 60,
   "size": 109545341,
   "title": "kIM0 presents POV - 05/07/2026 - 17:00"
+ },
+ "https://replay.rinse.fm/france/kIM0inviteNOIZEYKIDS041226(VBR).mp3": {
+  "channel": "france",
+  "date": "2026-12-06T17:00:00+00:00",
+  "genres": [
+   "Electronic",
+   "Techno",
+   "Afrobeat"
+  ],
+  "image": "https://image.rinse.fm/_/DSC09917-copy-Kim-Huynh.jpg",
+  "minutes": 60,
+  "size": 145792324,
+  "title": "kIM0 presents POV - 06/12/2026 - 17:00"
  },
  "https://replay.rinse.fm/france/kIM0presentsPOVPerfectBlue041026(VBR).mp3": {
   "channel": "france",
@@ -16866,6 +16901,19 @@
   "size": 144010908,
   "title": "OH91 - 10/10/2026 - 16:00"
  },
+ "https://replay.rinse.fm/swu/A4T051226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-05T23:00:00+00:00",
+  "genres": [
+   "Tekno",
+   "Tek",
+   "Bass"
+  ],
+  "image": "https://image.rinse.fm/_/A4T_DEC_2026.jpg",
+  "minutes": 120,
+  "size": 288010938,
+  "title": "Amen4Tekno - 05/12/2026 - 23:00"
+ },
  "https://replay.rinse.fm/swu/AAEE230726.mp3": {
   "channel": "swu",
   "date": "2026-07-23T18:00:00+01:00",
@@ -17207,6 +17255,17 @@
   "minutes": 120,
   "size": 288010187,
   "title": "Alexisitry - 05/09/2026 - 21:00"
+ },
+ "https://replay.rinse.fm/swu/Alexisitry051226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-05T21:00:00+00:00",
+  "genres": [
+   "Techno"
+  ],
+  "image": "https://image.rinse.fm/_/Alexisitry_Dec_2026.JPG",
+  "minutes": 60,
+  "size": 144011391,
+  "title": "Alexisitry - 05/12/2026 - 21:00"
  },
  "https://replay.rinse.fm/swu/AlexisitryFIX010826.mp3": {
   "channel": "swu",
@@ -17892,6 +17951,18 @@
   "size": 288010239,
   "title": "Bedroom Rat Records - 03/10/2026 - 17:00"
  },
+ "https://replay.rinse.fm/swu/BedroomRatRecords051226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-05T17:00:00+00:00",
+  "genres": [
+   "Garage",
+   "Bass"
+  ],
+  "image": "https://image.rinse.fm/_/Bedroom-Rat-Records_Dec_26.png",
+  "minutes": 120,
+  "size": 288010950,
+  "title": "Bedroom Rat Records - 05/12/2026 - 17:00"
+ },
  "https://replay.rinse.fm/swu/BedroomRatRecordsFix2010826.mp3": {
   "channel": "swu",
   "date": "2026-08-01T17:00:00+01:00",
@@ -18341,6 +18412,19 @@
   "minutes": 120,
   "size": 288010209,
   "title": "Blacksmith & Frenic - 06/09/2026 - 12:00"
+ },
+ "https://replay.rinse.fm/swu/Blacksmith&Frenic061226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-06T12:00:00+00:00",
+  "genres": [
+   "Hip-Hop",
+   "Rap",
+   "Talk"
+  ],
+  "image": "https://image.rinse.fm/_/Blacksmith-Frenic_Jan_2025.jpg",
+  "minutes": 120,
+  "size": 288010890,
+  "title": "Blacksmith & Frenic - 06/12/2026 - 12:00"
  },
  "https://replay.rinse.fm/swu/BodyClinic220826.mp3": {
   "channel": "swu",
@@ -19271,6 +19355,19 @@
   "size": 288010217,
   "title": "Dan Kelly - 07/09/2026 - 05:00"
  },
+ "https://replay.rinse.fm/swu/DanKelly051226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-05T14:00:00+00:00",
+  "genres": [
+   "Electronic",
+   "Dancefloor",
+   "Techno"
+  ],
+  "image": "https://image.rinse.fm/_/Amarji-img-Dec-2026-Daniel-Kelly.jpeg",
+  "minutes": 120,
+  "size": 288010900,
+  "title": "Dan Kelly - 05/12/2026 - 14:00"
+ },
  "https://replay.rinse.fm/swu/DanKelly071126.mp3": {
   "channel": "swu",
   "date": "2026-11-07T14:00:00+00:00",
@@ -19897,6 +19994,19 @@
   "minutes": 120,
   "size": 288010239,
   "title": "Dual Monitor - 07/09/2026 - 01:00"
+ },
+ "https://replay.rinse.fm/swu/DualMonitor051226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-05T19:00:00+00:00",
+  "genres": [
+   "Electronic",
+   "Bass",
+   "Multigenre"
+  ],
+  "image": "https://image.rinse.fm/_/SmallCrab_Dec_2026.jpg",
+  "minutes": 120,
+  "size": 288010904,
+  "title": "Dual Monitor - 05/12/2026 - 19:00"
  },
  "https://replay.rinse.fm/swu/DualMonitor071126.mp3": {
   "channel": "swu",
@@ -22018,6 +22128,19 @@
   "size": 288010273,
   "title": "Hardcore Energy - 04/09/2026 - 21:00"
  },
+ "https://replay.rinse.fm/swu/HardcoreEnergy041226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-04T21:00:00+00:00",
+  "genres": [
+   "Hardcore",
+   "Footwork",
+   "Drum & Bass"
+  ],
+  "image": "https://image.rinse.fm/_/HardcoreEnergy_Dec_2026.jpg",
+  "minutes": 120,
+  "size": 288010942,
+  "title": "Hardcore Energy - 04/12/2026 - 21:00"
+ },
  "https://replay.rinse.fm/swu/HardcoreEnergy051225.mp3": {
   "channel": "swu",
   "date": "2026-12-05T00:00:00+00:00",
@@ -22417,6 +22540,19 @@
   "minutes": 120,
   "size": 288010179,
   "title": "IZIEIN - 19/09/2026 - 10:00"
+ },
+ "https://replay.rinse.fm/swu/IZIEIN051226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-05T10:00:00+00:00",
+  "genres": [
+   "Jungle",
+   "House",
+   "Hip-Hop"
+  ],
+  "image": "https://image.rinse.fm/_/IZIEIN051226-JUSTIN-IRIAJEN-1.jpg",
+  "minutes": 120,
+  "size": 288010860,
+  "title": "IZIEIN - 06/12/2026 - 07:00"
  },
  "https://replay.rinse.fm/swu/IZZIT081026.mp3": {
   "channel": "swu",
@@ -24116,6 +24252,19 @@
   "minutes": 120,
   "size": 288010211,
   "title": "Lomare - 03/10/2026 - 12:00"
+ },
+ "https://replay.rinse.fm/swu/Lomare051226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-05T12:00:00+00:00",
+  "genres": [
+   "House",
+   "Garage",
+   "Electronic"
+  ],
+  "image": "https://image.rinse.fm/_/Lomare-Dec-2026.png",
+  "minutes": 120,
+  "size": 288010860,
+  "title": "Lomare - 05/12/2026 - 12:00"
  },
  "https://replay.rinse.fm/swu/Lomare071126.mp3": {
   "channel": "swu",
@@ -27944,6 +28093,19 @@
   "minutes": 120,
   "size": 288010265,
   "title": "Sourdough Disco - 06/07/2026 - 07:00"
+ },
+ "https://replay.rinse.fm/swu/SourdoughDisco061226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-06T10:00:00+00:00",
+  "genres": [
+   "Soul",
+   "Jazz",
+   "Disco"
+  ],
+  "image": "https://image.rinse.fm/_/MikeShaweTribute_DEC_2026.jpeg",
+  "minutes": 120,
+  "size": 288010878,
+  "title": "Sourdough Disco - 06/12/2026 - 10:00"
  },
  "https://replay.rinse.fm/swu/Spectral081026.mp3": {
   "channel": "swu",

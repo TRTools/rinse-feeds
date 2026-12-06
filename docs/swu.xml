@@ -12,6 +12,36 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/swu.jpg?v=349c5b9a</url><title>SWU FM</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/swu.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Blacksmith &amp; Frenic - 06/12/2026 - 12:00</title>
+<description>SWU FM, broadcast 06 Dec 2026 12:00. Hip-Hop, Rap, Talk</description>
+<enclosure url="https://replay.rinse.fm/swu/Blacksmith&amp;Frenic061226.mp3" length="288010890" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288010890</guid>
+<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Blacksmith-Frenic_Jan_2025.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Sourdough Disco - 06/12/2026 - 10:00</title>
+<description>SWU FM, broadcast 06 Dec 2026 10:00. Soul, Jazz, Disco</description>
+<enclosure url="https://replay.rinse.fm/swu/SourdoughDisco061226.mp3" length="288010878" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288010878</guid>
+<pubDate>Sun, 06 Dec 2026 10:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/MikeShaweTribute_DEC_2026.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Amen4Tekno - 05/12/2026 - 23:00</title>
+<description>SWU FM, broadcast 05 Dec 2026 23:00. Tekno, Tek, Bass</description>
+<enclosure url="https://replay.rinse.fm/swu/A4T051226.mp3" length="288010938" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288010938</guid>
+<pubDate>Sat, 05 Dec 2026 23:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/A4T_DEC_2026.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>Hardcore Energy - 24/12/2024 - 21:00</title>
 <description>SWU FM, broadcast 05 Dec 2026 21:00. Jungle, Hardcore, Breakbeat</description>
 <enclosure url="https://replay.rinse.fm/swu/BillyBunterTX241224_FINAL.mp3" length="144010875" type="audio/mpeg"/>
@@ -20,6 +50,46 @@
 <itunes:author>SWU FM</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/Billy-Daniel-Bunter.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Alexisitry - 05/12/2026 - 21:00</title>
+<description>SWU FM, broadcast 05 Dec 2026 21:00. Techno</description>
+<enclosure url="https://replay.rinse.fm/swu/Alexisitry051226.mp3" length="144011391" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144011391</guid>
+<pubDate>Sat, 05 Dec 2026 21:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Alexisitry_Dec_2026.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Dual Monitor - 05/12/2026 - 19:00</title>
+<description>SWU FM, broadcast 05 Dec 2026 19:00. Electronic, Bass, Multigenre</description>
+<enclosure url="https://replay.rinse.fm/swu/DualMonitor051226.mp3" length="288010904" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288010904</guid>
+<pubDate>Sat, 05 Dec 2026 19:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/SmallCrab_Dec_2026.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Dan Kelly - 05/12/2026 - 14:00</title>
+<description>SWU FM, broadcast 05 Dec 2026 14:00. Electronic, Dancefloor, Techno</description>
+<enclosure url="https://replay.rinse.fm/swu/DanKelly051226.mp3" length="288010900" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288010900</guid>
+<pubDate>Sat, 05 Dec 2026 14:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Amarji-img-Dec-2026-Daniel-Kelly.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>IZIEIN - 06/12/2026 - 07:00</title>
+<description>SWU FM, broadcast 05 Dec 2026 10:00. Jungle, House, Hip-Hop</description>
+<enclosure url="https://replay.rinse.fm/swu/IZIEIN051226.mp3" length="288010860" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288010860</guid>
+<pubDate>Sat, 05 Dec 2026 10:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/IZIEIN051226-JUSTIN-IRIAJEN-1.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 <item>
 <title>Hardcore Energy - 05/12/2026 - 00:00</title>
@@ -40,6 +110,16 @@
 <itunes:author>SWU FM</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/DJ-Lee.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Hardcore Energy - 04/12/2026 - 21:00</title>
+<description>SWU FM, broadcast 04 Dec 2026 21:00. Hardcore, Footwork, Drum &amp; Bass</description>
+<enclosure url="https://replay.rinse.fm/swu/HardcoreEnergy041226.mp3" length="288010942" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288010942</guid>
+<pubDate>Fri, 04 Dec 2026 21:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/HardcoreEnergy_Dec_2026.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 <item>
 <title>Sofa Sound Bristol - 04/12/2026 - 19:00</title>
@@ -2930,86 +3010,6 @@
 <itunes:author>SWU FM</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/Hella_SEPT_2025.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Dan Kelly - 07/09/2026 - 05:00</title>
-<description>SWU FM, broadcast 05 Sep 2026 14:00. Bass, Breakbeat, House</description>
-<enclosure url="https://replay.rinse.fm/swu/DanKelly050926.mp3" length="288010217" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288010217</guid>
-<pubDate>Sat, 05 Sep 2026 14:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/BORED-LORD_Sept_26-Daniel-Kelly.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>IZIEIN - 19/09/2026 - 10:00</title>
-<description>SWU FM, broadcast 05 Sep 2026 10:00. House, R&amp;B, Drum &amp; Bass</description>
-<enclosure url="https://replay.rinse.fm/swu/IZIEIN050926.mp3" length="288010179" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288010179</guid>
-<pubDate>Sat, 05 Sep 2026 10:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/IZIEIN_Sept_26.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Rose Holland - 04/09/2026 - 18:00</title>
-<description>SWU FM, broadcast 04 Sep 2026 18:00. Multigenre, Bass, Electronic</description>
-<enclosure url="https://replay.rinse.fm/swu/RoseHolland040926.mp3" length="144010433" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-144010433</guid>
-<pubDate>Fri, 04 Sep 2026 18:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/ROSE-HOLLAND-SEPT-2026.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Ruth Royall &amp; Euphonique - 06/09/2026 - 05:00</title>
-<description>SWU FM, broadcast 04 Sep 2026 16:00. Drum &amp; Bass, Talk, Jungle</description>
-<enclosure url="https://replay.rinse.fm/swu/RuthRoyal040926.mp3" length="288010004" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288010004</guid>
-<pubDate>Fri, 04 Sep 2026 16:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/DJ-Nay-September-2026-Younique-Music.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Felix Joy - 04/09/2026 - 10:00</title>
-<description>SWU FM, broadcast 04 Sep 2026 10:00. House, Disco, Garage</description>
-<enclosure url="https://replay.rinse.fm/swu/FelixJoy040926.mp3" length="288010253" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288010253</guid>
-<pubDate>Fri, 04 Sep 2026 10:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Six-Figure-Jesus_August_26.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Hijinx - 17/09/2026 - 21:00</title>
-<description>SWU FM, broadcast 03 Sep 2026 21:00. Bass, Dubstep, Garage</description>
-<enclosure url="https://replay.rinse.fm/swu/HIJINX030926.mp3" length="144010702" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-144010702</guid>
-<pubDate>Thu, 03 Sep 2026 21:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/HIJINX_SEPT_2026.JPEG?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Pinch - 05/09/2026 - 01:00</title>
-<description>SWU FM, broadcast 03 Sep 2026 19:00. Dubstep, Bass, Techno</description>
-<enclosure url="https://replay.rinse.fm/swu/Pinch030926.mp3" length="288010177" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288010177</guid>
-<pubDate>Thu, 03 Sep 2026 19:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Screenshot-2026-09-03-at-16.36.34.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Dismantle - 03/09/2026 - 18:00</title>
-<description>SWU FM, broadcast 03 Sep 2026 18:00</description>
-<enclosure url="https://replay.rinse.fm/swu/Dismantle021025.mp3" length="144012592" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-144012592</guid>
-<pubDate>Thu, 03 Sep 2026 18:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Dismantle_01.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

@@ -1,6 +1,6 @@
 {
  "france": {
-  "count": 41,
+  "count": 38,
   "sample_fields": {
    "channel": [
     {
@@ -26,10 +26,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/france/RAAR051226.mp3"
+  "sample_url": "https://replay.rinse.fm/france/kIM0inviteNOIZEYKIDS041226(VBR).mp3"
  },
  "kool": {
-  "count": 15,
+  "count": 8,
   "sample_fields": {
    "channel": [
     {
@@ -58,7 +58,7 @@
   "sample_url": "https://replay.rinse.fm/kool/NorthBase021226.mp3"
  },
  "swu": {
-  "count": 91,
+  "count": 98,
   "sample_fields": {
    "channel": [
     {
@@ -84,10 +84,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/swu/BenDaley041226.mp3"
+  "sample_url": "https://replay.rinse.fm/swu/Mistafire011126.mp3"
  },
  "uk": {
-  "count": 45,
+  "count": 37,
   "sample_fields": {
    "channel": [
     {
