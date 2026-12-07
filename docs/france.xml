@@ -12,6 +12,46 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/france.jpg?v=423662cb</url><title>Rinse France</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/france.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>HALFPIPE RECORDS - 07/12/2026 - 19:00</title>
+<description>Rinse France, broadcast 07 Dec 2026 19:00. Garage, Rap, Bass</description>
+<enclosure url="https://replay.rinse.fm/france/HalfpipeRecords-Unsho071226(VBR).mp3" length="139809369" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-139809369</guid>
+<pubDate>Mon, 07 Dec 2026 19:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/DSCF6253_2024-05-02-135936_jlod.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Hewan Aman - 07/12/2026 - 18:00</title>
+<description>Rinse France, broadcast 07 Dec 2026 18:00. Dub, Electronic, Experimental</description>
+<enclosure url="https://replay.rinse.fm/france/HEWANAMANinviteELLEFAITQUOILAVIC_071226(VBR).mp3" length="133912117" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-133912117</guid>
+<pubDate>Mon, 07 Dec 2026 18:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/8-Hewan-Goethals.png?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Rinse France Guest Show - 07/12/2026 - 17:00</title>
+<description>Rinse France, broadcast 07 Dec 2026 17:00. House, Techno, Dance</description>
+<enclosure url="https://replay.rinse.fm/france/MiguelGallardo071226(VBR).mp3" length="129029026" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-129029026</guid>
+<pubDate>Mon, 07 Dec 2026 17:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/IMG_1976-Miguel-Gallardo.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Glitter55 - 07/12/2026 - 16:00</title>
+<description>Rinse France, broadcast 07 Dec 2026 16:00. Eletro</description>
+<enclosure url="https://replay.rinse.fm/france/GLITTER55071226.mp3" length="116698193" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-116698193</guid>
+<pubDate>Mon, 07 Dec 2026 16:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/GLITTER55_DEC27-Manar-Fegrouch.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>kIM0 presents POV - 06/12/2026 - 17:00</title>
 <description>Rinse France, broadcast 06 Dec 2026 17:00. Electronic, Techno, Afrobeat</description>
 <enclosure url="https://replay.rinse.fm/france/kIM0inviteNOIZEYKIDS041226(VBR).mp3" length="145792324" type="audio/mpeg"/>
@@ -2965,46 +3005,6 @@
 <itunes:author>Rinse France</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/WhatsApp-Image-2026-10-01-at-11.41.16-la-bambaataa.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Rinse France Guest Show - 01/10/2026 - 18:00</title>
-<description>Rinse France, broadcast 01 Oct 2026 18:00. House, Techno, Trance</description>
-<enclosure url="https://replay.rinse.fm/france/JOEYZAZA011016(VBR).mp3" length="116425927" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-116425927</guid>
-<pubDate>Thu, 01 Oct 2026 18:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/RINSE_2026-10-01-103028_dedo.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>ARTEM - 01/10/2026 - 17:00</title>
-<description>Rinse France, broadcast 01 Oct 2026 17:00. Multigenre, Broken Beat, Bass</description>
-<enclosure url="https://replay.rinse.fm/france/ARTEM011026(VBR).mp3" length="134208601" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-134208601</guid>
-<pubDate>Thu, 01 Oct 2026 17:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/ARTEM-OCTOBRE-ARTEM.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>DOUBLE-O-THEATRE - 01/10/2026 - 15:00</title>
-<description>Rinse France, broadcast 01 Oct 2026 15:00. Electronic, Jazz, Rap</description>
-<enclosure url="https://replay.rinse.fm/france/DOUBLEOTHEATRE011026(VBR).mp3" length="136848622" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-136848622</guid>
-<pubDate>Thu, 01 Oct 2026 15:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/DOT-Square-copie-Monsieur-Boo_2026-10-01-150758_ogls.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Léna Daniel - 01/10/2026 - 14:00</title>
-<description>Rinse France, broadcast 01 Oct 2026 14:00. Experimental, Electronic, Multigenre</description>
-<enclosure url="https://replay.rinse.fm/france/Lenadanielinviteellefaitquoilavic(VBR).mp3" length="138976064" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-138976064</guid>
-<pubDate>Thu, 01 Oct 2026 14:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Screenshot-2026-09-30-at-16.34.39-Le%CC%81na-Daniel.png?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

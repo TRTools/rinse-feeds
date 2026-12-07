@@ -8,49 +8,37 @@
     "channelColour": [
      {
       "__typename": "colour_Entry",
-      "id": "1331125",
-      "slug": "swu-purple",
-      "title": "SWU Purple"
+      "id": "95203",
+      "slug": "rinse-steel",
+      "title": "Rinse Steel"
      }
     ],
-    "channelLaunchDateTime": "2023-09-09T11:00:00+00:00",
+    "channelLaunchDateTime": null,
     "channelPagePreviewDateTime": null,
-    "defaultTimezoneOffset": "Europe/London",
-    "extract": null,
-    "id": "1016220",
+    "defaultTimezoneOffset": "Europe/Paris",
+    "extract": "France Extract",
+    "id": "32",
     "isPermanentChannel": true,
-    "lft": 12,
-    "slug": "swu",
-    "streamerMountPoint": "https://admin.stream.rinse.fm/proxy/swu/stream",
-    "title": "SWU FM"
+    "lft": 4,
+    "slug": "france",
+    "streamerMountPoint": "https://radio10.pro-fhi.net/flux-trmqtiat/stream",
+    "title": "France"
    }
   ],
-  "displayTitle": null,
-  "episodeDate": "2026-11-01T00:00:00+00:00",
-  "episodeLength": 120,
-  "episodeTime": "2026-12-06T21:00:00+00:00",
-  "extract": "International Hip-Hop and Grime",
-  "featuredImage": [
-   {
-    "__typename": "media_Asset",
-    "filename": "Mistafire_JUL_2026.jpg",
-    "focalPoint": [
-     0.5,
-     0.5
-    ],
-    "hasFocalPoint": false,
-    "height": 595,
-    "width": 566
-   }
-  ],
-  "fileUrl": "https://replay.rinse.fm/swu/Mistafire011126.mp3",
+  "displayTitle": "Unsho (Full Production Mix)",
+  "episodeDate": "2026-12-07T00:00:00+00:00",
+  "episodeLength": 60,
+  "episodeTime": "2026-12-07T19:00:00+00:00",
+  "extract": null,
+  "featuredImage": [],
+  "fileUrl": "https://replay.rinse.fm/france/HalfpipeRecords-Unsho071226(VBR).mp3",
   "genreTag": [
    {
     "__typename": "genre_Tag",
-    "isFeaturedTag": false,
+    "isFeaturedTag": true,
     "isVisibleTag": true,
-    "slug": "hip-hop",
-    "title": "Hip-Hop"
+    "slug": "garage",
+    "title": "Garage"
    },
    {
     "__typename": "genre_Tag",
@@ -61,67 +49,52 @@
    },
    {
     "__typename": "genre_Tag",
-    "isFeaturedTag": false,
+    "isFeaturedTag": true,
     "isVisibleTag": true,
-    "slug": "grime",
-    "title": "Grime"
+    "slug": "bass",
+    "title": "Bass"
    }
   ],
-  "id": "2318166",
+  "id": "2330850",
   "isRebroadcast": false,
+  "originalEpisode": [],
   "parentShow": [
    {
     "__typename": "show_show_Entry",
     "channel": [
      {
       "__typename": "channel_channel_Entry",
-      "slug": "swu"
+      "slug": "france"
      }
     ],
     "defaultEpisodeImage": [],
-    "extract": "The show focus is on worldwide underground Hip Hop and lyric based 140, with interviews and live performances from the top heads in Bristol and much further afield.",
+    "extract": null,
     "featuredImage": [
      {
       "__typename": "media_Asset",
-      "filename": "mistafire-press-shot-2-June-23.jpg",
+      "filename": "DSCF6253_2024-05-02-135936_jlod.jpg",
       "focalPoint": [
        0.5,
        0.5
       ],
       "hasFocalPoint": false,
-      "height": 2448,
-      "width": 2448
+      "height": 1365,
+      "width": 2048
      }
     ],
-    "genreTag": [
-     {
-      "__typename": "genre_Tag",
-      "slug": "hip-hop",
-      "title": "Hip-Hop"
-     },
-     {
-      "__typename": "genre_Tag",
-      "slug": "grime",
-      "title": "Grime"
-     },
-     {
-      "__typename": "genre_Tag",
-      "slug": "multigenre",
-      "title": "Multigenre"
-     }
-    ],
-    "id": "1092526",
-    "showStatus": "highlighted",
-    "slug": "mistafire",
-    "title": "Mistafire",
-    "url": "https://admin.rinse.fm/shows/mistafire"
+    "genreTag": [],
+    "id": "1709697",
+    "showStatus": "hidden",
+    "slug": "halfpipe-records",
+    "title": "HALFPIPE RECORDS",
+    "url": "https://admin.rinse.fm/shows/halfpipe-records"
    }
   ],
-  "slug": "mistafire-01-11-2026-2100",
+  "slug": "halfpipe-records-07-12-2026-1900",
   "subtitle": null,
-  "title": "Mistafire - 01/11/2026 - 21:00",
+  "title": "HALFPIPE RECORDS - 07/12/2026 - 19:00",
   "youtubeStreamUrl": null
  },
- "image": "https://image.rinse.fm/_/Mistafire_JUL_2026.jpg",
- "image_found_at": ".featuredImage.filename"
+ "image": "https://image.rinse.fm/_/DSCF6253_2024-05-02-135936_jlod.jpg",
+ "image_found_at": ".parentShow.featuredImage.filename"
 }

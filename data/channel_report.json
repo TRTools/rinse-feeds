@@ -26,10 +26,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/france/kIM0inviteNOIZEYKIDS041226(VBR).mp3"
+  "sample_url": "https://replay.rinse.fm/france/HalfpipeRecords-Unsho071226(VBR).mp3"
  },
  "kool": {
-  "count": 8,
+  "count": 13,
   "sample_fields": {
    "channel": [
     {
@@ -55,10 +55,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/kool/NorthBase021226.mp3"
+  "sample_url": "https://replay.rinse.fm/kool/Teej041226.mp3"
  },
  "swu": {
-  "count": 98,
+  "count": 100,
   "sample_fields": {
    "channel": [
     {
@@ -84,10 +84,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/swu/Mistafire011126.mp3"
+  "sample_url": "https://replay.rinse.fm/swu/SourdoughDisco061226.mp3"
  },
  "uk": {
-  "count": 37,
+  "count": 36,
   "sample_fields": {
    "channel": [
     {
