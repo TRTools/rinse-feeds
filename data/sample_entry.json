@@ -25,20 +25,32 @@
     "title": "France"
    }
   ],
-  "displayTitle": "Unsho (Full Production Mix)",
-  "episodeDate": "2026-12-07T00:00:00+00:00",
+  "displayTitle": "Ondi Kwa Show invite Angie - Ozaru - ZERR  (Dj Set & Live)",
+  "episodeDate": "2026-12-08T00:00:00+00:00",
   "episodeLength": 60,
-  "episodeTime": "2026-12-07T19:00:00+00:00",
+  "episodeTime": "2026-12-08T19:00:00+00:00",
   "extract": null,
-  "featuredImage": [],
-  "fileUrl": "https://replay.rinse.fm/france/HalfpipeRecords-Unsho071226(VBR).mp3",
+  "featuredImage": [
+   {
+    "__typename": "media_Asset",
+    "filename": "IMG_0866.jpg",
+    "focalPoint": [
+     0.5,
+     0.5
+    ],
+    "hasFocalPoint": false,
+    "height": 5712,
+    "width": 4284
+   }
+  ],
+  "fileUrl": "https://replay.rinse.fm/france/OndiKwaShowinviteAngie-Ozaru-ZERR_081226(VBR).mp3",
   "genreTag": [
    {
     "__typename": "genre_Tag",
-    "isFeaturedTag": true,
-    "isVisibleTag": true,
-    "slug": "garage",
-    "title": "Garage"
+    "isFeaturedTag": false,
+    "isVisibleTag": false,
+    "slug": "afrobeat",
+    "title": "Afrobeat"
    },
    {
     "__typename": "genre_Tag",
@@ -49,13 +61,13 @@
    },
    {
     "__typename": "genre_Tag",
-    "isFeaturedTag": true,
-    "isVisibleTag": true,
-    "slug": "bass",
-    "title": "Bass"
+    "isFeaturedTag": false,
+    "isVisibleTag": false,
+    "slug": "multigenre",
+    "title": "Multigenre"
    }
   ],
-  "id": "2330850",
+  "id": "2330868",
   "isRebroadcast": false,
   "originalEpisode": [],
   "parentShow": [
@@ -72,29 +84,29 @@
     "featuredImage": [
      {
       "__typename": "media_Asset",
-      "filename": "DSCF6253_2024-05-02-135936_jlod.jpg",
+      "filename": "Lola-Ondi-Kwa-@monmultiverse-Lola-Ondi-Kwa.jpeg",
       "focalPoint": [
        0.5,
        0.5
       ],
       "hasFocalPoint": false,
-      "height": 1365,
-      "width": 2048
+      "height": 4000,
+      "width": 6000
      }
     ],
     "genreTag": [],
-    "id": "1709697",
+    "id": "2146343",
     "showStatus": "hidden",
-    "slug": "halfpipe-records",
-    "title": "HALFPIPE RECORDS",
-    "url": "https://admin.rinse.fm/shows/halfpipe-records"
+    "slug": "lola-ondikwa",
+    "title": "Lola Ondikwa",
+    "url": "https://admin.rinse.fm/shows/lola-ondikwa"
    }
   ],
-  "slug": "halfpipe-records-07-12-2026-1900",
+  "slug": "lola-ondikwa-08-12-2026-1900",
   "subtitle": null,
-  "title": "HALFPIPE RECORDS - 07/12/2026 - 19:00",
+  "title": "Lola Ondikwa - 08/12/2026 - 19:00",
   "youtubeStreamUrl": null
  },
- "image": "https://image.rinse.fm/_/DSCF6253_2024-05-02-135936_jlod.jpg",
- "image_found_at": ".parentShow.featuredImage.filename"
+ "image": "https://image.rinse.fm/_/IMG_0866.jpg",
+ "image_found_at": ".featuredImage.filename"
 }

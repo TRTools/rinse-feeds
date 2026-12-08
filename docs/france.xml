@@ -12,6 +12,56 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/france.jpg?v=423662cb</url><title>Rinse France</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/france.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Lola Ondikwa - 08/12/2026 - 19:00</title>
+<description>Rinse France, broadcast 08 Dec 2026 19:00. Afrobeat, Rap, Multigenre</description>
+<enclosure url="https://replay.rinse.fm/france/OndiKwaShowinviteAngie-Ozaru-ZERR_081226(VBR).mp3" length="126516494" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-126516494</guid>
+<pubDate>Tue, 08 Dec 2026 19:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/IMG_0866.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Missy Da Kunt - 08/12/2026 - 18:00</title>
+<description>Rinse France, broadcast 08 Dec 2026 18:00. Afrobeat, Multigenre, Hiphop</description>
+<enclosure url="https://replay.rinse.fm/france/MissyDaKunt081226(VBR).mp3" length="130811796" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-130811796</guid>
+<pubDate>Tue, 08 Dec 2026 18:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Missy-Da-Kunt-De%CC%81cembre-2026-Malcolm-Charlery.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Hey Bony - 08/12/2026 - 17:00</title>
+<description>Rinse France, broadcast 08 Dec 2026 17:00. Multigenre, Dancehall, Electronic</description>
+<enclosure url="https://replay.rinse.fm/france/HeyBonyB2BSugarTantine_081226.mp3" length="120126071" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-120126071</guid>
+<pubDate>Tue, 08 Dec 2026 17:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/heybony-de%CC%81cembre-2026-Antony-Bonneto.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Klemee - 08/12/2026 - 16:00</title>
+<description>Rinse France, broadcast 08 Dec 2026 16:00. Afrobeat, Jazz, Talk</description>
+<enclosure url="https://replay.rinse.fm/france/TALK2MEEavecSehe081226(VBR).mp3" length="144448638" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144448638</guid>
+<pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Klemee-_TALK2MEE-De%CC%81cembre-Klemee.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Kiala Ogawa - 08/12/2026 - 14:00</title>
+<description>Rinse France, broadcast 08 Dec 2026 14:00. Ambient, Jazz, Electronic</description>
+<enclosure url="https://replay.rinse.fm/france/MaidenVoyageavecKialaOgawa_081226(VBR).mp3" length="144237403" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144237403</guid>
+<pubDate>Tue, 08 Dec 2026 14:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/argentique-53-Kiala-Ogawa_2026-12-07-175552_ynos.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>HALFPIPE RECORDS - 07/12/2026 - 19:00</title>
 <description>Rinse France, broadcast 07 Dec 2026 19:00. Garage, Rap, Bass</description>
 <enclosure url="https://replay.rinse.fm/france/HalfpipeRecords-Unsho071226(VBR).mp3" length="139809369" type="audio/mpeg"/>
@@ -2955,56 +3005,6 @@
 <itunes:author>Rinse France</itunes:author>
 <itunes:duration>1200</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/still-2.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Rinse France Guest Show - 02/10/2026 - 20:00</title>
-<description>Rinse France, broadcast 02 Oct 2026 20:00. Dub, Techno, Tech house</description>
-<enclosure url="https://replay.rinse.fm/france/zuri021026.mp3" length="143737559" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-143737559</guid>
-<pubDate>Fri, 02 Oct 2026 20:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/2-ZURI-%40georgeverinderr.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Mariad - 02/10/2026 - 19:00</title>
-<description>Rinse France, broadcast 02 Oct 2026 19:00</description>
-<enclosure url="https://replay.rinse.fm/france/mariadinvitedj8608.09.26(VBR).mp3" length="156447033" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-156447033</guid>
-<pubDate>Fri, 02 Oct 2026 19:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/mariad1.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Carlos do Complexo - 02/10/2026 - 18:00</title>
-<description>Rinse France, broadcast 02 Oct 2026 18:00. Electronic, Jazz, Rap</description>
-<enclosure url="https://replay.rinse.fm/france/CarlosdoComplexoComplexcity0210226(VBR).mp3" length="115225803" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-115225803</guid>
-<pubDate>Fri, 02 Oct 2026 18:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/CarlosDoComplexo_OCT2026-CDC-MGMT.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>LA CREOLE - 02/10/2026 - 17:00</title>
-<description>Rinse France, broadcast 02 Oct 2026 17:00. Latin, Reggaeton, Dancehall</description>
-<enclosure url="https://replay.rinse.fm/france/lacreoleinvitem4ny(VBR).mp3" length="134135110" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-134135110</guid>
-<pubDate>Fri, 02 Oct 2026 17:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/WhatsApp-Image-2026-07-03-at-10.49.15-Vincent-FREDERIC-COLOMBO.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Queer Cult - 02/10/2026 - 16:00</title>
-<description>Rinse France, broadcast 02 Oct 2026 16:00. Multigenre, Electronic, Bass</description>
-<enclosure url="https://replay.rinse.fm/france/queercultdjmoniqueinvitenanavenamer021026(VBR).mp3" length="135418376" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-135418376</guid>
-<pubDate>Fri, 02 Oct 2026 16:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/WhatsApp-Image-2026-10-01-at-11.41.16-la-bambaataa.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

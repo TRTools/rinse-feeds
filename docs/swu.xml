@@ -12,6 +12,36 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/swu.jpg?v=349c5b9a</url><title>SWU FM</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/swu.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Caragh - 08/12/2026 - 18:00</title>
+<description>SWU FM, broadcast 08 Dec 2026 18:00. Electronic</description>
+<enclosure url="https://replay.rinse.fm/swu/Caragh081226.mp3" length="144010228" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144010228</guid>
+<pubDate>Tue, 08 Dec 2026 18:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Caragh_DEC_2026.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Dub Athlete - 07/12/2026 - 23:00</title>
+<description>SWU FM, broadcast 07 Dec 2026 23:00. Dubstep, Bass, Experimental</description>
+<enclosure url="https://replay.rinse.fm/swu/DubAthlete071226.mp3" length="288009909" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288009909</guid>
+<pubDate>Mon, 07 Dec 2026 23:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Artisoma_DEC_2026.png?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Trends - 07/12/2026 - 21:00</title>
+<description>SWU FM, broadcast 07 Dec 2026 21:00. Grime, Dubstep, Bass</description>
+<enclosure url="https://replay.rinse.fm/swu/Trends071226.mp3" length="288009897" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288009897</guid>
+<pubDate>Mon, 07 Dec 2026 21:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/JBeatz_DEC_2026.webp?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>Phazed In - 07/12/2026 - 12:00</title>
 <description>SWU FM, broadcast 07 Dec 2026 12:00. Funk, Jazz, Hip-Hop</description>
 <enclosure url="https://replay.rinse.fm/swu/PhazedIn071226.mp3" length="288009747" type="audio/mpeg"/>
@@ -2980,36 +3010,6 @@
 <itunes:author>SWU FM</itunes:author>
 <itunes:duration>7200</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/HarryInternational_Sept_2026_2026-09-07-104412_omnl.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Laid Blak with DJ Bunjy &amp; MC Joe Peng - 21/09/2026 - 14:00</title>
-<description>SWU FM, broadcast 07 Sep 2026 14:00. Presenters, Drum &amp; Bass, Multigenre</description>
-<enclosure url="https://replay.rinse.fm/swu/LaidBlak070926.mp3" length="288010046" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288010046</guid>
-<pubDate>Mon, 07 Sep 2026 14:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Laid-Blak_September_26.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Felix Joy - 07/09/2026 - 10:00</title>
-<description>SWU FM, broadcast 07 Sep 2026 10:00. Disco</description>
-<enclosure url="https://replay.rinse.fm/swu/FelixJoy070926.mp3" length="288009984" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288009984</guid>
-<pubDate>Mon, 07 Sep 2026 10:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/JukeboxHero_Sept_2026_2026-09-07-103634_mxug.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Yuseemi - 20/09/2026 - 16:00</title>
-<description>SWU FM, broadcast 06 Sep 2026 16:00. Bass, Dubstep, Grime</description>
-<enclosure url="https://replay.rinse.fm/swu/Yuseemi060926.mp3" length="288010237" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288010237</guid>
-<pubDate>Sun, 06 Sep 2026 16:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Lamont_SEPT_2026.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

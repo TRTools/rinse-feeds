@@ -1,6 +1,6 @@
 {
  "france": {
-  "count": 38,
+  "count": 37,
   "sample_fields": {
    "channel": [
     {
@@ -26,10 +26,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/france/HalfpipeRecords-Unsho071226(VBR).mp3"
+  "sample_url": "https://replay.rinse.fm/france/OndiKwaShowinviteAngie-Ozaru-ZERR_081226(VBR).mp3"
  },
  "kool": {
-  "count": 13,
+  "count": 22,
   "sample_fields": {
    "channel": [
     {
@@ -55,10 +55,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/kool/Teej041226.mp3"
+  "sample_url": "https://replay.rinse.fm/kool/100ReinforcedRecords120526.mp3"
  },
  "swu": {
-  "count": 100,
+  "count": 96,
   "sample_fields": {
    "channel": [
     {
@@ -84,10 +84,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/swu/SourdoughDisco061226.mp3"
+  "sample_url": "https://replay.rinse.fm/swu/PhazedIn071226.mp3"
  },
  "uk": {
-  "count": 36,
+  "count": 41,
   "sample_fields": {
    "channel": [
     {
@@ -113,6 +113,6 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/uk/Hi-Fidelity140326.mp3"
+  "sample_url": "https://replay.rinse.fm/uk/Delilah071226.mp3"
  }
 }
