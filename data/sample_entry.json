@@ -25,49 +25,49 @@
     "title": "France"
    }
   ],
-  "displayTitle": "Ondi Kwa Show invite Angie - Ozaru - ZERR  (Dj Set & Live)",
-  "episodeDate": "2026-12-08T00:00:00+00:00",
+  "displayTitle": "invite Main Phase b2b TVSI",
+  "episodeDate": "2026-12-10T00:00:00+00:00",
   "episodeLength": 60,
-  "episodeTime": "2026-12-08T19:00:00+00:00",
+  "episodeTime": "2026-12-09T18:00:00+00:00",
   "extract": null,
   "featuredImage": [
    {
     "__typename": "media_Asset",
-    "filename": "IMG_0866.jpg",
+    "filename": "square_2026-12-09-114414_flme.png",
     "focalPoint": [
      0.5,
      0.5
     ],
     "hasFocalPoint": false,
-    "height": 5712,
-    "width": 4284
+    "height": 6182,
+    "width": 6182
    }
   ],
-  "fileUrl": "https://replay.rinse.fm/france/OndiKwaShowinviteAngie-Ozaru-ZERR_081226(VBR).mp3",
+  "fileUrl": "https://replay.rinse.fm/france/TripleGRecordsinviteMainPhaseb2bTVSI_101226(VBR)_1.mp3",
   "genreTag": [
    {
     "__typename": "genre_Tag",
+    "isFeaturedTag": true,
+    "isVisibleTag": true,
+    "slug": "bass",
+    "title": "Bass"
+   },
+   {
+    "__typename": "genre_Tag",
     "isFeaturedTag": false,
-    "isVisibleTag": false,
-    "slug": "afrobeat",
-    "title": "Afrobeat"
+    "isVisibleTag": true,
+    "slug": "breakbeat",
+    "title": "Breakbeat"
    },
    {
     "__typename": "genre_Tag",
     "isFeaturedTag": true,
     "isVisibleTag": true,
-    "slug": "rap",
-    "title": "Rap"
-   },
-   {
-    "__typename": "genre_Tag",
-    "isFeaturedTag": false,
-    "isVisibleTag": false,
-    "slug": "multigenre",
-    "title": "Multigenre"
+    "slug": "techno",
+    "title": "Techno"
    }
   ],
-  "id": "2330868",
+  "id": "2330904",
   "isRebroadcast": false,
   "originalEpisode": [],
   "parentShow": [
@@ -81,32 +81,56 @@
     ],
     "defaultEpisodeImage": [],
     "extract": null,
+    "featuredImage": [],
+    "genreTag": [],
+    "id": "2132945",
+    "showStatus": "highlighted",
+    "slug": "triple-g-records",
+    "title": "Triple G Records",
+    "url": "https://admin.rinse.fm/shows/triple-g-records"
+   },
+   {
+    "__typename": "show_show_Entry",
+    "channel": [
+     {
+      "__typename": "channel_channel_Entry",
+      "slug": "france"
+     }
+    ],
+    "defaultEpisodeImage": [],
+    "extract": "Studio session with Rinse France residents and guests.",
     "featuredImage": [
      {
       "__typename": "media_Asset",
-      "filename": "Lola-Ondi-Kwa-@monmultiverse-Lola-Ondi-Kwa.jpeg",
+      "filename": "Ondi-Kwa-Show-par-Lola-Ondi-Kwa-invite-Folies-Jahlys-SauvagEon-281026.00_50_42_24.Still004.jpg",
       "focalPoint": [
        0.5,
        0.5
       ],
       "hasFocalPoint": false,
-      "height": 4000,
-      "width": 6000
+      "height": 1080,
+      "width": 1920
      }
     ],
-    "genreTag": [],
-    "id": "2146343",
-    "showStatus": "hidden",
-    "slug": "lola-ondikwa",
-    "title": "Lola Ondikwa",
-    "url": "https://admin.rinse.fm/shows/lola-ondikwa"
+    "genreTag": [
+     {
+      "__typename": "genre_Tag",
+      "slug": "multigenre",
+      "title": "Multigenre"
+     }
+    ],
+    "id": "2316850",
+    "showStatus": "highlighted",
+    "slug": "rinse-france-live-from-the-studio",
+    "title": "Rinse France: Live From The Studio",
+    "url": "https://admin.rinse.fm/shows/rinse-france-live-from-the-studio"
    }
   ],
-  "slug": "lola-ondikwa-08-12-2026-1900",
+  "slug": "triple-g-records-10-12-2026-1800",
   "subtitle": null,
-  "title": "Lola Ondikwa - 08/12/2026 - 19:00",
-  "youtubeStreamUrl": null
+  "title": "Triple G Records - 10/12/2026 - 18:00",
+  "youtubeStreamUrl": "wfjx1zvqm00"
  },
- "image": "https://image.rinse.fm/_/IMG_0866.jpg",
+ "image": "https://image.rinse.fm/_/square_2026-12-09-114414_flme.png",
  "image_found_at": ".featuredImage.filename"
 }

@@ -12,6 +12,16 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/kool.jpg?v=33b207a6</url><title>Kool FM</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/kool.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>DJ Brockie - 09/12/2026 - 17:00</title>
+<description>Kool FM, broadcast 09 Dec 2026 17:00</description>
+<enclosure url="https://replay.rinse.fm/kool/DJBrockie091226.mp3" length="288684811" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288684811</guid>
+<pubDate>Wed, 09 Dec 2026 17:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/image7.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>Inspired Lou - 07/12/2026 - 17:00</title>
 <description>Kool FM, broadcast 07 Dec 2026 17:00. Drum &amp; Bass, Liquid, Soul</description>
 <enclosure url="https://replay.rinse.fm/kool/InspiredLou071226.mp3" length="288291369" type="audio/mpeg"/>
@@ -2999,16 +3009,6 @@
 <itunes:author>Kool FM</itunes:author>
 <itunes:duration>7200</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/DSC01354-Gifta-Dnb.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>4K - 18/09/2026 - 23:00</title>
-<description>Kool FM, broadcast 18 Sep 2026 23:00. Drum &amp; Bass, Jungle, Electronic</description>
-<enclosure url="https://replay.rinse.fm/kool/4K180926.mp3" length="287020772" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-287020772</guid>
-<pubDate>Fri, 18 Sep 2026 23:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/4K-kool-4K-DUBS.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>
