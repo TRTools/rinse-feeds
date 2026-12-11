@@ -25,39 +25,32 @@
     "title": "France"
    }
   ],
-  "displayTitle": "invite Main Phase b2b TVSI",
-  "episodeDate": "2026-12-10T00:00:00+00:00",
+  "displayTitle": "Invite Pollyhedron",
+  "episodeDate": "2026-12-11T00:00:00+00:00",
   "episodeLength": 60,
-  "episodeTime": "2026-12-09T18:00:00+00:00",
+  "episodeTime": "2026-12-10T20:00:00+00:00",
   "extract": null,
   "featuredImage": [
    {
     "__typename": "media_Asset",
-    "filename": "square_2026-12-09-114414_flme.png",
+    "filename": "TROIS-QUARTS-TAXI-SYSTEM-12.26-Eloi-Petillon.png",
     "focalPoint": [
      0.5,
      0.5
     ],
     "hasFocalPoint": false,
-    "height": 6182,
-    "width": 6182
+    "height": 4032,
+    "width": 4032
    }
   ],
-  "fileUrl": "https://replay.rinse.fm/france/TripleGRecordsinviteMainPhaseb2bTVSI_101226(VBR)_1.mp3",
+  "fileUrl": "https://replay.rinse.fm/france/TroisQuartsTaxiSystemInvitePollyhedron111226(VBR).mp3",
   "genreTag": [
    {
     "__typename": "genre_Tag",
     "isFeaturedTag": true,
     "isVisibleTag": true,
-    "slug": "bass",
-    "title": "Bass"
-   },
-   {
-    "__typename": "genre_Tag",
-    "isFeaturedTag": false,
-    "isVisibleTag": true,
-    "slug": "breakbeat",
-    "title": "Breakbeat"
+    "slug": "dnb",
+    "title": "Drum & Bass"
    },
    {
     "__typename": "genre_Tag",
@@ -65,9 +58,16 @@
     "isVisibleTag": true,
     "slug": "techno",
     "title": "Techno"
+   },
+   {
+    "__typename": "genre_Tag",
+    "isFeaturedTag": false,
+    "isVisibleTag": false,
+    "slug": "experiental",
+    "title": "Experiental"
    }
   ],
-  "id": "2330904",
+  "id": "2330928",
   "isRebroadcast": false,
   "originalEpisode": [],
   "parentShow": [
@@ -83,54 +83,18 @@
     "extract": null,
     "featuredImage": [],
     "genreTag": [],
-    "id": "2132945",
-    "showStatus": "highlighted",
-    "slug": "triple-g-records",
-    "title": "Triple G Records",
-    "url": "https://admin.rinse.fm/shows/triple-g-records"
-   },
-   {
-    "__typename": "show_show_Entry",
-    "channel": [
-     {
-      "__typename": "channel_channel_Entry",
-      "slug": "france"
-     }
-    ],
-    "defaultEpisodeImage": [],
-    "extract": "Studio session with Rinse France residents and guests.",
-    "featuredImage": [
-     {
-      "__typename": "media_Asset",
-      "filename": "Ondi-Kwa-Show-par-Lola-Ondi-Kwa-invite-Folies-Jahlys-SauvagEon-281026.00_50_42_24.Still004.jpg",
-      "focalPoint": [
-       0.5,
-       0.5
-      ],
-      "hasFocalPoint": false,
-      "height": 1080,
-      "width": 1920
-     }
-    ],
-    "genreTag": [
-     {
-      "__typename": "genre_Tag",
-      "slug": "multigenre",
-      "title": "Multigenre"
-     }
-    ],
-    "id": "2316850",
-    "showStatus": "highlighted",
-    "slug": "rinse-france-live-from-the-studio",
-    "title": "Rinse France: Live From The Studio",
-    "url": "https://admin.rinse.fm/shows/rinse-france-live-from-the-studio"
+    "id": "2029227",
+    "showStatus": "standard",
+    "slug": "trois-quarts-taxi-system",
+    "title": "Trois-Quarts Taxi System",
+    "url": "https://admin.rinse.fm/shows/trois-quarts-taxi-system"
    }
   ],
-  "slug": "triple-g-records-10-12-2026-1800",
+  "slug": "trois-quarts-taxi-system-11-12-2026-2000",
   "subtitle": null,
-  "title": "Triple G Records - 10/12/2026 - 18:00",
-  "youtubeStreamUrl": "wfjx1zvqm00"
+  "title": "Trois-Quarts Taxi System - 11/12/2026 - 20:00",
+  "youtubeStreamUrl": null
  },
- "image": "https://image.rinse.fm/_/square_2026-12-09-114414_flme.png",
+ "image": "https://image.rinse.fm/_/TROIS-QUARTS-TAXI-SYSTEM-12.26-Eloi-Petillon.png",
  "image_found_at": ".featuredImage.filename"
 }

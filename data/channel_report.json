@@ -26,10 +26,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/france/TripleGRecordsinviteMainPhaseb2bTVSI_101226(VBR)_1.mp3"
+  "sample_url": "https://replay.rinse.fm/france/TroisQuartsTaxiSystemInvitePollyhedron111226(VBR).mp3"
  },
  "kool": {
-  "count": 21,
+  "count": 16,
   "sample_fields": {
    "channel": [
     {
@@ -55,7 +55,7 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/kool/DJBrockie091226.mp3"
+  "sample_url": "https://replay.rinse.fm/kool/DJFlight091226.mp3"
  },
  "swu": {
   "count": 85,
@@ -84,10 +84,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/swu/HolysseusFly091226.mp3"
+  "sample_url": "https://replay.rinse.fm/swu/Scuffed191224.mp3"
  },
  "uk": {
-  "count": 32,
+  "count": 35,
   "sample_fields": {
    "channel": [
     {
@@ -113,6 +113,6 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/uk/Utopiapresents091226.mp3"
+  "sample_url": "https://replay.rinse.fm/uk/TomRavenscroft101226.mp3"
  }
 }

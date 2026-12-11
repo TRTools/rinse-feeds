@@ -12,6 +12,56 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/swu.jpg?v=349c5b9a</url><title>SWU FM</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/swu.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Born On Road - 19/12/2024 - 16:00</title>
+<description>SWU FM, broadcast 11 Dec 2026 16:00</description>
+<enclosure url="https://replay.rinse.fm/swu/4K191224.mp3" length="117485675" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-117485675</guid>
+<pubDate>Fri, 11 Dec 2026 16:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/PRESS-MY-SOUL.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Born On Road - 19/12/2024 - 14:00</title>
+<description>SWU FM, broadcast 11 Dec 2026 14:00</description>
+<enclosure url="https://replay.rinse.fm/swu/Scuffed191224.mp3" length="143990567" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-143990567</guid>
+<pubDate>Fri, 11 Dec 2026 14:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/DSC09333.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Born On Road - 19/12/2024 - 12:00</title>
+<description>SWU FM, broadcast 11 Dec 2026 12:00</description>
+<enclosure url="https://replay.rinse.fm/swu/MarcusVisionary191224.mp3" length="144010436" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144010436</guid>
+<pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/MARCUS-VISIONARY-Photo-by-Annie-Snow.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Dashy - 10/12/2026 - 18:00</title>
+<description>SWU FM, broadcast 10 Dec 2026 18:00. House, Electro, Techno</description>
+<enclosure url="https://replay.rinse.fm/swu/Dashy101226.mp3" length="144010663" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144010663</guid>
+<pubDate>Thu, 10 Dec 2026 18:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/LDashy_Dec_2026.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Gardna - 10/12/2026 - 16:00</title>
+<description>SWU FM, broadcast 10 Dec 2026 16:00. Drum &amp; Bass, Bass, Electronic</description>
+<enclosure url="https://replay.rinse.fm/swu/Gardna_WEB101226.mp3" length="246670845" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-246670845</guid>
+<pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/%C2%A9-Khali-Ackford-GARDNA-30-Amani-Chambers-1.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>Circumference - 09/12/2026 - 21:00</title>
 <description>SWU FM, broadcast 09 Dec 2026 21:00. Drum &amp; Bass, Electronic, Experimental</description>
 <enclosure url="https://replay.rinse.fm/swu/Circumference091226.mp3" length="144011323" type="audio/mpeg"/>
@@ -1159,7 +1209,7 @@
 <pubDate>Tue, 10 Nov 2026 19:00:00 +0000</pubDate>
 <itunes:author>SWU FM</itunes:author>
 <itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/JosiDevil_Nov_2026.webp?w=1400&amp;h=1400&amp;fit=crop"/>
+<itunes:image href="https://image.rinse.fm/_/2022-10-22-Poznan-190-Josi-Devil.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 <item>
 <title>Caragh - 10/11/2026 - 18:00</title>
@@ -1179,7 +1229,7 @@
 <pubDate>Tue, 10 Nov 2026 16:00:00 +0000</pubDate>
 <itunes:author>SWU FM</itunes:author>
 <itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/BigMiz_Oct_2026.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+<itunes:image href="https://image.rinse.fm/_/Big-Miz-Press-pic-1-Sandy-Ritchie.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 <item>
 <title>Safiye - 10/11/2026 - 14:00</title>
@@ -2960,56 +3010,6 @@
 <itunes:author>SWU FM</itunes:author>
 <itunes:duration>7200</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/SarneySelector_Sept_2026_2026-09-07-104810_zrur.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Infernal Sounds - 13/09/2026 - 18:00</title>
-<description>SWU FM, broadcast 13 Sep 2026 18:00. Dubstep, Dub, Bass</description>
-<enclosure url="https://replay.rinse.fm/swu/InfernalSounds130926.mp3" length="144010738" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-144010738</guid>
-<pubDate>Sun, 13 Sep 2026 18:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Oski_SEPT_2026.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Streets Of Soul - 15/09/2026 - 05:00</title>
-<description>SWU FM, broadcast 13 Sep 2026 10:00. Soul, Funk, Jazz</description>
-<enclosure url="https://replay.rinse.fm/swu/StreetsOfSoul130926.mp3" length="288010815" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288010815</guid>
-<pubDate>Sun, 13 Sep 2026 10:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/34-Streets-Of-Soul_2025-04-09-125204_xrjt.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>TOYS Berlin - 12/09/2026 - 23:00</title>
-<description>SWU FM, broadcast 12 Sep 2026 23:00. Bass, Garage, House</description>
-<enclosure url="https://replay.rinse.fm/swu/ToysBerlin120926.mp3" length="288010868" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288010868</guid>
-<pubDate>Sat, 12 Sep 2026 23:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/ToysBerlin_SEPT_2026.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Swankout - 12/09/2026 - 19:00</title>
-<description>SWU FM, broadcast 12 Sep 2026 19:00. Breakbeat, Bass, Jungle</description>
-<enclosure url="https://replay.rinse.fm/swu/Swankout120926.mp3" length="144010704" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-144010704</guid>
-<pubDate>Sat, 12 Sep 2026 19:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Swankout_SEPT_2026.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>No Nation - 13/09/2026 - 05:00</title>
-<description>SWU FM, broadcast 11 Sep 2026 16:00. Hardcore, Dance, Bass</description>
-<enclosure url="https://replay.rinse.fm/swu/NoNation110926.mp3" length="246660182" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-246660182</guid>
-<pubDate>Fri, 11 Sep 2026 16:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Spooks_Sept_2026.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

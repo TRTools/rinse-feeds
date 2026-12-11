@@ -12,6 +12,16 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/kool.jpg?v=33b207a6</url><title>Kool FM</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/kool.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>DJ Flight - 09/12/2026 - 19:00</title>
+<description>Kool FM, broadcast 09 Dec 2026 19:00. Drum &amp; Bass, Jungle, Footwork</description>
+<enclosure url="https://replay.rinse.fm/kool/DJFlight091226.mp3" length="255679020" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-255679020</guid>
+<pubDate>Wed, 09 Dec 2026 19:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/FlightDec26-DJ-Flight.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>DJ Brockie - 09/12/2026 - 17:00</title>
 <description>Kool FM, broadcast 09 Dec 2026 17:00</description>
 <enclosure url="https://replay.rinse.fm/kool/DJBrockie091226.mp3" length="288684811" type="audio/mpeg"/>
@@ -2999,16 +3009,6 @@
 <itunes:author>Kool FM</itunes:author>
 <itunes:duration>7200</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/Kara-22-Kara-Foundation.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Gifta - 19/09/2026 - 19:00</title>
-<description>Kool FM, broadcast 19 Sep 2026 19:00. Drum &amp; Bass, Rollers, minimal</description>
-<enclosure url="https://replay.rinse.fm/kool/Gifta190926.mp3" length="289443848" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-289443848</guid>
-<pubDate>Sat, 19 Sep 2026 19:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/DSC01354-Gifta-Dnb.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

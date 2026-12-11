@@ -12,6 +12,86 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/uk.jpg?v=543baf20</url><title>Rinse FM</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/uk.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Tom Ravenscroft - 10/12/2026 - 15:00</title>
+<description>Rinse FM, broadcast 10 Dec 2026 15:00</description>
+<enclosure url="https://replay.rinse.fm/uk/TomRavenscroft101226.mp3" length="288745745" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288745745</guid>
+<pubDate>Thu, 10 Dec 2026 15:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/2a97898b-40b4-430f-8d0a-26d9cbdc3862-thomas-ravenscroft_2026-12-10-175254_ywzv.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Cassy - 10/12/2026 - 14:00</title>
+<description>Rinse FM, broadcast 10 Dec 2026 14:00. Electronic, Techno, minimal</description>
+<enclosure url="https://replay.rinse.fm/uk/Cassy101226.mp3" length="288041463" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288041463</guid>
+<pubDate>Thu, 10 Dec 2026 14:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/57415d3f-c72a-4666-a6aa-8dfc3f782524-Beatrix.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Hi-Fidelity - 10/12/2026 - 12:00</title>
+<description>Rinse FM, broadcast 10 Dec 2026 12:00</description>
+<enclosure url="https://replay.rinse.fm/uk/MadCats101226.mp3" length="145493387" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-145493387</guid>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/1_2025-06-06-164623_tfye.png?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Yazmin Lacey - 10/12/2026 - 10:00</title>
+<description>Rinse FM, broadcast 10 Dec 2026 10:00</description>
+<enclosure url="https://replay.rinse.fm/uk/YazminLacey101226.mp3" length="288304844" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288304844</guid>
+<pubDate>Thu, 10 Dec 2026 10:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/000024000002-Amy-Frenchum.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>MoMA Ready - 09/12/2026 - 23:00</title>
+<description>Rinse FM, broadcast 09 Dec 2026 23:00. Techno, Electronic, House</description>
+<enclosure url="https://replay.rinse.fm/uk/MoMaReady091226.mp3" length="144082747" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144082747</guid>
+<pubDate>Wed, 09 Dec 2026 23:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/12710904_10208927711896186_9096418270124173257_o-wyatt-stevens.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Studio Barnhus - 09/12/2026 - 22:00</title>
+<description>Rinse FM, broadcast 09 Dec 2026 22:00</description>
+<enclosure url="https://replay.rinse.fm/uk/StudioBarnhus091226_.mp3" length="144873789" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144873789</guid>
+<pubDate>Wed, 09 Dec 2026 22:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Screenshot-2026-12-09-at-16.09.10-Korn%C3%A9l-Kov%C3%A1cs.png?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>cu.rve - 09/12/2026 - 18:00</title>
+<description>Rinse FM, broadcast 09 Dec 2026 18:00</description>
+<enclosure url="https://replay.rinse.fm/uk/cu.rve091226.mp3" length="144346842" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144346842</guid>
+<pubDate>Wed, 09 Dec 2026 18:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/cu.rve-June-2025-2_2025-11-07-151803_xrbt.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>DJ Love - 09/12/2026 - 17:00</title>
+<description>Rinse FM, broadcast 09 Dec 2026 17:00. Techno</description>
+<enclosure url="https://replay.rinse.fm/uk/DJLove091226.mp3" length="144096427" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144096427</guid>
+<pubDate>Wed, 09 Dec 2026 17:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/IMG_5069-DJ-LOVE.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>Utopia Presents - 09/12/2026 - 15:00</title>
 <description>Rinse FM, broadcast 09 Dec 2026 15:00. Funky, Amapiano, House</description>
 <enclosure url="https://replay.rinse.fm/uk/Utopiapresents091226.mp3" length="285795063" type="audio/mpeg"/>
@@ -170,6 +250,16 @@
 <itunes:author>Rinse FM</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/wide-banner-Donsurf.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Tim Garcia - 07/12/2026 - 10:00</title>
+<description>Rinse FM, broadcast 07 Dec 2026 10:00. Experimental, Funky, Soul</description>
+<enclosure url="https://replay.rinse.fm/uk/TimGarcia071226_.mp3" length="294674478" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-294674478</guid>
+<pubDate>Mon, 07 Dec 2026 10:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/441c981d-641e-4db5-a22f-f7d32845ae4f-Tim-Garcia.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 <item>
 <title>Freshta - 06/12/2026 - 20:00</title>
@@ -2920,96 +3010,6 @@
 <itunes:author>Rinse FM</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/VIANA-MIX-ANTCONSTANTINO.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Paradise - 21/10/2026 - 22:00</title>
-<description>Rinse FM, broadcast 21 Oct 2026 22:00. Dance, House</description>
-<enclosure url="https://replay.rinse.fm/uk/Paradise21102026.mp3" length="144282026" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-144282026</guid>
-<pubDate>Wed, 21 Oct 2026 22:00:00 +0100</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/255A0497-kopie-Esther-Chan.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>KILIMANJARO - 21/10/2026 - 19:00</title>
-<description>Rinse FM, broadcast 21 Oct 2026 19:00</description>
-<enclosure url="https://replay.rinse.fm/uk/KILIMANJARO211026.mp3" length="288366146" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288366146</guid>
-<pubDate>Wed, 21 Oct 2026 19:00:00 +0100</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/KILIMANJARO-January-2023_2.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Just Jane - 21/10/2026 - 18:00</title>
-<description>Rinse FM, broadcast 21 Oct 2026 18:00. Dubstep, Bass, Techno</description>
-<enclosure url="https://replay.rinse.fm/uk/JustJane211026.mp3" length="143160206" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-143160206</guid>
-<pubDate>Wed, 21 Oct 2026 18:00:00 +0100</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/lolsss-Just-Jane.PNG?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>T.NO - 21/10/2026 - 17:00</title>
-<description>Rinse FM, broadcast 21 Oct 2026 17:00. Electronic</description>
-<enclosure url="https://replay.rinse.fm/uk/T.NO211026.mp3" length="144298093" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-144298093</guid>
-<pubDate>Wed, 21 Oct 2026 17:00:00 +0100</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/r016-Tino.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Storm Mollison - 21/10/2026 - 14:00</title>
-<description>Rinse FM, broadcast 21 Oct 2026 14:00. House, Electronic, Garage</description>
-<enclosure url="https://replay.rinse.fm/uk/StormMollisonTX211026.mp3" length="144612649" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-144612649</guid>
-<pubDate>Wed, 21 Oct 2026 14:00:00 +0100</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/IMG_3036-Storm-Mollison.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Eclecticist - 21/10/2026 - 13:00</title>
-<description>Rinse FM, broadcast 21 Oct 2026 13:00. Dubstep, Techno, Jungle</description>
-<enclosure url="https://replay.rinse.fm/uk/EclecticistTX211026.mp3" length="143837312" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-143837312</guid>
-<pubDate>Wed, 21 Oct 2026 13:00:00 +0100</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Eclecticist_021125_dsc02678-Eclectivity.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Esk - 21/10/2026 - 10:00</title>
-<description>Rinse FM, broadcast 21 Oct 2026 10:00</description>
-<enclosure url="https://replay.rinse.fm/uk/EskTX211026.mp3" length="289480384" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-289480384</guid>
-<pubDate>Wed, 21 Oct 2026 10:00:00 +0100</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/eskpic.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Lupe Fuentes - 20/10/2026 - 23:00</title>
-<description>Rinse FM, broadcast 20 Oct 2026 23:00. Disco, House, Jazz</description>
-<enclosure url="https://replay.rinse.fm/uk/LupeFuentesTX201026.mp3" length="144044083" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-144044083</guid>
-<pubDate>Tue, 20 Oct 2026 23:00:00 +0100</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Photo-Feb-26-2026-12-12-46-PM-Lupe-Fuentes_2026-10-20-103643_cgqa.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Surusinghe - 20/10/2026 - 22:00</title>
-<description>Rinse FM, broadcast 20 Oct 2026 22:00. Dance</description>
-<enclosure url="https://replay.rinse.fm/uk/SurusingheTX201026.mp3" length="142824681" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-142824681</guid>
-<pubDate>Tue, 20 Oct 2026 22:00:00 +0100</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/8762035c-255e-4f46-b35f-91e86764f39b-Suze-Gurusinghe.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>
