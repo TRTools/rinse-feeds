@@ -12,6 +12,46 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/kool.jpg?v=33b207a6</url><title>Kool FM</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/kool.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>DJ Patife - 10/12/2026 - 23:00</title>
+<description>Kool FM, broadcast 10 Dec 2026 23:00</description>
+<enclosure url="https://replay.rinse.fm/kool/DJPatife101226.mp3" length="288269790" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288269790</guid>
+<pubDate>Thu, 10 Dec 2026 23:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/DJ-Patife-April-2023_3.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Soul In Motion Records - 10/12/2026 - 21:00</title>
+<description>Kool FM, broadcast 10 Dec 2026 21:00</description>
+<enclosure url="https://replay.rinse.fm/kool/SoulInMotion101226.mp3" length="289146142" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-289146142</guid>
+<pubDate>Thu, 10 Dec 2026 21:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/NFM-SIM-KOOL_2026-02-17-103801_sfjg.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Ant TC1 presents Dispatch Recordings - 10/12/2026 - 19:00</title>
+<description>Kool FM, broadcast 10 Dec 2026 19:00</description>
+<enclosure url="https://replay.rinse.fm/kool/AntC101226.mp3" length="287367125" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-287367125</guid>
+<pubDate>Thu, 10 Dec 2026 19:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Ant-TC1-January-2024.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Benny V - 10/12/2026 - 17:00</title>
+<description>Kool FM, broadcast 10 Dec 2026 17:00</description>
+<enclosure url="https://replay.rinse.fm/kool/BennyV101226.mp3" length="288348495" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288348495</guid>
+<pubDate>Thu, 10 Dec 2026 17:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/New-Press-For-Kool_2026-10-29-144250_wybk.png?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>DJ Flight - 09/12/2026 - 19:00</title>
 <description>Kool FM, broadcast 09 Dec 2026 19:00. Drum &amp; Bass, Jungle, Footwork</description>
 <enclosure url="https://replay.rinse.fm/kool/DJFlight091226.mp3" length="255679020" type="audio/mpeg"/>
@@ -30,6 +70,16 @@
 <itunes:author>Kool FM</itunes:author>
 <itunes:duration>7200</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/image7.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>IYRE - 07/12/2026 - 23:00</title>
+<description>Kool FM, broadcast 07 Dec 2026 23:00. Drum &amp; Bass, Rollers, Jungle</description>
+<enclosure url="https://replay.rinse.fm/kool/IYRE071226.mp3" length="288370624" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288370624</guid>
+<pubDate>Mon, 07 Dec 2026 23:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/IMG_9167-IYRE.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 <item>
 <title>Inspired Lou - 07/12/2026 - 17:00</title>
@@ -2959,56 +3009,6 @@
 <itunes:author>Kool FM</itunes:author>
 <itunes:duration>7200</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/IMG_9762-Pressure-X.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Funky Flirt - 20/09/2026 - 12:00</title>
-<description>Kool FM, broadcast 20 Sep 2026 12:00</description>
-<enclosure url="https://replay.rinse.fm/kool/KoolOriginalsFunkyFlirt200926.mp3" length="292091661" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-292091661</guid>
-<pubDate>Sun, 20 Sep 2026 12:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/DJ-FUNKY-FLIRT-March-2023_2023-07-12-120424_nbvu.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Eastman - 20/09/2026 - 10:00</title>
-<description>Kool FM, broadcast 20 Sep 2026 10:00</description>
-<enclosure url="https://replay.rinse.fm/kool/Eastman200926.mp3" length="263191791" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-263191791</guid>
-<pubDate>Sun, 20 Sep 2026 10:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Eastman-April-2023.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Gino - 19/09/2026 - 23:00</title>
-<description>Kool FM, broadcast 19 Sep 2026 23:00. Drum &amp; Bass, Jump Up</description>
-<enclosure url="https://replay.rinse.fm/kool/Gino190926.mp3" length="288530667" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288530667</guid>
-<pubDate>Sat, 19 Sep 2026 23:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/EDIT-25-Gino-Arnone.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Tesen - 16/04/2026 - 23:00</title>
-<description>Kool FM, broadcast 19 Sep 2026 23:00. Drum &amp; Bass</description>
-<enclosure url="https://replay.rinse.fm/kool/Tesen160426.mp3" length="288621585" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288621585</guid>
-<pubDate>Sat, 19 Sep 2026 23:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/162-Tesen-28_01_23_Peter-O_Sullivan_-Theo-Boyesen_2026-04-16-115846_zezs.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Kara - 19/09/2026 - 21:00</title>
-<description>Kool FM, broadcast 19 Sep 2026 21:00. Drum &amp; Bass</description>
-<enclosure url="https://replay.rinse.fm/kool/Kara190926.mp3" length="288410495" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288410495</guid>
-<pubDate>Sat, 19 Sep 2026 21:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Kara-22-Kara-Foundation.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

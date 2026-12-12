@@ -42,6 +42,26 @@
 <itunes:image href="https://image.rinse.fm/_/MARCUS-VISIONARY-Photo-by-Annie-Snow.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 <item>
+<title>Felix Joy - 11/12/2026 - 10:00</title>
+<description>SWU FM, broadcast 11 Dec 2026 10:00. House</description>
+<enclosure url="https://replay.rinse.fm/swu/FelixJoy111226.mp3" length="288010198" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288010198</guid>
+<pubDate>Fri, 11 Dec 2026 10:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Hizzo_DEC_2026.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>ZUKKI - 10/12/2026 - 21:00</title>
+<description>SWU FM, broadcast 10 Dec 2026 21:00. Grime, Rap, Bass</description>
+<enclosure url="https://replay.rinse.fm/swu/OH91ZUKKI101226.mp3" length="288010158" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288010158</guid>
+<pubDate>Thu, 10 Dec 2026 21:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/ZUKKXMAS_DEC_2026.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>Dashy - 10/12/2026 - 18:00</title>
 <description>SWU FM, broadcast 10 Dec 2026 18:00. House, Electro, Techno</description>
 <enclosure url="https://replay.rinse.fm/swu/Dashy101226.mp3" length="144010663" type="audio/mpeg"/>
@@ -2990,26 +3010,6 @@
 <itunes:author>SWU FM</itunes:author>
 <itunes:duration>7200</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/Blavster_Sept_2026_2026-09-07-104842_nrzk.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Roaming Data - 02/10/2026 - 19:00</title>
-<description>SWU FM, broadcast 15 Sep 2026 18:00. House, Bass, Experimental</description>
-<enclosure url="https://replay.rinse.fm/swu/RoamingData150926.mp3" length="144010431" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-144010431</guid>
-<pubDate>Tue, 15 Sep 2026 18:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/RoamingData_SEPT_2026.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Felix Joy - 14/09/2026 - 10:00</title>
-<description>SWU FM, broadcast 14 Sep 2026 10:00. Hip Hop, Electronic, Soul</description>
-<enclosure url="https://replay.rinse.fm/swu/FelixJoy140926.mp3" length="288009972" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288009972</guid>
-<pubDate>Mon, 14 Sep 2026 10:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/SarneySelector_Sept_2026_2026-09-07-104810_zrur.png?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

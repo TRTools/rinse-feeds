@@ -12,6 +12,56 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/france.jpg?v=423662cb</url><title>Rinse France</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/france.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>SOA420 - 12/12/2026 - 19:00</title>
+<description>Rinse France, broadcast 12 Dec 2026 19:00. Dubstep, Bass</description>
+<enclosure url="https://replay.rinse.fm/france/Soa420121226(320).mp3" length="137152994" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-137152994</guid>
+<pubDate>Sat, 12 Dec 2026 19:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Soa420-De%CC%81cembre-2026-Soa420.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Public System Recordings - 12/12/2026 - 18:00</title>
+<description>Rinse France, broadcast 12 Dec 2026 18:00. Techno, Experimental, Ambient</description>
+<enclosure url="https://replay.rinse.fm/france/PUBLICSYSTEMRECORDINGSMYNinviteUMFANG121226.mp3" length="114133865" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-114133865</guid>
+<pubDate>Sat, 12 Dec 2026 18:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/UMFANG-DEC-2026-Public-System-Recordings.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Meli Mena - 12/12/2026 - 17:00</title>
+<description>Rinse France, broadcast 12 Dec 2026 17:00. Bass, Breakbeat, Techno</description>
+<enclosure url="https://replay.rinse.fm/france/MELIMENA121226(VBR).mp3" length="113279645" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-113279645</guid>
+<pubDate>Sat, 12 Dec 2026 17:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/2-2-Me%CC%81lissa-Menaa.PNG?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Otto Diva - 12/12/2026 - 16:00</title>
+<description>Rinse France, broadcast 12 Dec 2026 16:00. Electro, Techno, Multigenre</description>
+<enclosure url="https://replay.rinse.fm/france/OttoDivainviteMunsinger121226(320).mp3" length="119209175" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-119209175</guid>
+<pubDate>Sat, 12 Dec 2026 16:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Photo-Munsi-Victor-Maitre-To-Van-Kao.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Whitney Weiss - 12/12/2026 - 14:00</title>
+<description>Rinse France, broadcast 12 Dec 2026 14:00. Electro, House, Dance</description>
+<enclosure url="https://replay.rinse.fm/france/ItsWhitneyBitchwith131bpm121226(VBR).mp3" length="230239728" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-230239728</guid>
+<pubDate>Sat, 12 Dec 2026 14:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/131bpm-DEC-2026-Whitney-Weiss.png?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>Trois-Quarts Taxi System - 11/12/2026 - 20:00</title>
 <description>Rinse France, broadcast 11 Dec 2026 20:00. Drum &amp; Bass, Techno, Experiental</description>
 <enclosure url="https://replay.rinse.fm/france/TroisQuartsTaxiSystemInvitePollyhedron111226(VBR).mp3" length="126954902" type="audio/mpeg"/>
@@ -43,13 +93,23 @@
 </item>
 <item>
 <title>Imer6ia - 11/12/2026 - 16:00</title>
-<description>Rinse France, broadcast 11 Dec 2026 16:00</description>
+<description>Rinse France, broadcast 11 Dec 2026 16:00. Electronic, Hardcore, Dance</description>
 <enclosure url="https://replay.rinse.fm/france/Imer6iainviteKabbel111226(VBR).mp3" length="134107872" type="audio/mpeg"/>
 <guid isPermaLink="false">rinse-size-134107872</guid>
 <pubDate>Fri, 11 Dec 2026 16:00:00 +0000</pubDate>
 <itunes:author>Rinse France</itunes:author>
 <itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/image0_2024-11-17-162337_vnyg.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+<itunes:image href="https://image.rinse.fm/_/Kabbel_Cover_Finalbackeyes-Laetitia-Lanvin-Bech.png?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>MENTAL HEALTH RADIO par Stencia - 11/12/2026 - 15:00</title>
+<description>Rinse France, broadcast 11 Dec 2026 15:00. Podcast, Talk</description>
+<enclosure url="https://replay.rinse.fm/france/MentalHealthRadio-StenciainviteAudreyBYGIRLY_111226(VBR).mp3" length="124807793" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-124807793</guid>
+<pubDate>Fri, 11 Dec 2026 15:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/SaveClip.App_509170918_18386731906188891_8014417887096553101_n.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 <item>
 <title>Vitaline - 10/12/2026 - 19:00</title>
@@ -2945,66 +3005,6 @@
 <itunes:author>Rinse France</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/WhatsApp-Image-2026-09-23-at-14.45.00-2-Restons-Flex.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Roi Luis - 06/10/2026 - 16:00</title>
-<description>Rinse France, broadcast 06 Oct 2026 16:00. Multigenre, Latin, Reggaeton</description>
-<enclosure url="https://replay.rinse.fm/france/RoiLuisSpiiiiicyHoyCumbia!ep1conBengala061026.mp3" length="139805488" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-139805488</guid>
-<pubDate>Tue, 06 Oct 2026 16:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/fdfc945f-1515-4018-8968-1d07e1cbf7fa-Luis-Malapa.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Izzy Lindqwister - 06/10/2026 - 15:00</title>
-<description>Rinse France, broadcast 06 Oct 2026 15:00. Dub, Reggae, Dancehall</description>
-<enclosure url="https://replay.rinse.fm/france/izzylindqisterlicencetoweed(VBR).mp3" length="142014430" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-142014430</guid>
-<pubDate>Tue, 06 Oct 2026 15:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/0-IZZY-Lindqwister.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Lysiane N. - 06/10/2026 - 14:00</title>
-<description>Rinse France, broadcast 06 Oct 2026 14:00. Soul, Hip-Hop, R&amp;B</description>
-<enclosure url="https://replay.rinse.fm/france/LysianeN.inviteZaKweli061026(VBR).mp3" length="88174324" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-88174324</guid>
-<pubDate>Tue, 06 Oct 2026 14:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Capture-d%E2%80%99e%CC%81cran-2026-09-28-a%CC%80-21.12.18-Lysiane-Ngoye.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>HALFPIPE RECORDS - 05/10/2026 - 20:00</title>
-<description>Rinse France, broadcast 05 Oct 2026 20:00. Bass, Techno, Pop</description>
-<enclosure url="https://replay.rinse.fm/france/HalfpipeRecordsinviteSwoush051026(VBR).mp3" length="137529537" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-137529537</guid>
-<pubDate>Mon, 05 Oct 2026 20:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/SWOUSH-OCTOBRE-Halfpipe-Records.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Hewan Aman - 05/10/2026 - 19:00</title>
-<description>Rinse France, broadcast 05 Oct 2026 19:00. Dub, Techno, Bass</description>
-<enclosure url="https://replay.rinse.fm/france/HewanAmaninviteAnnaKost051026(320).mp3" length="141363587" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-141363587</guid>
-<pubDate>Mon, 05 Oct 2026 19:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/RNS_2026-ANNA_KOST-Hewan-Goethals.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Bambi - 05/10/2026 - 18:00</title>
-<description>Rinse France, broadcast 05 Oct 2026 18:00. Dubstep, Drum &amp; Bass, Bass</description>
-<enclosure url="https://replay.rinse.fm/france/BAMBI-rec1609-octobre(VBR).mp3" length="144096611" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-144096611</guid>
-<pubDate>Mon, 05 Oct 2026 18:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/002-Ce%CC%81lia-Texier-Bambi.png?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

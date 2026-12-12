@@ -8,93 +8,106 @@
     "channelColour": [
      {
       "__typename": "colour_Entry",
-      "id": "95203",
-      "slug": "rinse-steel",
-      "title": "Rinse Steel"
+      "id": "1331125",
+      "slug": "swu-purple",
+      "title": "SWU Purple"
      }
     ],
-    "channelLaunchDateTime": null,
+    "channelLaunchDateTime": "2023-09-09T11:00:00+00:00",
     "channelPagePreviewDateTime": null,
-    "defaultTimezoneOffset": "Europe/Paris",
-    "extract": "France Extract",
-    "id": "32",
+    "defaultTimezoneOffset": "Europe/London",
+    "extract": null,
+    "id": "1016220",
     "isPermanentChannel": true,
-    "lft": 4,
-    "slug": "france",
-    "streamerMountPoint": "https://radio10.pro-fhi.net/flux-trmqtiat/stream",
-    "title": "France"
+    "lft": 12,
+    "slug": "swu",
+    "streamerMountPoint": "https://admin.stream.rinse.fm/proxy/swu/stream",
+    "title": "SWU FM"
    }
   ],
-  "displayTitle": "Invite Pollyhedron",
+  "displayTitle": null,
   "episodeDate": "2026-12-11T00:00:00+00:00",
-  "episodeLength": 60,
-  "episodeTime": "2026-12-10T20:00:00+00:00",
+  "episodeLength": 120,
+  "episodeTime": "2026-12-11T12:00:00+00:00",
   "extract": null,
   "featuredImage": [
    {
     "__typename": "media_Asset",
-    "filename": "TROIS-QUARTS-TAXI-SYSTEM-12.26-Eloi-Petillon.png",
+    "filename": "274776826_5437480819614251_1804838001706581367_n-Rachael-Finch_2026-12-11-123500_osnu.jpg",
     "focalPoint": [
      0.5,
      0.5
     ],
     "hasFocalPoint": false,
-    "height": 4032,
-    "width": 4032
+    "height": 950,
+    "width": 960
    }
   ],
-  "fileUrl": "https://replay.rinse.fm/france/TroisQuartsTaxiSystemInvitePollyhedron111226(VBR).mp3",
+  "fileUrl": "https://replay.rinse.fm/swu/Roo111226.mp3",
   "genreTag": [
    {
     "__typename": "genre_Tag",
     "isFeaturedTag": true,
     "isVisibleTag": true,
-    "slug": "dnb",
-    "title": "Drum & Bass"
-   },
-   {
-    "__typename": "genre_Tag",
-    "isFeaturedTag": true,
-    "isVisibleTag": true,
-    "slug": "techno",
-    "title": "Techno"
-   },
-   {
-    "__typename": "genre_Tag",
-    "isFeaturedTag": false,
-    "isVisibleTag": false,
-    "slug": "experiental",
-    "title": "Experiental"
+    "slug": "house",
+    "title": "House"
    }
   ],
-  "id": "2330928",
+  "id": "2330779",
   "isRebroadcast": false,
-  "originalEpisode": [],
   "parentShow": [
    {
     "__typename": "show_show_Entry",
     "channel": [
      {
       "__typename": "channel_channel_Entry",
-      "slug": "france"
+      "slug": "swu"
      }
     ],
     "defaultEpisodeImage": [],
-    "extract": null,
-    "featuredImage": [],
-    "genreTag": [],
-    "id": "2029227",
-    "showStatus": "standard",
-    "slug": "trois-quarts-taxi-system",
-    "title": "Trois-Quarts Taxi System",
-    "url": "https://admin.rinse.fm/shows/trois-quarts-taxi-system"
+    "extract": "Roo takes you on a trip through her record collection with a focus on all things deep and soulful",
+    "featuredImage": [
+     {
+      "__typename": "media_Asset",
+      "filename": "FB_IMG_1644416271761-Rachael-Finch.jpg",
+      "focalPoint": [
+       0.5,
+       0.5
+      ],
+      "hasFocalPoint": false,
+      "height": 1350,
+      "width": 1080
+     }
+    ],
+    "genreTag": [
+     {
+      "__typename": "genre_Tag",
+      "slug": "house",
+      "title": "House"
+     },
+     {
+      "__typename": "genre_Tag",
+      "slug": "broken-beat",
+      "title": "Broken Beat"
+     },
+     {
+      "__typename": "genre_Tag",
+      "slug": "electronic",
+      "title": "Electronic"
+     }
+    ],
+    "id": "1855440",
+    "showStatus": "highlighted",
+    "slug": "roo",
+    "title": "Roo",
+    "url": "https://admin.rinse.fm/shows/roo"
    }
   ],
-  "slug": "trois-quarts-taxi-system-11-12-2026-2000",
+  "slug": "roo-11-12-2026-1200-2",
   "subtitle": null,
-  "title": "Trois-Quarts Taxi System - 11/12/2026 - 20:00",
+  "title": "Roo - 11/12/2026 - 12:00",
   "youtubeStreamUrl": null
  },
- "image": "https://image.rinse.fm/_/TROIS-QUARTS-TAXI-SYSTEM-12.26-Eloi-Petillon.png",
+ "image": "https://image.rinse.fm/_/274776826_5437480819614251_1804838001706581367_n-Rachael-Finch_2026-12-11-123500_osnu.jpg",
  "image_found_at": ".featuredImage.filename"
 }

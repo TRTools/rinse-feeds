@@ -12,6 +12,56 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/uk.jpg?v=543baf20</url><title>Rinse FM</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/uk.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>ryota - 10/12/2026 - 23:00</title>
+<description>Rinse FM, broadcast 10 Dec 2026 23:00. House, Electro, Bass</description>
+<enclosure url="https://replay.rinse.fm/uk/Ryota101226.mp3" length="144572985" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144572985</guid>
+<pubDate>Thu, 10 Dec 2026 23:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/S__39616760-ryota.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Jacques Greene - 10/12/2026 - 22:00</title>
+<description>Rinse FM, broadcast 10 Dec 2026 22:00</description>
+<enclosure url="https://replay.rinse.fm/uk/JacquesGreen101226.mp3" length="144309934" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144309934</guid>
+<pubDate>Thu, 10 Dec 2026 22:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Jacques-Greene-by-Boris-Halas-Ben-Rafson.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>p-rallel - 10/12/2026 - 19:00</title>
+<description>Rinse FM, broadcast 10 Dec 2026 19:00</description>
+<enclosure url="https://replay.rinse.fm/uk/P-RALLEL101226.mp3" length="289597132" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-289597132</guid>
+<pubDate>Thu, 10 Dec 2026 19:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/prallel-2.png?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Jaz Imsky - 10/12/2026 - 18:00</title>
+<description>Rinse FM, broadcast 10 Dec 2026 18:00. Dubstep, Bass</description>
+<enclosure url="https://replay.rinse.fm/uk/JazImsky101226.mp3" length="140102597" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-140102597</guid>
+<pubDate>Thu, 10 Dec 2026 18:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/rinse-ji-press-Adam-Knowles.PNG?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Maey - 10/12/2026 - 17:00</title>
+<description>Rinse FM, broadcast 10 Dec 2026 17:00</description>
+<enclosure url="https://replay.rinse.fm/uk/Maey101226.mp3" length="145349716" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-145349716</guid>
+<pubDate>Thu, 10 Dec 2026 17:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Maey-Press-01-extended-Maey.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>Tom Ravenscroft - 10/12/2026 - 15:00</title>
 <description>Rinse FM, broadcast 10 Dec 2026 15:00</description>
 <enclosure url="https://replay.rinse.fm/uk/TomRavenscroft101226.mp3" length="288745745" type="audio/mpeg"/>
@@ -2960,56 +3010,6 @@
 <itunes:author>Rinse FM</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/IMG_124227_0-Mona-Yim.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Tom Ravenscroft - 22/10/2026 - 15:00</title>
-<description>Rinse FM, broadcast 22 Oct 2026 15:00</description>
-<enclosure url="https://replay.rinse.fm/uk/TomRavenscroft221026.mp3" length="288441788" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288441788</guid>
-<pubDate>Thu, 22 Oct 2026 15:00:00 +0100</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Tom-Ravenscroft-June-2025-2.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Rollo Jackson - 22/10/2026 - 14:00</title>
-<description>Rinse FM, broadcast 22 Oct 2026 14:00</description>
-<enclosure url="https://replay.rinse.fm/uk/RolloJackson221026.mp3" length="141144603" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-141144603</guid>
-<pubDate>Thu, 22 Oct 2026 14:00:00 +0100</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/IMG_8063-Rollo-Jackson.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>SK Vibemaker - 22/10/2026 - 13:00</title>
-<description>Rinse FM, broadcast 22 Oct 2026 13:00. Hip-Hop, Dancehall</description>
-<enclosure url="https://replay.rinse.fm/uk/SKVibemaker221026.mp3" length="144586492" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-144586492</guid>
-<pubDate>Thu, 22 Oct 2026 13:00:00 +0100</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Beenie-Man-2017.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Yazmin Lacey - 22/10/2026 - 10:00</title>
-<description>Rinse FM, broadcast 22 Oct 2026 10:00. House, Breakbeat, Dance</description>
-<enclosure url="https://replay.rinse.fm/uk/YazminLacey221026.mp3" length="287628841" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-287628841</guid>
-<pubDate>Thu, 22 Oct 2026 10:00:00 +0100</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/336EDBBE-C01F-4E07-8806-90324BE53A87-Krystall-Brown.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>ANTCONSTANTINO - 21/10/2026 - 23:00</title>
-<description>Rinse FM, broadcast 21 Oct 2026 23:00. Grime, Bass, Breakbeat</description>
-<enclosure url="https://replay.rinse.fm/uk/ANTCONSTANTINO211026.mp3" length="144247561" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-144247561</guid>
-<pubDate>Wed, 21 Oct 2026 23:00:00 +0100</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/VIANA-MIX-ANTCONSTANTINO.png?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

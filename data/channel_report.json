@@ -1,6 +1,6 @@
 {
  "france": {
-  "count": 34,
+  "count": 37,
   "sample_fields": {
    "channel": [
     {
@@ -26,10 +26,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/france/TroisQuartsTaxiSystemInvitePollyhedron111226(VBR).mp3"
+  "sample_url": "https://replay.rinse.fm/france/Soa420121226(320).mp3"
  },
  "kool": {
-  "count": 16,
+  "count": 18,
   "sample_fields": {
    "channel": [
     {
@@ -55,10 +55,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/kool/DJFlight091226.mp3"
+  "sample_url": "https://replay.rinse.fm/kool/DJPatife101226.mp3"
  },
  "swu": {
-  "count": 85,
+  "count": 84,
   "sample_fields": {
    "channel": [
     {
@@ -84,10 +84,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/swu/Scuffed191224.mp3"
+  "sample_url": "https://replay.rinse.fm/swu/Roo111226.mp3"
  },
  "uk": {
-  "count": 35,
+  "count": 33,
   "sample_fields": {
    "channel": [
     {
@@ -113,6 +113,6 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/uk/TomRavenscroft101226.mp3"
+  "sample_url": "https://replay.rinse.fm/uk/Ryota101226.mp3"
  }
 }
