@@ -3629,6 +3629,19 @@
   "size": 157817266,
   "title": "Queer Cult Takeover - 29/06/2026 - 10:00"
  },
+ "https://replay.rinse.fm/france/LASUNDAYABID1300926(VBR).mp3": {
+  "channel": "france",
+  "date": "2026-12-13T14:00:00+00:00",
+  "genres": [
+   "Afrobeat",
+   "Amapiano",
+   "R&B"
+  ],
+  "image": "https://image.rinse.fm/_/DOLA-x-QUICKSILVER-x-OUR-TOWN-43.JPG",
+  "minutes": 60,
+  "size": 140793771,
+  "title": "La Sunday Abidjan - 13/12/2026 - 14:00"
+ },
  "https://replay.rinse.fm/france/LASUNDAYABIDJAN120726(VBR).mp3": {
   "channel": "france",
   "date": "2026-07-12T14:00:00+01:00",
@@ -3829,6 +3842,18 @@
   "minutes": 60,
   "size": 144467229,
   "title": "LU2K - 08/11/2026 - 19:00"
+ },
+ "https://replay.rinse.fm/france/LU2K_13.12.2026(VBR).mp3": {
+  "channel": "france",
+  "date": "2026-12-13T19:00:00+00:00",
+  "genres": [
+   "Techno",
+   "Bass"
+  ],
+  "image": "https://image.rinse.fm/_/IMG_7421-lu-2k.jpg",
+  "minutes": 60,
+  "size": 120672531,
+  "title": "LU2K - 13/12/2026 - 19:00"
  },
  "https://replay.rinse.fm/france/LU2KinviteBASSAUNTIE22112026(320).mp3": {
   "channel": "france",
@@ -6105,6 +6130,19 @@
   "minutes": 60,
   "size": 141346212,
   "title": "Paloma Colombe - 11/10/2026 - 17:00"
+ },
+ "https://replay.rinse.fm/france/PalomaColombeinviteKaliKalité131226(VBR).mp3": {
+  "channel": "france",
+  "date": "2026-12-13T17:00:00+00:00",
+  "genres": [
+   "Dancehall",
+   "Multigenre",
+   "R&B"
+  ],
+  "image": "https://image.rinse.fm/_/6AC41ED2-67B2-48CB-976C-F6FDB2E233FE_1_105_c-Paloma-Colombe.jpeg",
+  "minutes": 60,
+  "size": null,
+  "title": "Paloma Colombe - 13/12/2026 - 17:00"
  },
  "https://replay.rinse.fm/france/PalomaColombeinvitesIDLIBRA120726(320).mp3": {
   "channel": "france",
@@ -8821,6 +8859,19 @@
   "size": 130140788,
   "title": "Coffintexts - 24/10/2026 - 19:00"
  },
+ "https://replay.rinse.fm/france/eclipsetribez131226(VBR).mp3": {
+  "channel": "france",
+  "date": "2026-12-13T16:00:00+00:00",
+  "genres": [
+   "Bass",
+   "Dubstep",
+   "Experimental"
+  ],
+  "image": "https://image.rinse.fm/_/ET_122026-Le%CC%81a-Landu.jpg",
+  "minutes": 60,
+  "size": 144947263,
+  "title": "Eclipse Tribez - 13/12/2026 - 16:00"
+ },
  "https://replay.rinse.fm/france/ey.rahpresentsjesterAllenMock011226.mp3": {
   "channel": "france",
   "date": "2026-12-01T20:00:00+00:00",
@@ -9285,6 +9336,15 @@
   "minutes": 60,
   "size": 122093503,
   "title": "[re]sources - 08/11/2026 - 18:00"
+ },
+ "https://replay.rinse.fm/france/resourcesavecTommyKid131226(320).mp3": {
+  "channel": "france",
+  "date": "2026-12-13T18:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/DJ-devant-console-ge%CC%81ome%CC%81trique-e%CC%81claire%CC%81e-Thomas-Ferrare%CC%81.png",
+  "minutes": 60,
+  "size": 140059415,
+  "title": "[re]sources - 13/12/2026 - 18:00"
  },
  "https://replay.rinse.fm/france/resourcesavectommykid(320).mp3": {
   "channel": "france",

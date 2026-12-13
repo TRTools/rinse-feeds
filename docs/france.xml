@@ -12,6 +12,46 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/france.jpg?v=423662cb</url><title>Rinse France</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/france.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>LU2K - 13/12/2026 - 19:00</title>
+<description>Rinse France, broadcast 13 Dec 2026 19:00. Techno, Bass</description>
+<enclosure url="https://replay.rinse.fm/france/LU2K_13.12.2026(VBR).mp3" length="120672531" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-120672531</guid>
+<pubDate>Sun, 13 Dec 2026 19:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/IMG_7421-lu-2k.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>[re]sources - 13/12/2026 - 18:00</title>
+<description>Rinse France, broadcast 13 Dec 2026 18:00</description>
+<enclosure url="https://replay.rinse.fm/france/resourcesavecTommyKid131226(320).mp3" length="140059415" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-140059415</guid>
+<pubDate>Sun, 13 Dec 2026 18:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/DJ-devant-console-ge%CC%81ome%CC%81trique-e%CC%81claire%CC%81e-Thomas-Ferrare%CC%81.png?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Eclipse Tribez - 13/12/2026 - 16:00</title>
+<description>Rinse France, broadcast 13 Dec 2026 16:00. Bass, Dubstep, Experimental</description>
+<enclosure url="https://replay.rinse.fm/france/eclipsetribez131226(VBR).mp3" length="144947263" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144947263</guid>
+<pubDate>Sun, 13 Dec 2026 16:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/ET_122026-Le%CC%81a-Landu.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>La Sunday Abidjan - 13/12/2026 - 14:00</title>
+<description>Rinse France, broadcast 13 Dec 2026 14:00. Afrobeat, Amapiano, R&amp;B</description>
+<enclosure url="https://replay.rinse.fm/france/LASUNDAYABID1300926(VBR).mp3" length="140793771" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-140793771</guid>
+<pubDate>Sun, 13 Dec 2026 14:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/DOLA-x-QUICKSILVER-x-OUR-TOWN-43.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>SOA420 - 12/12/2026 - 19:00</title>
 <description>Rinse France, broadcast 12 Dec 2026 19:00. Dubstep, Bass</description>
 <enclosure url="https://replay.rinse.fm/france/Soa420121226(320).mp3" length="137152994" type="audio/mpeg"/>
@@ -2965,46 +3005,6 @@
 <itunes:author>Rinse France</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/Bun-Xapa-press-pic-2-Heezy.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>LeZduA - 07/10/2026 - 16:00</title>
-<description>Rinse France, broadcast 07 Oct 2026 16:00. Hip-Hop, Rap, Trap</description>
-<enclosure url="https://replay.rinse.fm/france/Lezduafriendswithrocky071026(VBR).mp3" length="141224327" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-141224327</guid>
-<pubDate>Wed, 07 Oct 2026 16:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/LEZDUA-SEPTEMBRE2026-Amandine-Zacsongo.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Mayashiba - 07/10/2026 - 14:00</title>
-<description>Rinse France, broadcast 07 Oct 2026 14:00. Footwork</description>
-<enclosure url="https://replay.rinse.fm/france/mayashibaakaghettomoyofromthecollection02071026(VBR).mp3" length="144329968" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-144329968</guid>
-<pubDate>Wed, 07 Oct 2026 14:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/PHOTO-2026-10-06-12-09-55-Maya-Ba.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Teki Latex - 06/10/2026 - 20:00</title>
-<description>Rinse France, broadcast 06 Oct 2026 20:00. Techno</description>
-<enclosure url="https://replay.rinse.fm/france/TekiLatexTraintotheHalloweenParty061026(VBR).mp3" length="135195548" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-135195548</guid>
-<pubDate>Tue, 06 Oct 2026 20:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Teki-Latex-Octobre-2026-Teki-Latex.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>restonsflex - 06/10/2026 - 17:00</title>
-<description>Rinse France, broadcast 06 Oct 2026 17:00. Bass, Electronic, Breakbeat</description>
-<enclosure url="https://replay.rinse.fm/france/restonsflexpresentsyouthdreams061026(VBR).mp3" length="134272495" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-134272495</guid>
-<pubDate>Tue, 06 Oct 2026 17:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/WhatsApp-Image-2026-09-23-at-14.45.00-2-Restons-Flex.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

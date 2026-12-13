@@ -25,35 +25,49 @@
     "title": "SWU FM"
    }
   ],
-  "displayTitle": null,
+  "displayTitle": "with Oscar Brain",
   "episodeDate": "2026-12-11T00:00:00+00:00",
   "episodeLength": 120,
-  "episodeTime": "2026-12-11T12:00:00+00:00",
+  "episodeTime": "2026-12-12T16:00:00+00:00",
   "extract": null,
   "featuredImage": [
    {
     "__typename": "media_Asset",
-    "filename": "274776826_5437480819614251_1804838001706581367_n-Rachael-Finch_2026-12-11-123500_osnu.jpg",
+    "filename": "OscarBrain_DEC_2026.jpg",
     "focalPoint": [
      0.5,
      0.5
     ],
     "hasFocalPoint": false,
-    "height": 950,
-    "width": 960
+    "height": 5184,
+    "width": 3456
    }
   ],
-  "fileUrl": "https://replay.rinse.fm/swu/Roo111226.mp3",
+  "fileUrl": "https://replay.rinse.fm/swu/NoNation111226.mp3",
   "genreTag": [
    {
     "__typename": "genre_Tag",
     "isFeaturedTag": true,
     "isVisibleTag": true,
-    "slug": "house",
-    "title": "House"
+    "slug": "jazz",
+    "title": "Jazz"
+   },
+   {
+    "__typename": "genre_Tag",
+    "isFeaturedTag": false,
+    "isVisibleTag": true,
+    "slug": "hip-hop",
+    "title": "Hip-Hop"
+   },
+   {
+    "__typename": "genre_Tag",
+    "isFeaturedTag": true,
+    "isVisibleTag": true,
+    "slug": "experimental",
+    "title": "Experimental"
    }
   ],
-  "id": "2330779",
+  "id": "2330785",
   "isRebroadcast": false,
   "parentShow": [
    {
@@ -65,49 +79,49 @@
      }
     ],
     "defaultEpisodeImage": [],
-    "extract": "Roo takes you on a trip through her record collection with a focus on all things deep and soulful",
+    "extract": "A taste for progressive emo drumbreaks and lovesick/heartbroken melodic flavours inspires this introspective selection of often contrasting but complimentary moods and feelings.",
     "featuredImage": [
      {
       "__typename": "media_Asset",
-      "filename": "FB_IMG_1644416271761-Rachael-Finch.jpg",
+      "filename": "IMG_0240-Humzah-Awan.jpg",
       "focalPoint": [
        0.5,
        0.5
       ],
       "hasFocalPoint": false,
-      "height": 1350,
-      "width": 1080
+      "height": 3171,
+      "width": 4756
      }
     ],
     "genreTag": [
      {
       "__typename": "genre_Tag",
-      "slug": "house",
-      "title": "House"
+      "slug": "jungle",
+      "title": "Jungle"
      },
      {
       "__typename": "genre_Tag",
-      "slug": "broken-beat",
-      "title": "Broken Beat"
+      "slug": "experimental",
+      "title": "Experimental"
      },
      {
       "__typename": "genre_Tag",
-      "slug": "electronic",
-      "title": "Electronic"
+      "slug": "jazz",
+      "title": "Jazz"
      }
     ],
-    "id": "1855440",
+    "id": "1847228",
     "showStatus": "highlighted",
-    "slug": "roo",
-    "title": "Roo",
-    "url": "https://admin.rinse.fm/shows/roo"
+    "slug": "no-nation",
+    "title": "No Nation",
+    "url": "https://admin.rinse.fm/shows/no-nation"
    }
   ],
-  "slug": "roo-11-12-2026-1200-2",
+  "slug": "no-nation-11-12-2026-1600",
   "subtitle": null,
-  "title": "Roo - 11/12/2026 - 12:00",
+  "title": "No Nation - 11/12/2026 - 16:00",
   "youtubeStreamUrl": null
  },
- "image": "https://image.rinse.fm/_/274776826_5437480819614251_1804838001706581367_n-Rachael-Finch_2026-12-11-123500_osnu.jpg",
+ "image": "https://image.rinse.fm/_/OscarBrain_DEC_2026.jpg",
  "image_found_at": ".featuredImage.filename"
 }

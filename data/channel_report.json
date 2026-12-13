@@ -1,6 +1,6 @@
 {
  "france": {
-  "count": 37,
+  "count": 39,
   "sample_fields": {
    "channel": [
     {
@@ -26,10 +26,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/france/Soa420121226(320).mp3"
+  "sample_url": "https://replay.rinse.fm/france/LU2K_13.12.2026(VBR).mp3"
  },
  "kool": {
-  "count": 18,
+  "count": 11,
   "sample_fields": {
    "channel": [
     {
@@ -58,7 +58,7 @@
   "sample_url": "https://replay.rinse.fm/kool/DJPatife101226.mp3"
  },
  "swu": {
-  "count": 84,
+  "count": 72,
   "sample_fields": {
    "channel": [
     {
@@ -84,10 +84,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/swu/Roo111226.mp3"
+  "sample_url": "https://replay.rinse.fm/swu/NoNation111226.mp3"
  },
  "uk": {
-  "count": 33,
+  "count": 30,
   "sample_fields": {
    "channel": [
     {
