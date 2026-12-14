@@ -25,49 +25,49 @@
     "title": "SWU FM"
    }
   ],
-  "displayTitle": "with Oscar Brain",
-  "episodeDate": "2026-12-11T00:00:00+00:00",
-  "episodeLength": 120,
-  "episodeTime": "2026-12-12T16:00:00+00:00",
-  "extract": null,
+  "displayTitle": null,
+  "episodeDate": "2026-11-23T00:00:00+00:00",
+  "episodeLength": 60,
+  "episodeTime": "2026-12-13T18:00:00+00:00",
+  "extract": "New time slot, still reaching into darker, more visceral sounds.",
   "featuredImage": [
    {
     "__typename": "media_Asset",
-    "filename": "OscarBrain_DEC_2026.jpg",
+    "filename": "Minnim_NOV_2026.jpg",
     "focalPoint": [
      0.5,
      0.5
     ],
     "hasFocalPoint": false,
-    "height": 5184,
-    "width": 3456
+    "height": 4032,
+    "width": 3024
    }
   ],
-  "fileUrl": "https://replay.rinse.fm/swu/NoNation111226.mp3",
+  "fileUrl": "https://replay.rinse.fm/swu/MINNIM231126.mp3",
   "genreTag": [
    {
     "__typename": "genre_Tag",
     "isFeaturedTag": true,
     "isVisibleTag": true,
-    "slug": "jazz",
-    "title": "Jazz"
+    "slug": "techno",
+    "title": "Techno"
    },
    {
     "__typename": "genre_Tag",
     "isFeaturedTag": false,
     "isVisibleTag": true,
-    "slug": "hip-hop",
-    "title": "Hip-Hop"
+    "slug": "electronic",
+    "title": "Electronic"
    },
    {
     "__typename": "genre_Tag",
     "isFeaturedTag": true,
     "isVisibleTag": true,
-    "slug": "experimental",
-    "title": "Experimental"
+    "slug": "electro",
+    "title": "Electro"
    }
   ],
-  "id": "2330785",
+  "id": "2324474",
   "isRebroadcast": false,
   "parentShow": [
    {
@@ -78,50 +78,62 @@
       "slug": "swu"
      }
     ],
-    "defaultEpisodeImage": [],
-    "extract": "A taste for progressive emo drumbreaks and lovesick/heartbroken melodic flavours inspires this introspective selection of often contrasting but complimentary moods and feelings.",
-    "featuredImage": [
+    "defaultEpisodeImage": [
      {
       "__typename": "media_Asset",
-      "filename": "IMG_0240-Humzah-Awan.jpg",
+      "filename": "SWU-PRESS-SHOT-1-MiNNiM.jpg",
       "focalPoint": [
        0.5,
        0.5
       ],
       "hasFocalPoint": false,
-      "height": 3171,
-      "width": 4756
+      "height": 6000,
+      "width": 4000
+     }
+    ],
+    "extract": "MINNIM showcases a multi-genre mix of forward thinking electronic music ranging from all things dark to upbeat. Aiming to introduce new music as well as notably loved classics.",
+    "featuredImage": [
+     {
+      "__typename": "media_Asset",
+      "filename": "SWU-PRESS-SHOT-1-MiNNiM.jpg",
+      "focalPoint": [
+       0.5,
+       0.5
+      ],
+      "hasFocalPoint": false,
+      "height": 6000,
+      "width": 4000
      }
     ],
     "genreTag": [
      {
       "__typename": "genre_Tag",
-      "slug": "jungle",
-      "title": "Jungle"
+      "slug": "electronic",
+      "title": "Electronic"
      },
      {
       "__typename": "genre_Tag",
-      "slug": "experimental",
-      "title": "Experimental"
+      "slug": "garage",
+      "title": "Garage"
      },
      {
       "__typename": "genre_Tag",
-      "slug": "jazz",
-      "title": "Jazz"
+      "slug": "bass",
+      "title": "Bass"
      }
     ],
-    "id": "1847228",
+    "id": "2135161",
     "showStatus": "highlighted",
-    "slug": "no-nation",
-    "title": "No Nation",
-    "url": "https://admin.rinse.fm/shows/no-nation"
+    "slug": "minnim",
+    "title": "MINNIM",
+    "url": "https://admin.rinse.fm/shows/minnim"
    }
   ],
-  "slug": "no-nation-11-12-2026-1600",
+  "slug": "minnim-22-11-2026-1800",
   "subtitle": null,
-  "title": "No Nation - 11/12/2026 - 16:00",
+  "title": "MINNIM - 23/11/2026 - 18:00",
   "youtubeStreamUrl": null
  },
- "image": "https://image.rinse.fm/_/OscarBrain_DEC_2026.jpg",
+ "image": "https://image.rinse.fm/_/Minnim_NOV_2026.jpg",
  "image_found_at": ".featuredImage.filename"
 }

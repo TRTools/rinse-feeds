@@ -12,6 +12,36 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/france.jpg?v=423662cb</url><title>Rinse France</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/france.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Miley Serious - 14/12/2026 - 20:00</title>
+<description>Rinse France, broadcast 14 Dec 2026 20:00. Ambient, Electronic, Experimental</description>
+<enclosure url="https://replay.rinse.fm/france/MILEYSERIOUSINVITESERPULINE141226(VBR).mp3" length="113736339" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-113736339</guid>
+<pubDate>Mon, 14 Dec 2026 20:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/New_Project_19-Miley-Serious.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Marli - 14/12/2026 - 18:00</title>
+<description>Rinse France, broadcast 14 Dec 2026 18:00. House, Funk, Soul</description>
+<enclosure url="https://replay.rinse.fm/france/MARLI141226(VBR).mp3" length="148448142" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-148448142</guid>
+<pubDate>Mon, 14 Dec 2026 18:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Marli-Dec2026-Marli-Grosskopf.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>DVDE - 14/12/2026 - 17:00</title>
+<description>Rinse France, broadcast 14 Dec 2026 17:00</description>
+<enclosure url="https://replay.rinse.fm/france/DVDE141226(vbr).mp3" length="143831335" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-143831335</guid>
+<pubDate>Mon, 14 Dec 2026 17:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/2022_11_04_Samy-Shooting-Romain-Guede-9366.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>LU2K - 13/12/2026 - 19:00</title>
 <description>Rinse France, broadcast 13 Dec 2026 19:00. Techno, Bass</description>
 <enclosure url="https://replay.rinse.fm/france/LU2K_13.12.2026(VBR).mp3" length="120672531" type="audio/mpeg"/>
@@ -2975,36 +3005,6 @@
 <itunes:author>Rinse France</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/TYSHA-CEE-8_10_26-Tysha-Cee.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>JP MANO - 08/10/2026 - 14:00</title>
-<description>Rinse France, broadcast 08 Oct 2026 14:00. R&amp;B, Latin, Talk</description>
-<enclosure url="https://replay.rinse.fm/france/OnParleMusiquebyJPMANO081026(VBR).mp3" length="283404239" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-283404239</guid>
-<pubDate>Thu, 08 Oct 2026 14:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/1FE24A01-1DD3-454E-BE53-955B2AF8F086-JP-MANO.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Marge - 07/10/2026 - 19:00</title>
-<description>Rinse France, broadcast 07 Oct 2026 19:00. Breakbeat, Bass</description>
-<enclosure url="https://replay.rinse.fm/france/Marge071026(VBR).mp3" length="146144282" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-146144282</guid>
-<pubDate>Wed, 07 Oct 2026 19:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/cfc6b1ada23bb3c37ac43169f9f4aef5-Margaux-Rapin.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Sauti - 07/10/2026 - 17:00</title>
-<description>Rinse France, broadcast 07 Oct 2026 17:00. Electronic, Dance, House</description>
-<enclosure url="https://replay.rinse.fm/france/sautiinvitesbunxapa290926(VBR).mp3" length="110014285" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-110014285</guid>
-<pubDate>Wed, 07 Oct 2026 17:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Bun-Xapa-press-pic-2-Heezy.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

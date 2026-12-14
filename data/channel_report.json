@@ -1,6 +1,6 @@
 {
  "france": {
-  "count": 39,
+  "count": 37,
   "sample_fields": {
    "channel": [
     {
@@ -26,10 +26,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/france/LU2K_13.12.2026(VBR).mp3"
+  "sample_url": "https://replay.rinse.fm/france/MILEYSERIOUSINVITESERPULINE141226(VBR).mp3"
  },
  "kool": {
-  "count": 11,
+  "count": 13,
   "sample_fields": {
    "channel": [
     {
@@ -55,10 +55,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/kool/DJPatife101226.mp3"
+  "sample_url": "https://replay.rinse.fm/kool/Goldfat111226.mp3"
  },
  "swu": {
-  "count": 72,
+  "count": 88,
   "sample_fields": {
    "channel": [
     {
@@ -84,10 +84,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/swu/NoNation111226.mp3"
+  "sample_url": "https://replay.rinse.fm/swu/MINNIM231126.mp3"
  },
  "uk": {
-  "count": 30,
+  "count": 32,
   "sample_fields": {
    "channel": [
     {
@@ -113,6 +113,6 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/uk/Ryota101226.mp3"
+  "sample_url": "https://replay.rinse.fm/uk/StickyDub071026.mp3"
  }
 }
