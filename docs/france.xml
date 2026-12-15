@@ -12,6 +12,26 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/france.jpg?v=423662cb</url><title>Rinse France</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/france.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Nyege Nyege - 15/12/2026 - 19:00</title>
+<description>Rinse France, broadcast 15 Dec 2026 19:00. Latin, Funk, Multigenre</description>
+<enclosure url="https://replay.rinse.fm/france/NyegeNyege151226.mp3" length="115574072" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-115574072</guid>
+<pubDate>Tue, 15 Dec 2026 19:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Vinnau-December-2026-Matheus-Vinhal-e-Silva.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Charlie 3000 - 15/12/2026 - 14:00</title>
+<description>Rinse France, broadcast 15 Dec 2026 14:00. Ambient, Experimental, Dub</description>
+<enclosure url="https://replay.rinse.fm/france/Charlie3000151226(320).mp3" length="290809052" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-290809052</guid>
+<pubDate>Tue, 15 Dec 2026 14:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Charlie-3000-15_12_26-Charlotte-Calamel-Duprey.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>Miley Serious - 14/12/2026 - 20:00</title>
 <description>Rinse France, broadcast 14 Dec 2026 20:00. Ambient, Electronic, Experimental</description>
 <enclosure url="https://replay.rinse.fm/france/MILEYSERIOUSINVITESERPULINE141226(VBR).mp3" length="113736339" type="audio/mpeg"/>
@@ -20,6 +40,16 @@
 <itunes:author>Rinse France</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/New_Project_19-Miley-Serious.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Souzo - 14/12/2026 - 19:00</title>
+<description>Rinse France, broadcast 14 Dec 2026 19:00</description>
+<enclosure url="https://replay.rinse.fm/france/Souzo141226(VBR).mp3" length="127776569" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-127776569</guid>
+<pubDate>Mon, 14 Dec 2026 19:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/INSTA_SOUZO.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 <item>
 <title>Marli - 14/12/2026 - 18:00</title>
@@ -33,13 +63,23 @@
 </item>
 <item>
 <title>DVDE - 14/12/2026 - 17:00</title>
-<description>Rinse France, broadcast 14 Dec 2026 17:00</description>
+<description>Rinse France, broadcast 14 Dec 2026 17:00. House</description>
 <enclosure url="https://replay.rinse.fm/france/DVDE141226(vbr).mp3" length="143831335" type="audio/mpeg"/>
 <guid isPermaLink="false">rinse-size-143831335</guid>
 <pubDate>Mon, 14 Dec 2026 17:00:00 +0000</pubDate>
 <itunes:author>Rinse France</itunes:author>
 <itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/2022_11_04_Samy-Shooting-Romain-Guede-9366.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+<itunes:image href="https://image.rinse.fm/_/IMG_2371-Sam-Rise.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Sabor A Mi - 14/12/2026 - 16:00</title>
+<description>Rinse France, broadcast 14 Dec 2026 16:00. Latin</description>
+<enclosure url="https://replay.rinse.fm/france/SABORAMI141226.mp3" length="114099006" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-114099006</guid>
+<pubDate>Mon, 14 Dec 2026 16:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/INSTA_2022-09-21-185824_czsh.png?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 <item>
 <title>LU2K - 13/12/2026 - 19:00</title>
@@ -2965,46 +3005,6 @@
 <itunes:author>Rinse France</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/TROIS-QUARTS-TAXI-SYSTEM-10.26-Eloi-Petillon_2026-10-09-194938_wpar.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Olympe4000 - 09/10/2026 - 19:00</title>
-<description>Rinse France, broadcast 09 Oct 2026 19:00. House, Techno, Electro</description>
-<enclosure url="https://replay.rinse.fm/france/Olympe4000invitesAcidfinky091026(VBR).mp3" length="135007470" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-135007470</guid>
-<pubDate>Fri, 09 Oct 2026 19:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/IMG_9346-Olympe-4000.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Vitaline - 08/10/2026 - 19:00</title>
-<description>Rinse France, broadcast 08 Oct 2026 19:00. Multigenre, Bass, Breakbeat</description>
-<enclosure url="https://replay.rinse.fm/france/Vitaline081026(VBR).mp3" length="137307486" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-137307486</guid>
-<pubDate>Thu, 08 Oct 2026 19:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Vitaline-10_26-Vitaline_2026-10-08-182356_zufa.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Triple G Records - 08/10/2026 - 18:00</title>
-<description>Rinse France, broadcast 08 Oct 2026 18:00. House, Garage, Hiphop</description>
-<enclosure url="https://replay.rinse.fm/france/TRIPLEGPRESENTSCamilleDoe081026(VBR).mp3" length="132394249" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-132394249</guid>
-<pubDate>Thu, 08 Oct 2026 18:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/2026_03_21_Check_this_Out_FanyB_33-Camille-Herve%CC%81.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Tysha Cee - 08/10/2026 - 16:00</title>
-<description>Rinse France, broadcast 08 Oct 2026 16:00. Afrobeat, Amapiano, House</description>
-<enclosure url="https://replay.rinse.fm/france/TyshaCee(VBR)081026.mp3" length="143281950" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-143281950</guid>
-<pubDate>Thu, 08 Oct 2026 16:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/TYSHA-CEE-8_10_26-Tysha-Cee.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

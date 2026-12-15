@@ -26,48 +26,48 @@
    }
   ],
   "displayTitle": null,
-  "episodeDate": "2026-11-23T00:00:00+00:00",
-  "episodeLength": 60,
-  "episodeTime": "2026-12-13T18:00:00+00:00",
-  "extract": "New time slot, still reaching into darker, more visceral sounds.",
+  "episodeDate": "2026-12-14T00:00:00+00:00",
+  "episodeLength": 120,
+  "episodeTime": "2026-12-15T12:00:00+00:00",
+  "extract": "Top notch selection",
   "featuredImage": [
    {
     "__typename": "media_Asset",
-    "filename": "Minnim_NOV_2026.jpg",
+    "filename": "SteveRice_DEC_2026.jpg",
     "focalPoint": [
      0.5,
      0.5
     ],
     "hasFocalPoint": false,
-    "height": 4032,
-    "width": 3024
+    "height": 1036,
+    "width": 804
    }
   ],
-  "fileUrl": "https://replay.rinse.fm/swu/MINNIM231126.mp3",
+  "fileUrl": "https://replay.rinse.fm/swu/SteveRice141226.mp3",
   "genreTag": [
    {
     "__typename": "genre_Tag",
-    "isFeaturedTag": true,
+    "isFeaturedTag": false,
     "isVisibleTag": true,
-    "slug": "techno",
-    "title": "Techno"
+    "slug": "reggae",
+    "title": "Reggae"
    },
    {
     "__typename": "genre_Tag",
     "isFeaturedTag": false,
     "isVisibleTag": true,
-    "slug": "electronic",
-    "title": "Electronic"
+    "slug": "funk",
+    "title": "Funk"
    },
    {
     "__typename": "genre_Tag",
     "isFeaturedTag": true,
     "isVisibleTag": true,
-    "slug": "electro",
-    "title": "Electro"
+    "slug": "jazz",
+    "title": "Jazz"
    }
   ],
-  "id": "2324474",
+  "id": "2333147",
   "isRebroadcast": false,
   "parentShow": [
    {
@@ -78,62 +78,50 @@
       "slug": "swu"
      }
     ],
-    "defaultEpisodeImage": [
-     {
-      "__typename": "media_Asset",
-      "filename": "SWU-PRESS-SHOT-1-MiNNiM.jpg",
-      "focalPoint": [
-       0.5,
-       0.5
-      ],
-      "hasFocalPoint": false,
-      "height": 6000,
-      "width": 4000
-     }
-    ],
-    "extract": "MINNIM showcases a multi-genre mix of forward thinking electronic music ranging from all things dark to upbeat. Aiming to introduce new music as well as notably loved classics.",
+    "defaultEpisodeImage": [],
+    "extract": "Reggae music from 60s to 70s Soul, Jazz and Rhythm and blues from the same time. Lots of anecdotal information from those times I've been in the music for over fifty years",
     "featuredImage": [
      {
       "__typename": "media_Asset",
-      "filename": "SWU-PRESS-SHOT-1-MiNNiM.jpg",
+      "filename": "Steve-Rice-September-2023.jpeg",
       "focalPoint": [
        0.5,
        0.5
       ],
       "hasFocalPoint": false,
-      "height": 6000,
-      "width": 4000
+      "height": 1366,
+      "width": 2048
      }
     ],
     "genreTag": [
      {
       "__typename": "genre_Tag",
-      "slug": "electronic",
-      "title": "Electronic"
+      "slug": "reggae",
+      "title": "Reggae"
      },
      {
       "__typename": "genre_Tag",
-      "slug": "garage",
-      "title": "Garage"
+      "slug": "soul",
+      "title": "Soul"
      },
      {
       "__typename": "genre_Tag",
-      "slug": "bass",
-      "title": "Bass"
+      "slug": "funk",
+      "title": "Funk"
      }
     ],
-    "id": "2135161",
+    "id": "1412117",
     "showStatus": "highlighted",
-    "slug": "minnim",
-    "title": "MINNIM",
-    "url": "https://admin.rinse.fm/shows/minnim"
+    "slug": "steve-rice",
+    "title": "Steve Rice",
+    "url": "https://admin.rinse.fm/shows/steve-rice"
    }
   ],
-  "slug": "minnim-22-11-2026-1800",
+  "slug": "steve-rice-14-12-2026-1200",
   "subtitle": null,
-  "title": "MINNIM - 23/11/2026 - 18:00",
+  "title": "Steve Rice - 14/12/2026 - 12:00",
   "youtubeStreamUrl": null
  },
- "image": "https://image.rinse.fm/_/Minnim_NOV_2026.jpg",
+ "image": "https://image.rinse.fm/_/SteveRice_DEC_2026.jpg",
  "image_found_at": ".featuredImage.filename"
 }

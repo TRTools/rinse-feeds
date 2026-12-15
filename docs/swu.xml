@@ -12,6 +12,56 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/swu.jpg?v=349c5b9a</url><title>SWU FM</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/swu.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Jakes - 14/12/2026 - 21:00</title>
+<description>SWU FM, broadcast 14 Dec 2026 21:00. Dubstep</description>
+<enclosure url="https://replay.rinse.fm/swu/Jakes141226.mp3" length="144010380" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144010380</guid>
+<pubDate>Mon, 14 Dec 2026 21:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Screenshot-2026-12-14-at-20.36.07.png?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Lifted Icons - 14/12/2026 - 16:00</title>
+<description>SWU FM, broadcast 14 Dec 2026 16:00. Experimental, Presenters, Dance</description>
+<enclosure url="https://replay.rinse.fm/swu/LiftedIcons141226.mp3" length="288009941" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288009941</guid>
+<pubDate>Mon, 14 Dec 2026 16:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/NeonPumps_DEC_2026.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Steve Rice - 14/12/2026 - 12:00</title>
+<description>SWU FM, broadcast 14 Dec 2026 12:00. Reggae, Funk, Jazz</description>
+<enclosure url="https://replay.rinse.fm/swu/SteveRice141226.mp3" length="288018109" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288018109</guid>
+<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/SteveRice_DEC_2026.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Felix Joy - 14/12/2026 - 10:00</title>
+<description>SWU FM, broadcast 14 Dec 2026 10:00. R&amp;B</description>
+<enclosure url="https://replay.rinse.fm/swu/FelixJoy141226.mp3" length="288020198" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288020198</guid>
+<pubDate>Mon, 14 Dec 2026 10:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/MariahSpesh_DEC_2026.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Chloe Sage - 13/12/2026 - 21:00</title>
+<description>SWU FM, broadcast 13 Dec 2026 21:00</description>
+<enclosure url="https://replay.rinse.fm/swu/ChloeSage131226.mp3" length="287725499" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-287725499</guid>
+<pubDate>Sun, 13 Dec 2026 21:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Chloe-Sage-April-2023_1.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>Infernal Sounds - 13/12/2026 - 18:00</title>
 <description>SWU FM, broadcast 13 Dec 2026 18:00. Dubstep, Grime</description>
 <enclosure url="https://replay.rinse.fm/swu/InfernalSounds131226.mp3" length="144010831" type="audio/mpeg"/>
@@ -2960,56 +3010,6 @@
 <itunes:author>SWU FM</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/Argo_SEPT_2026.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Spiney - 06/10/2026 - 03:00</title>
-<description>SWU FM, broadcast 20 Sep 2026 14:00. Amapiano, House, Funky</description>
-<enclosure url="https://replay.rinse.fm/swu/Spiney200926LOG.mp3" length="288010155" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288010155</guid>
-<pubDate>Sun, 20 Sep 2026 14:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Spiney_01.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Kaotik Kartel - 21/09/2026 - 07:00</title>
-<description>SWU FM, broadcast 20 Sep 2026 10:00. Reggae, Dancehall, Dub</description>
-<enclosure url="https://replay.rinse.fm/swu/KaotikKartel200926FIX.mp3" length="288010193" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288010193</guid>
-<pubDate>Sun, 20 Sep 2026 10:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Kaotik-Kartel-Sept-26.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Sufferah's Choice with Stryda - 20/09/2026 - 01:15</title>
-<description>SWU FM, broadcast 20 Sep 2026 01:15. Dub, Reggae, Roots</description>
-<enclosure url="https://replay.rinse.fm/swu/AbaShanti190926.mp3" length="266174981" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-266174981</guid>
-<pubDate>Sun, 20 Sep 2026 01:15:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>6900</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/74a07e91-bf15-4383-89e9-ba97bf5b54f0.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Sufferah's Choice with Stryda - 23/09/2026 - 03:00</title>
-<description>SWU FM, broadcast 19 Sep 2026 23:00. Reggae, Dub, Roots</description>
-<enclosure url="https://replay.rinse.fm/swu/StrydaEDIT190926.mp3" length="299644622" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-299644622</guid>
-<pubDate>Sat, 19 Sep 2026 23:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>7500</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Screenshot-2026-09-19-at-12.42.08.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>YOSH - 21/09/2026 - 05:00</title>
-<description>SWU FM, broadcast 19 Sep 2026 17:00. House, Garage, Breakbeat</description>
-<enclosure url="https://replay.rinse.fm/swu/Yosh190926.mp3" length="288010213" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288010213</guid>
-<pubDate>Sat, 19 Sep 2026 17:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Yosh_SEPT_2026.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

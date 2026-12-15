@@ -12,6 +12,76 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/uk.jpg?v=543baf20</url><title>Rinse FM</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/uk.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Shuffle 'n' Swing - 13/12/2026 - 14:00</title>
+<description>Rinse FM, broadcast 13 Dec 2026 14:00. Garage, House</description>
+<enclosure url="https://replay.rinse.fm/uk/ShufflenSwing131226.mp3" length="288068751" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288068751</guid>
+<pubDate>Sun, 13 Dec 2026 14:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/4818979E-1DC1-4AA8-9B5E-C45771E325A1_1_105_c-Joe-Innes.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Dean Bryce - 13/12/2026 - 12:00</title>
+<description>Rinse FM, broadcast 13 Dec 2026 12:00. House, Disco, Soul</description>
+<enclosure url="https://replay.rinse.fm/uk/DeanBryce131226.mp3" length="287159671" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-287159671</guid>
+<pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/EEC525A7-0CC8-4AE7-A04C-CE9A8C7F6088-Dean-Bryce.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>7ip7o3 - 12/12/2026 - 23:00</title>
+<description>Rinse FM, broadcast 12 Dec 2026 23:00. Breakbeat, Experimental, Bass</description>
+<enclosure url="https://replay.rinse.fm/uk/7ip7o3121226.mp3" length="144220757" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144220757</guid>
+<pubDate>Sat, 12 Dec 2026 23:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/IMG_9401.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Nervous Horizon - 12/12/2026 - 22:00</title>
+<description>Rinse FM, broadcast 12 Dec 2026 22:00</description>
+<enclosure url="https://replay.rinse.fm/uk/Nervoushorizon121226.mp3" length="144341990" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144341990</guid>
+<pubDate>Sat, 12 Dec 2026 22:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/IMG_7924-Guglielmo-Barzacchini.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>DJ Plead - 12/12/2026 - 21:00</title>
+<description>Rinse FM, broadcast 12 Dec 2026 21:00. Techno, Rollers</description>
+<enclosure url="https://replay.rinse.fm/uk/djplead11122026mp3.mp3" length="143792995" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-143792995</guid>
+<pubDate>Sat, 12 Dec 2026 21:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/IMG_9754-Jarred-Beeler.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Emerald - 12/12/2026 - 19:00</title>
+<description>Rinse FM, broadcast 12 Dec 2026 19:00. Electro, Techno, House</description>
+<enclosure url="https://replay.rinse.fm/uk/Emerald121226.mp3" length="288133624" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288133624</guid>
+<pubDate>Sat, 12 Dec 2026 19:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/EMERALD_05_04_25_LIMERENCE0376_ATTRACTION-Emerald-Lewis.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Man Power - 12/12/2026 - 17:00</title>
+<description>Rinse FM, broadcast 12 Dec 2026 17:00. House, Disco, Techno</description>
+<enclosure url="https://replay.rinse.fm/uk/ManPower121226.mp3" length="287257900" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-287257900</guid>
+<pubDate>Sat, 12 Dec 2026 17:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/IMG_1671-Man-Power.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>ELOQ - 11/12/2026 - 23:00</title>
 <description>Rinse FM, broadcast 11 Dec 2026 23:00. Bass, Breakbeat, Garage</description>
 <enclosure url="https://replay.rinse.fm/uk/ELOQ111226.mp3" length="144992857" type="audio/mpeg"/>
@@ -2940,76 +3010,6 @@
 <itunes:author>Rinse FM</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/Facetune_06-10-2026-09-24-44-Cormac.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Roska - 24/10/2026 - 15:00</title>
-<description>Rinse FM, broadcast 24 Oct 2026 15:00. Funky, Bass, House</description>
-<enclosure url="https://replay.rinse.fm/uk/Roska071125.mp3" length="287171975" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-287171975</guid>
-<pubDate>Sat, 24 Oct 2026 15:00:00 +0100</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Roska-B2B-KTM-B2B-Just-P-B2B-Just-Chillz-B2B-Murder-He-Wrote-B2B-Calm-Stiege-Website-Photo.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Jay Carder - 24/10/2026 - 09:00</title>
-<description>Rinse FM, broadcast 24 Oct 2026 09:00. Ambient, Electronic</description>
-<enclosure url="https://replay.rinse.fm/uk/JayCarder281024.mp3" length="143723134" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-143723134</guid>
-<pubDate>Sat, 24 Oct 2026 09:00:00 +0100</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/jay-carder-ambient-downtempo-show-281024-Josie-Carder.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>ANTIDOTO - 23/10/2026 - 23:00</title>
-<description>Rinse FM, broadcast 23 Oct 2026 23:00. House, Garage, Trance</description>
-<enclosure url="https://replay.rinse.fm/uk/ANTIDOTO261026.mp3" length="144210262" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-144210262</guid>
-<pubDate>Fri, 23 Oct 2026 23:00:00 +0000</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/DSC05682-Jose-Garcia.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>I. JORDAN - 23/10/2026 - 22:00</title>
-<description>Rinse FM, broadcast 23 Oct 2026 22:00. House</description>
-<enclosure url="https://replay.rinse.fm/uk/I.JORDAN231026.mp3" length="145517408" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-145517408</guid>
-<pubDate>Fri, 23 Oct 2026 22:00:00 +0000</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/93cdbd84-40aa-4e1e-93e0-7af4f2d5813e-2-Jordan-Tek.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Nyra - 23/10/2026 - 21:00</title>
-<description>Rinse FM, broadcast 23 Oct 2026 21:00</description>
-<enclosure url="https://replay.rinse.fm/uk/Nyra231026.mp3" length="146164182" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-146164182</guid>
-<pubDate>Fri, 23 Oct 2026 21:00:00 +0000</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/80930025-Nyra_2026-03-27-175452_jeme.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Silva Bumpa - 10/03/2026 - 20:00</title>
-<description>Rinse FM, broadcast 23 Oct 2026 20:00. minimal</description>
-<enclosure url="https://replay.rinse.fm/uk/SilvaBumpa100326.mp3" length="285893986" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-285893986</guid>
-<pubDate>Fri, 23 Oct 2026 20:00:00 +0100</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/SILVA-BUMPA-CLUB-DARC-%40SEBSEGURA-1-2-Harry-Eagle.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Roska - 23/10/2026 - 18:00</title>
-<description>Rinse FM, broadcast 23 Oct 2026 18:00. Funky, Bass</description>
-<enclosure url="https://replay.rinse.fm/uk/Roska231026.mp3" length="144834121" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-144834121</guid>
-<pubDate>Fri, 23 Oct 2026 18:00:00 +0100</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/IMG_0710-R-R-R-Roska.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

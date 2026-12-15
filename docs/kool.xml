@@ -12,6 +12,56 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/kool.jpg?v=33b207a6</url><title>Kool FM</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/kool.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Spearhead Records - 12/12/2026 - 23:00</title>
+<description>Kool FM, broadcast 12 Dec 2026 23:00</description>
+<enclosure url="https://replay.rinse.fm/kool/SpearheadRecords121226.mp3" length="288680038" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288680038</guid>
+<pubDate>Sat, 12 Dec 2026 23:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Steve-Bcee-2026-by-Chelone-Wolf-Low-Res-17-Steve-Jefroy.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Daddy Nature - 12/12/2026 - 21:00</title>
+<description>Kool FM, broadcast 12 Dec 2026 21:00</description>
+<enclosure url="https://replay.rinse.fm/kool/DaddyNature_121226.mp3" length="289286056" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-289286056</guid>
+<pubDate>Sat, 12 Dec 2026 21:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/ME-PRESS-MAIN.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>SAVANNAH - 12/12/2026 - 19:00</title>
+<description>Kool FM, broadcast 12 Dec 2026 19:00</description>
+<enclosure url="https://replay.rinse.fm/kool/Savannah121226.mp3" length="289013296" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-289013296</guid>
+<pubDate>Sat, 12 Dec 2026 19:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/PHOTO-FOR-APP-Savannah-Gbamien-Simms.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Zar - 11/12/2026 - 23:00</title>
+<description>Kool FM, broadcast 11 Dec 2026 23:00. drum and bass, Jungle, Garage</description>
+<enclosure url="https://replay.rinse.fm/kool/zar11122026mp3.mp3" length="288015470" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288015470</guid>
+<pubDate>Fri, 11 Dec 2026 23:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/IMG_6561-2-Pierluigi-Zardetto.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>NRG CRU - 11/12/2026 - 19:00</title>
+<description>Kool FM, broadcast 11 Dec 2026 19:00. Jungle, Footwork</description>
+<enclosure url="https://replay.rinse.fm/kool/NRGCru111226.mp3" length="288072898" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288072898</guid>
+<pubDate>Fri, 11 Dec 2026 19:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/NRG-DEC-Cicely-Grace.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>Goldfat Music - 11/12/2026 - 17:00</title>
 <description>Kool FM, broadcast 11 Dec 2026 17:00. Liquid, Jungle, Drum &amp; Bass</description>
 <enclosure url="https://replay.rinse.fm/kool/Goldfat111226.mp3" length="284062510" type="audio/mpeg"/>
@@ -19,7 +69,17 @@
 <pubDate>Fri, 11 Dec 2026 17:00:00 +0000</pubDate>
 <itunes:author>Kool FM</itunes:author>
 <itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/image00009_2025-10-31-162824_ugfq.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+<itunes:image href="https://image.rinse.fm/_/image00009-Cherece-Lucina_2026-12-14-120139_veih.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Ibiza Records Show - 11/12/2026 - 16:00</title>
+<description>Kool FM, broadcast 11 Dec 2026 16:00</description>
+<enclosure url="https://replay.rinse.fm/kool/IbizaRecords111226.mp3" length="144117352" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144117352</guid>
+<pubDate>Fri, 11 Dec 2026 16:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Paul-Ibiza-April-2023.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 <item>
 <title>Crate Classics - 11/12/2026 - 14:00</title>
@@ -2949,66 +3009,6 @@
 <itunes:author>Kool FM</itunes:author>
 <itunes:duration>7200</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/DJ-Brockie-March-2023.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Basic Rhythm - 22/09/2026 - 23:00</title>
-<description>Kool FM, broadcast 22 Sep 2026 23:00. Hardcore, Jungle, Drum &amp; Bass</description>
-<enclosure url="https://replay.rinse.fm/kool/BasicRhythm220926.mp3" length="288010284" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288010284</guid>
-<pubDate>Tue, 22 Sep 2026 23:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/BASIC-RHYTHM-Blue-Anthoney-Hart.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Jamie G presents the United Colours Of Jungle Show - 22/09/2026 - 17:00</title>
-<description>Kool FM, broadcast 22 Sep 2026 17:00. Hardcore, Jungle, Drum &amp; Bass</description>
-<enclosure url="https://replay.rinse.fm/kool/JamieG220926.mp3" length="288514996" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288514996</guid>
-<pubDate>Tue, 22 Sep 2026 17:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/ba688f75-9ba0-4408-a2e2-f78cf596dc51-Jamie-G_2026-09-22-095759_chfk.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Liquicity - 21/09/2026 - 21:00</title>
-<description>Kool FM, broadcast 21 Sep 2026 21:00. Drum &amp; Bass, Liquid, minimal</description>
-<enclosure url="https://replay.rinse.fm/kool/LiquicityB2BTelomic210926.mp3" length="288407394" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288407394</guid>
-<pubDate>Mon, 21 Sep 2026 21:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/zlishka_9-Elliot-Berger.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Laurie Charlesworth - 21/09/2026 - 17:00</title>
-<description>Kool FM, broadcast 21 Sep 2026 17:00. Drum &amp; Bass</description>
-<enclosure url="https://replay.rinse.fm/kool/LaurieCharlesworth210926.mp3" length="288427233" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288427233</guid>
-<pubDate>Mon, 21 Sep 2026 17:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/IMG_8118-2-Laurie-Charlesworth_2026-09-20-194659_afak.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>100% - 21/09/2026 - 16:00</title>
-<description>Kool FM, broadcast 21 Sep 2026 16:00</description>
-<enclosure url="https://replay.rinse.fm/kool/100Goldie080626.mp3" length="144332747" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-144332747</guid>
-<pubDate>Mon, 21 Sep 2026 16:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Goldie-press-shot-1.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Basics Records - 21/09/2026 - 00:00</title>
-<description>Kool FM, broadcast 21 Sep 2026 00:00. Drum &amp; Bass, Jungle</description>
-<enclosure url="https://replay.rinse.fm/kool/BasicsRecords200926.mp3" length="144958544" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-144958544</guid>
-<pubDate>Mon, 21 Sep 2026 00:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/KOOLFRISKE-Peter-Gubby.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>
