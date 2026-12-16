@@ -1,6 +1,6 @@
 {
  "france": {
-  "count": 35,
+  "count": 32,
   "sample_fields": {
    "channel": [
     {
@@ -26,10 +26,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/france/NyegeNyege151226.mp3"
+  "sample_url": "https://replay.rinse.fm/france/HyasB2BMathisRuffing_161226(VBR).mp3"
  },
  "kool": {
-  "count": 16,
+  "count": 19,
   "sample_fields": {
    "channel": [
     {
@@ -55,10 +55,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/kool/SpearheadRecords121226.mp3"
+  "sample_url": "https://replay.rinse.fm/kool/BatteryPhilth131226.mp3"
  },
  "swu": {
-  "count": 88,
+  "count": 87,
   "sample_fields": {
    "channel": [
     {
@@ -84,10 +84,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/swu/SteveRice141226.mp3"
+  "sample_url": "https://replay.rinse.fm/swu/BaDumTish151226.mp3"
  },
  "uk": {
-  "count": 32,
+  "count": 30,
   "sample_fields": {
    "channel": [
     {
@@ -113,6 +113,6 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/uk/ShufflenSwing131226.mp3"
+  "sample_url": "https://replay.rinse.fm/uk/Sharnie141226.mp3"
  }
 }

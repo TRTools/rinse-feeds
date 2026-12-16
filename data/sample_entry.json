@@ -26,48 +26,41 @@
    }
   ],
   "displayTitle": null,
-  "episodeDate": "2026-12-14T00:00:00+00:00",
+  "episodeDate": "2026-12-15T00:00:00+00:00",
   "episodeLength": 120,
-  "episodeTime": "2026-12-15T12:00:00+00:00",
-  "extract": "Top notch selection",
+  "episodeTime": "2026-12-15T14:00:00+00:00",
+  "extract": "Alec Falconer solo live from the studio for 2hrs",
   "featuredImage": [
    {
     "__typename": "media_Asset",
-    "filename": "SteveRice_DEC_2026.jpg",
+    "filename": "AlecFalconer_DEC_2026.JPEG",
     "focalPoint": [
      0.5,
      0.5
     ],
     "hasFocalPoint": false,
-    "height": 1036,
-    "width": 804
+    "height": 3088,
+    "width": 2316
    }
   ],
-  "fileUrl": "https://replay.rinse.fm/swu/SteveRice141226.mp3",
+  "fileUrl": "https://replay.rinse.fm/swu/BaDumTish151226.mp3",
   "genreTag": [
    {
     "__typename": "genre_Tag",
-    "isFeaturedTag": false,
+    "isFeaturedTag": true,
     "isVisibleTag": true,
-    "slug": "reggae",
-    "title": "Reggae"
-   },
-   {
-    "__typename": "genre_Tag",
-    "isFeaturedTag": false,
-    "isVisibleTag": true,
-    "slug": "funk",
-    "title": "Funk"
+    "slug": "house",
+    "title": "House"
    },
    {
     "__typename": "genre_Tag",
     "isFeaturedTag": true,
     "isVisibleTag": true,
-    "slug": "jazz",
-    "title": "Jazz"
+    "slug": "garage",
+    "title": "Garage"
    }
   ],
-  "id": "2333147",
+  "id": "2331350",
   "isRebroadcast": false,
   "parentShow": [
    {
@@ -79,49 +72,44 @@
      }
     ],
     "defaultEpisodeImage": [],
-    "extract": "Reggae music from 60s to 70s Soul, Jazz and Rhythm and blues from the same time. Lots of anecdotal information from those times I've been in the music for over fifty years",
+    "extract": "A journey into the housey world of Ba Dum Tish.  Because music doesn't need to be serious to be good.",
     "featuredImage": [
      {
       "__typename": "media_Asset",
-      "filename": "Steve-Rice-September-2023.jpeg",
+      "filename": "Alec-Falconer-Press-Shot-1.jpeg",
       "focalPoint": [
        0.5,
        0.5
       ],
       "hasFocalPoint": false,
-      "height": 1366,
-      "width": 2048
+      "height": 1910,
+      "width": 2052
      }
     ],
     "genreTag": [
      {
       "__typename": "genre_Tag",
-      "slug": "reggae",
-      "title": "Reggae"
+      "slug": "house",
+      "title": "House"
      },
      {
       "__typename": "genre_Tag",
-      "slug": "soul",
-      "title": "Soul"
-     },
-     {
-      "__typename": "genre_Tag",
-      "slug": "funk",
-      "title": "Funk"
+      "slug": "garage",
+      "title": "Garage"
      }
     ],
-    "id": "1412117",
+    "id": "2323434",
     "showStatus": "highlighted",
-    "slug": "steve-rice",
-    "title": "Steve Rice",
-    "url": "https://admin.rinse.fm/shows/steve-rice"
+    "slug": "ba-dum-tish-with-alec-falconer",
+    "title": "Ba Dum Tish with Alec Falconer",
+    "url": "https://admin.rinse.fm/shows/ba-dum-tish-with-alec-falconer"
    }
   ],
-  "slug": "steve-rice-14-12-2026-1200",
+  "slug": "ba-dum-tish-with-alec-falconer-15-12-2026-1400",
   "subtitle": null,
-  "title": "Steve Rice - 14/12/2026 - 12:00",
+  "title": "Ba Dum Tish with Alec Falconer - 15/12/2026 - 14:00",
   "youtubeStreamUrl": null
  },
- "image": "https://image.rinse.fm/_/SteveRice_DEC_2026.jpg",
+ "image": "https://image.rinse.fm/_/AlecFalconer_DEC_2026.JPEG",
  "image_found_at": ".featuredImage.filename"
 }

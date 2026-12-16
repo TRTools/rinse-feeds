@@ -12,6 +12,26 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/france.jpg?v=423662cb</url><title>Rinse France</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/france.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Hyas - 16/12/2026 - 19:00</title>
+<description>Rinse France, broadcast 16 Dec 2026 19:00. Bass, Techno, Grime</description>
+<enclosure url="https://replay.rinse.fm/france/HyasB2BMathisRuffing_161226(VBR).mp3" length="115204769" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-115204769</guid>
+<pubDate>Wed, 16 Dec 2026 19:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/HYAS0122-Hyas.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Mayashiba - 16/12/2026 - 14:00</title>
+<description>Rinse France, broadcast 16 Dec 2026 14:00. Techno, Podcast, Multigenre</description>
+<enclosure url="https://replay.rinse.fm/france/FromTheCollectionMayashibainviteBriceCoudert161226(320).mp3" length="132582026" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-132582026</guid>
+<pubDate>Wed, 16 Dec 2026 14:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/brice-pic-Maya-Ba.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>Nyege Nyege - 15/12/2026 - 19:00</title>
 <description>Rinse France, broadcast 15 Dec 2026 19:00. Latin, Funk, Multigenre</description>
 <enclosure url="https://replay.rinse.fm/france/NyegeNyege151226.mp3" length="115574072" type="audio/mpeg"/>
@@ -2985,26 +3005,6 @@
 <itunes:author>Rinse France</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/INSTA_LAMAMIES.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Whitney Weiss - 10/10/2026 - 14:00</title>
-<description>Rinse France, broadcast 10 Oct 2026 14:00. Dance, Electronic, House</description>
-<enclosure url="https://replay.rinse.fm/france/WhitneyWeisspresentsIt'sWhitneyBitchwithMutualism101026(VBR).mp3" length="228799237" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-228799237</guid>
-<pubDate>Sat, 10 Oct 2026 14:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Mutualism-IWB-10102026-Whitney-Weiss.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Trois-Quarts Taxi System - 09/10/2026 - 20:00</title>
-<description>Rinse France, broadcast 09 Oct 2026 20:00. Bass, Experimental, Techno</description>
-<enclosure url="https://replay.rinse.fm/france/TroisQuartsTaxiSystem091026(VBR).mp3" length="141641062" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-141641062</guid>
-<pubDate>Fri, 09 Oct 2026 20:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/TROIS-QUARTS-TAXI-SYSTEM-10.26-Eloi-Petillon_2026-10-09-194938_wpar.png?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>
