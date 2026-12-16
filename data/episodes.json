@@ -400,6 +400,19 @@
   "size": null,
   "title": "Rinse France Guest Show - 13/11/2026 - 17:00"
  },
+ "https://replay.rinse.fm/france/Adrixxxinvitedw4yn0u250926(VBR).mp3": {
+  "channel": "france",
+  "date": "2026-12-16T16:00:00+00:00",
+  "genres": [
+   "Bass",
+   "Garage",
+   "Dancehall"
+  ],
+  "image": "https://image.rinse.fm/_/IMG_1178-Adrien-Constantin.JPG",
+  "minutes": 60,
+  "size": 135299195,
+  "title": "ADRIXXX - 16/12/2026 - 16:00"
+ },
  "https://replay.rinse.fm/france/AfraaavedJungeEkoSébastienForrester191026(VBR).mp3": {
   "channel": "france",
   "date": "2026-10-19T15:00:00+01:00",
@@ -5764,6 +5777,19 @@
   "size": 141999704,
   "title": "Not Sorry - 15/07/2026 - 18:00"
  },
+ "https://replay.rinse.fm/france/NotSorryMatildainviteElsaWurzelOva161226(320).mp3": {
+  "channel": "france",
+  "date": "2026-12-16T18:00:00+00:00",
+  "genres": [
+   "Bass",
+   "Breakbeat",
+   "Garage"
+  ],
+  "image": "https://image.rinse.fm/_/905314443_1854337455702291_3497182223314053827_n-NotSorry.jpg",
+  "minutes": 60,
+  "size": 144073707,
+  "title": "Not Sorry - 16/12/2026 - 18:00"
+ },
  "https://replay.rinse.fm/france/NotSorryw-Nawme181126(VBR).mp3": {
   "channel": "france",
   "date": "2026-11-18T18:00:00+00:00",
@@ -7726,6 +7752,15 @@
   "size": 88106656,
   "title": "Rinse France Guest Show - 17/11/2026 - 16:00"
  },
+ "https://replay.rinse.fm/france/TACCep1avecRoniCrustasexLaureTogola(320).mp3": {
+  "channel": "france",
+  "date": "2026-12-16T11:30:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Capture-d%E2%80%99e%CC%81cran-2026-12-16-a%CC%80-15.37.41.png",
+  "minutes": 60,
+  "size": 120060031,
+  "title": "The Absolut Company Creation - 16/12/2026 - 11:30"
+ },
  "https://replay.rinse.fm/france/TALK2MEEavecSehe081226(VBR).mp3": {
   "channel": "france",
   "date": "2026-12-08T16:00:00+00:00",
@@ -8433,6 +8468,17 @@
   "minutes": 60,
   "size": 124953029,
   "title": "Vanille - 05/09/2026 - 19:00"
+ },
+ "https://replay.rinse.fm/france/VickyRLeCerclepresentsCandiceJeudihostedbyElise161226(VBR).mp3": {
+  "channel": "france",
+  "date": "2026-12-16T15:00:00+00:00",
+  "genres": [
+   "R&B"
+  ],
+  "image": "https://image.rinse.fm/_/Vicky-R-Le-Cercle-presents-Candice-Jeudi-hosted-by-Elise-161226.00_30_42_13.Still001.jpg",
+  "minutes": 60,
+  "size": 110058662,
+  "title": "Le Cercle - 16/12/2026 - 15:00"
  },
  "https://replay.rinse.fm/france/VieGarantie191126(VBR).mp3": {
   "channel": "france",
@@ -18222,6 +18268,19 @@
   "size": 288009910,
   "title": "A Sagittariun - 15/09/2026 - 23:00"
  },
+ "https://replay.rinse.fm/swu/ASagittariun151226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-15T23:00:00+00:00",
+  "genres": [
+   "Techno",
+   "Electronic",
+   "Ambient"
+  ],
+  "image": "https://image.rinse.fm/_/ASagittariun_DEC_2026.jpg",
+  "minutes": 120,
+  "size": 288030617,
+  "title": "A Sagittariun - 15/12/2026 - 23:00"
+ },
  "https://replay.rinse.fm/swu/ASagittariun171126.mp3": {
   "channel": "swu",
   "date": "2026-11-17T23:00:00+00:00",
@@ -20226,7 +20285,7 @@
   "channel": "swu",
   "date": "2026-12-13T21:00:00+00:00",
   "genres": [],
-  "image": "https://image.rinse.fm/_/Chloe-Sage-April-2023_1.jpg",
+  "image": "https://image.rinse.fm/_/ChloeTrav_Dec_2026.jpg",
   "minutes": 120,
   "size": 287725499,
   "title": "Chloe Sage - 13/12/2026 - 21:00"
@@ -22330,6 +22389,19 @@
   "minutes": 120,
   "size": 288011024,
   "title": "Felix Joy - 16/11/2026 - 10:00"
+ },
+ "https://replay.rinse.fm/swu/FelixJoy161226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-16T10:00:00+00:00",
+  "genres": [
+   "Disco",
+   "House",
+   "R&B"
+  ],
+  "image": "https://image.rinse.fm/_/FelixJoy_DEC_2026.png",
+  "minutes": 120,
+  "size": 288058858,
+  "title": "Felix Joy - 16/12/2026 - 10:00"
  },
  "https://replay.rinse.fm/swu/FelixJoy170826.mp3": {
   "channel": "swu",
@@ -26357,6 +26429,18 @@
   "size": 288009938,
   "title": "Milly on Air - 18/09/2026 - 05:00"
  },
+ "https://replay.rinse.fm/swu/MillyOnAir161226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-16T14:00:00+00:00",
+  "genres": [
+   "Electronic",
+   "House"
+  ],
+  "image": "https://image.rinse.fm/_/Screenshot-2026-12-15-at-17.39.32.png",
+  "minutes": 120,
+  "size": 288012892,
+  "title": "Milly on Air - 16/12/2026 - 14:00"
+ },
  "https://replay.rinse.fm/swu/MillyOnAir181126.mp3": {
   "channel": "swu",
   "date": "2026-11-18T14:00:00+00:00",
@@ -27568,6 +27652,19 @@
   "minutes": 120,
   "size": 288009934,
   "title": "Party Response with ARLO - 02/10/2026 - 05:00"
+ },
+ "https://replay.rinse.fm/swu/PartyResponsewithARLO161226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-16T16:00:00+00:00",
+  "genres": [
+   "House",
+   "Techno",
+   "Footwork"
+  ],
+  "image": "https://image.rinse.fm/_/Arlo-June-2023_2.jpeg",
+  "minutes": 120,
+  "size": -1,
+  "title": "Party Response with ARLO - 16/12/2026 - 16:00"
  },
  "https://replay.rinse.fm/swu/PartyResponsewithARLO181126.mp3": {
   "channel": "swu",
@@ -31029,6 +31126,15 @@
   "minutes": 60,
   "size": 144010433,
   "title": "Tommy Jackson - 17/09/2026 - 03:00"
+ },
+ "https://replay.rinse.fm/swu/TommyJackson151226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-15T21:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/TommyJackson_Dec-2026.jpg",
+  "minutes": 60,
+  "size": 144010280,
+  "title": "Tommy Jackson - 15/12/2026 - 21:00"
  },
  "https://replay.rinse.fm/swu/TommyJackson171126.mp3": {
   "channel": "swu",

@@ -12,6 +12,46 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/swu.jpg?v=349c5b9a</url><title>SWU FM</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/swu.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Milly on Air - 16/12/2026 - 14:00</title>
+<description>SWU FM, broadcast 16 Dec 2026 14:00. Electronic, House</description>
+<enclosure url="https://replay.rinse.fm/swu/MillyOnAir161226.mp3" length="288012892" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288012892</guid>
+<pubDate>Wed, 16 Dec 2026 14:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Screenshot-2026-12-15-at-17.39.32.png?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Felix Joy - 16/12/2026 - 10:00</title>
+<description>SWU FM, broadcast 16 Dec 2026 10:00. Disco, House, R&amp;B</description>
+<enclosure url="https://replay.rinse.fm/swu/FelixJoy161226.mp3" length="288058858" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288058858</guid>
+<pubDate>Wed, 16 Dec 2026 10:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/FelixJoy_DEC_2026.png?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>A Sagittariun - 15/12/2026 - 23:00</title>
+<description>SWU FM, broadcast 15 Dec 2026 23:00. Techno, Electronic, Ambient</description>
+<enclosure url="https://replay.rinse.fm/swu/ASagittariun151226.mp3" length="288030617" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288030617</guid>
+<pubDate>Tue, 15 Dec 2026 23:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/ASagittariun_DEC_2026.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Tommy Jackson - 15/12/2026 - 21:00</title>
+<description>SWU FM, broadcast 15 Dec 2026 21:00</description>
+<enclosure url="https://replay.rinse.fm/swu/TommyJackson151226.mp3" length="144010280" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144010280</guid>
+<pubDate>Tue, 15 Dec 2026 21:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/TommyJackson_Dec-2026.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>Amity - 15/12/2026 - 19:00</title>
 <description>SWU FM, broadcast 15 Dec 2026 19:00</description>
 <enclosure url="https://replay.rinse.fm/swu/AmityClub151226.mp3" length="288039007" type="audio/mpeg"/>
@@ -99,7 +139,7 @@
 <pubDate>Sun, 13 Dec 2026 21:00:00 +0000</pubDate>
 <itunes:author>SWU FM</itunes:author>
 <itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Chloe-Sage-April-2023_1.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+<itunes:image href="https://image.rinse.fm/_/ChloeTrav_Dec_2026.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 <item>
 <title>Infernal Sounds - 13/12/2026 - 18:00</title>
@@ -2970,46 +3010,6 @@
 <itunes:author>SWU FM</itunes:author>
 <itunes:duration>7200</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/FelixJoy2024.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Idle Hands - 25/09/2026 - 06:00</title>
-<description>SWU FM, broadcast 23 Sep 2026 18:00. House, Techno</description>
-<enclosure url="https://replay.rinse.fm/swu/IdleHands230926.mp3" length="144013564" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-144013564</guid>
-<pubDate>Wed, 23 Sep 2026 18:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/IdleHands_DEC_2026.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Sir Hiss - 22/09/2026 - 21:00</title>
-<description>SWU FM, broadcast 22 Sep 2026 21:00. Electro</description>
-<enclosure url="https://replay.rinse.fm/swu/SirHiss220926.mp3" length="144009477" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-144009477</guid>
-<pubDate>Tue, 22 Sep 2026 21:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/CASE_Sept_26-Sir-Hiss.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Pineapple Records - 22/09/2026 - 18:00</title>
-<description>SWU FM, broadcast 22 Sep 2026 18:00. Techno, Breakbeat, Electro</description>
-<enclosure url="https://replay.rinse.fm/swu/PineappleRecords220926.mp3" length="144009505" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-144009505</guid>
-<pubDate>Tue, 22 Sep 2026 18:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Sam-Binga_Sept_26.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Room Service with Gallegos - 24/09/2026 - 03:00</title>
-<description>SWU FM, broadcast 22 Sep 2026 16:00. House, Techno, Electronic</description>
-<enclosure url="https://replay.rinse.fm/swu/RoomService220926.mp3" length="288008970" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288008970</guid>
-<pubDate>Tue, 22 Sep 2026 16:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Gallegos_SEPT_2026.png?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>
