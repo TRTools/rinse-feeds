@@ -8,94 +8,120 @@
     "channelColour": [
      {
       "__typename": "colour_Entry",
-      "id": "95203",
-      "slug": "rinse-steel",
-      "title": "Rinse Steel"
+      "id": "1331125",
+      "slug": "swu-purple",
+      "title": "SWU Purple"
      }
     ],
-    "channelLaunchDateTime": null,
+    "channelLaunchDateTime": "2023-09-09T11:00:00+00:00",
     "channelPagePreviewDateTime": null,
-    "defaultTimezoneOffset": "Europe/Paris",
-    "extract": "France Extract",
-    "id": "32",
+    "defaultTimezoneOffset": "Europe/London",
+    "extract": null,
+    "id": "1016220",
     "isPermanentChannel": true,
-    "lft": 4,
-    "slug": "france",
-    "streamerMountPoint": "https://radio10.pro-fhi.net/flux-trmqtiat/stream",
-    "title": "France"
+    "lft": 12,
+    "slug": "swu",
+    "streamerMountPoint": "https://admin.stream.rinse.fm/proxy/swu/stream",
+    "title": "SWU FM"
    }
   ],
-  "displayTitle": "« Mainstream, mais à quel prix ? »  | La fête de demain EP8",
-  "episodeDate": "2026-12-16T00:00:00+00:00",
-  "episodeLength": 60,
-  "episodeTime": "2026-12-16T11:30:00+00:00",
-  "extract": null,
+  "displayTitle": null,
+  "episodeDate": "2026-12-15T00:00:00+00:00",
+  "episodeLength": 120,
+  "episodeTime": "2026-12-17T16:00:00+00:00",
+  "extract": "PBR Streetgang are back with their round up of the year - picking some of their faves of 26 and some new heat to blow up in 27",
   "featuredImage": [
    {
     "__typename": "media_Asset",
-    "filename": "Capture-d’écran-2026-12-16-à-15.37.41.png",
+    "filename": "PBR_DEC_2026.jpg",
     "focalPoint": [
      0.5,
      0.5
     ],
     "hasFocalPoint": false,
-    "height": 710,
-    "width": 1530
+    "height": 3088,
+    "width": 2316
    }
   ],
-  "fileUrl": "https://replay.rinse.fm/france/TACCep1avecRoniCrustasexLaureTogola(320).mp3",
-  "genreTag": [],
-  "id": "2335254",
+  "fileUrl": "https://replay.rinse.fm/swu/PBRStreetgang151226.mp3",
+  "genreTag": [
+   {
+    "__typename": "genre_Tag",
+    "isFeaturedTag": true,
+    "isVisibleTag": true,
+    "slug": "house",
+    "title": "House"
+   },
+   {
+    "__typename": "genre_Tag",
+    "isFeaturedTag": true,
+    "isVisibleTag": true,
+    "slug": "disco",
+    "title": "Disco"
+   },
+   {
+    "__typename": "genre_Tag",
+    "isFeaturedTag": false,
+    "isVisibleTag": false,
+    "slug": "multigenre",
+    "title": "Multigenre"
+   }
+  ],
+  "id": "2333083",
   "isRebroadcast": false,
-  "originalEpisode": [],
   "parentShow": [
    {
     "__typename": "show_show_Entry",
-    "channel": [],
+    "channel": [
+     {
+      "__typename": "channel_channel_Entry",
+      "slug": "swu"
+     }
+    ],
     "defaultEpisodeImage": [],
-    "extract": "Et si on repensait la fête ?                                           The Absolut Company Creation et Rinse unissent leurs forces pour créer un espace de dialogue avec celleux qui font vibrer la scène électronique au micro de Mathilde Raynal & Basile Iltis. Ensemble, ils questionnent la club culture d’aujourd’hui, confrontent leurs expériences et imaginent de nouvelles manières de célébrer, plus conscientes, inclusives et durables.",
+    "extract": "Eclectic music-makers, and life long diggers, PBR Streetgang take you on a deep dive into all the newest music they love, with a few curveballs and rare nuggets along the way. Each month they invite guests from all over the world and fresh talent from their home up north.",
     "featuredImage": [
      {
       "__typename": "media_Asset",
-      "filename": "RINSE-V2.png",
+      "filename": "PBR-Streetgang_Press-Shot_1600x.jpg",
       "focalPoint": [
        0.5,
        0.5
       ],
       "hasFocalPoint": false,
-      "height": 1080,
-      "width": 1920
+      "height": 1600,
+      "width": 1600
      }
     ],
     "genreTag": [
      {
       "__typename": "genre_Tag",
-      "slug": "talk",
-      "title": "Talk"
+      "slug": "disco",
+      "title": "Disco"
      },
      {
       "__typename": "genre_Tag",
-      "slug": "podcast",
-      "title": "Podcast"
+      "slug": "house",
+      "title": "House"
      },
      {
       "__typename": "genre_Tag",
-      "slug": "interview",
-      "title": "Interview"
+      "slug": "multigenre",
+      "title": "Multigenre"
      }
     ],
-    "id": "2153792",
+    "id": "12306",
     "showStatus": "highlighted",
-    "slug": "the-absolut-company-creation",
-    "title": "The Absolut Company Creation",
-    "url": "https://admin.rinse.fm/shows/the-absolut-company-creation"
+    "slug": "pbr-streetgang",
+    "title": "PBR Streetgang",
+    "url": "https://admin.rinse.fm/shows/pbr-streetgang"
    }
   ],
-  "slug": "the-absolut-company-creation-16-12-2026-1130",
+  "slug": "pbr-streetgang-15-12-2026-1600",
   "subtitle": null,
-  "title": "The Absolut Company Creation - 16/12/2026 - 11:30",
-  "youtubeStreamUrl": "kuqc78nOrco"
+  "title": "PBR Streetgang - 15/12/2026 - 16:00",
+  "youtubeStreamUrl": null
  },
- "image": "https://image.rinse.fm/_/Capture-d%E2%80%99e%CC%81cran-2026-12-16-a%CC%80-15.37.41.png",
+ "image": "https://image.rinse.fm/_/PBR_DEC_2026.jpg",
  "image_found_at": ".featuredImage.filename"
 }

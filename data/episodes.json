@@ -12175,6 +12175,18 @@
   "size": 261905531,
   "title": "DJ Ron - 21/08/2026 - 17:00"
  },
+ "https://replay.rinse.fm/kool/DJUNO131226.mp3": {
+  "channel": "kool",
+  "date": "2026-12-13T22:00:00+00:00",
+  "genres": [
+   "Drum & Bass",
+   "Liquid"
+  ],
+  "image": "https://image.rinse.fm/_/Uno-corfu-djuno2000%40hotmail.com.jpeg",
+  "minutes": 60,
+  "size": 144500778,
+  "title": "DJ Uno - 13/12/2026 - 22:00"
+ },
  "https://replay.rinse.fm/kool/DJUno090826.mp3": {
   "channel": "kool",
   "date": "2026-08-09T22:00:00+01:00",
@@ -13506,6 +13518,19 @@
   "size": 288499888,
   "title": "Hugh Hardie - 15/09/2026 - 21:00"
  },
+ "https://replay.rinse.fm/kool/HughHardie151226.mp3": {
+  "channel": "kool",
+  "date": "2026-12-15T21:00:00+00:00",
+  "genres": [
+   "Drum & Bass",
+   "Liquid",
+   "Rollers"
+  ],
+  "image": "https://image.rinse.fm/_/HUGH_PRESS_V2_JPEG-12-Hugh.jpg",
+  "minutes": 120,
+  "size": 288948294,
+  "title": "Hugh Hardie - 15/12/2026 - 21:00"
+ },
  "https://replay.rinse.fm/kool/HughHardie171126_.mp3": {
   "channel": "kool",
   "date": "2026-11-17T21:00:00+00:00",
@@ -14040,6 +14065,19 @@
   "minutes": 60,
   "size": 289195101,
   "title": "Jamie G presents the United Colours Of Jungle Show - 15/09/2026 - 17:00"
+ },
+ "https://replay.rinse.fm/kool/JamieG151226.mp3": {
+  "channel": "kool",
+  "date": "2026-12-15T17:00:00+00:00",
+  "genres": [
+   "Jungle",
+   "Oldskool",
+   "Drum & Bass"
+  ],
+  "image": "https://image.rinse.fm/_/ba688f75-9ba0-4408-a2e2-f78cf596dc51-Jamie-G_2026-12-14-175503_ceoy.jpeg",
+  "minutes": 120,
+  "size": 287658870,
+  "title": "Jamie G presents the United Colours Of Jungle Show - 15/12/2026 - 17:00"
  },
  "https://replay.rinse.fm/kool/JamieG171126.mp3": {
   "channel": "kool",
@@ -14910,6 +14948,15 @@
   "minutes": 120,
   "size": 305819386,
   "title": "Mark XTC - 28/11/2026 - 19:00"
+ },
+ "https://replay.rinse.fm/kool/MarlyMarl151226.mp3": {
+  "channel": "kool",
+  "date": "2026-12-15T19:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Marly-Marl-April-2023.jpeg",
+  "minutes": 120,
+  "size": 288311140,
+  "title": "Marly Marl - 15/12/2026 - 19:00"
  },
  "https://replay.rinse.fm/kool/MarlyMarl160925.mp3": {
   "channel": "kool",
@@ -15952,6 +15999,19 @@
   "size": 288973820,
   "title": "Future Flavas with Profile - 31/07/2026 - 02:00"
  },
+ "https://replay.rinse.fm/kool/Profile141226.mp3": {
+  "channel": "kool",
+  "date": "2026-12-14T19:00:00+00:00",
+  "genres": [
+   "Drum & Bass",
+   "Jump Up",
+   "Rollers"
+  ],
+  "image": "https://image.rinse.fm/_/Audit-Clive-Bourne.jpg",
+  "minutes": 120,
+  "size": 286826337,
+  "title": "Future Flavas with Profile - 14/12/2026 - 19:00"
+ },
  "https://replay.rinse.fm/kool/Profile280823.mp3": {
   "channel": "kool",
   "date": "2026-08-31T21:00:00+01:00",
@@ -16991,6 +17051,19 @@
   "size": 144477148,
   "title": "Swampman - 15/11/2026 - 16:00"
  },
+ "https://replay.rinse.fm/kool/Swampman151226.mp3": {
+  "channel": "kool",
+  "date": "2026-12-15T23:00:00+00:00",
+  "genres": [
+   "Drum & Bass",
+   "Liquid",
+   "minimal"
+  ],
+  "image": "https://image.rinse.fm/_/image0-1_2026-12-15-105603_rquh.jpeg",
+  "minutes": 120,
+  "size": 291754969,
+  "title": "Swampman - 15/12/2026 - 23:00"
+ },
  "https://replay.rinse.fm/kool/Swampman160826.mp3": {
   "channel": "kool",
   "date": "2026-08-16T16:00:00+01:00",
@@ -17804,6 +17877,17 @@
   "minutes": 60,
   "size": 141336615,
   "title": "Yanneck - 13/07/2026 - 00:00"
+ },
+ "https://replay.rinse.fm/kool/Yanneck131226.mp3": {
+  "channel": "kool",
+  "date": "2026-12-14T00:00:00+00:00",
+  "genres": [
+   "Drum & Bass"
+  ],
+  "image": "https://image.rinse.fm/_/IMG_3523-Yann-Bonnet.jpeg",
+  "minutes": 60,
+  "size": 143767273,
+  "title": "Yanneck - 14/12/2026 - 00:00"
  },
  "https://replay.rinse.fm/kool/Yanneck14092026.mp3": {
   "channel": "kool",
@@ -22434,6 +22518,15 @@
   "size": 288009877,
   "title": "Felix Joy - 17/11/2026 - 10:00"
  },
+ "https://replay.rinse.fm/swu/FelixJoy171226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-17T10:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/FelixJoy2024.jpeg",
+  "minutes": 120,
+  "size": 288009877,
+  "title": "Felix Joy - 17/12/2026 - 10:00"
+ },
  "https://replay.rinse.fm/swu/FelixJoy180626.mp3": {
   "channel": "swu",
   "date": "2026-06-18T10:00:00+01:00",
@@ -23024,6 +23117,15 @@
   "minutes": 60,
   "size": 144010457,
   "title": "Fez The Kid - 19/09/2026 - 05:00"
+ },
+ "https://replay.rinse.fm/swu/FezTheKid161226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-16T22:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/FezTheKid_Dec_2026.JPG",
+  "minutes": 60,
+  "size": 144010404,
+  "title": "Fez The Kid - 16/12/2026 - 22:00"
  },
  "https://replay.rinse.fm/swu/FezTheKid181126.mp3": {
   "channel": "swu",
@@ -27661,7 +27763,7 @@
    "Techno",
    "Footwork"
   ],
-  "image": "https://image.rinse.fm/_/Arlo-June-2023_2.jpeg",
+  "image": "https://image.rinse.fm/_/ARLO_Dec_2026.jpg",
   "minutes": 120,
   "size": -1,
   "title": "Party Response with ARLO - 16/12/2026 - 16:00"
@@ -29774,6 +29876,19 @@
   "minutes": 120,
   "size": 288009968,
   "title": "Sofa Sound Bristol - 18/09/2026 - 01:00"
+ },
+ "https://replay.rinse.fm/swu/SofaSoundBristol161226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-16T19:00:00+00:00",
+  "genres": [
+   "Drum & Bass",
+   "Jump Up",
+   "Jungle"
+  ],
+  "image": "https://image.rinse.fm/_/LD50_DEC_2026.jpg",
+  "minutes": 120,
+  "size": 288010830,
+  "title": "Sofa Sound Bristol - 16/12/2026 - 19:00"
  },
  "https://replay.rinse.fm/swu/SofaSoundBristol170626.mp3": {
   "channel": "swu",
@@ -33631,6 +33746,15 @@
   "size": 288090629,
   "title": "Brighter Days Family - 15/09/2026 - 15:00"
  },
+ "https://replay.rinse.fm/uk/BrighterDaysFamily151226.mp3": {
+  "channel": "uk",
+  "date": "2026-12-15T15:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Brighter-Days-March-2023.jpeg",
+  "minutes": 120,
+  "size": 288309902,
+  "title": "Brighter Days Family - 15/12/2026 - 15:00"
+ },
  "https://replay.rinse.fm/uk/BrighterDaysFamily171126.mp3": {
   "channel": "uk",
   "date": "2026-11-17T15:00:00+00:00",
@@ -34152,6 +34276,18 @@
   "minutes": 60,
   "size": 157341277,
   "title": "Cara Crosby - 30/09/2026 - 09:00"
+ },
+ "https://replay.rinse.fm/uk/CaraCrosby151226.mp3": {
+  "channel": "uk",
+  "date": "2026-12-15T12:00:00+00:00",
+  "genres": [
+   "Latin",
+   "Talk"
+  ],
+  "image": "https://image.rinse.fm/_/0006918-R1-32-33A-Cara-Crosby-Irons.jpg",
+  "minutes": 60,
+  "size": 144750356,
+  "title": "Cara Crosby - 15/12/2026 - 12:00"
  },
  "https://replay.rinse.fm/uk/CaraCrosby180826.mp3": {
   "channel": "uk",
@@ -39449,6 +39585,18 @@
   "size": 134298409,
   "title": "LILI - 15/09/2026 - 18:00"
  },
+ "https://replay.rinse.fm/uk/LILI151226.mp3": {
+  "channel": "uk",
+  "date": "2026-12-15T18:00:00+00:00",
+  "genres": [
+   "House",
+   "Electro"
+  ],
+  "image": "https://image.rinse.fm/_/IMG_6648-Lily-May.jpeg",
+  "minutes": 60,
+  "size": 143661760,
+  "title": "LILI - 15/12/2026 - 18:00"
+ },
  "https://replay.rinse.fm/uk/LILI171126.mp3": {
   "channel": "uk",
   "date": "2026-11-17T18:00:00+00:00",
@@ -40316,6 +40464,17 @@
   "minutes": 60,
   "size": 144627338,
   "title": "mance - 12/04/2026 - 22:00"
+ },
+ "https://replay.rinse.fm/uk/ManuelDarquart151226.mp3": {
+  "channel": "uk",
+  "date": "2026-12-15T14:00:00+00:00",
+  "genres": [
+   "House"
+  ],
+  "image": "https://image.rinse.fm/_/3-Manuel-Darquart.jpg",
+  "minutes": 60,
+  "size": 144113202,
+  "title": "Manuel Darquart - 15/12/2026 - 14:00"
  },
  "https://replay.rinse.fm/uk/ManuelDarquart180826.mp3": {
   "channel": "uk",
@@ -41747,6 +41906,17 @@
   "size": 144021743,
   "title": "Papa Nugs - 10/07/2026 - 16:00"
  },
+ "https://replay.rinse.fm/uk/PapaNugs151226.mp3": {
+  "channel": "uk",
+  "date": "2026-12-15T17:00:00+00:00",
+  "genres": [
+   "House"
+  ],
+  "image": "https://image.rinse.fm/_/4282BF43-5E82-4526-A9FC-10EA541CECDD_1_102_o-Papa-Nugs.jpeg",
+  "minutes": 60,
+  "size": 142020117,
+  "title": "Papa Nugs - 15/12/2026 - 17:00"
+ },
  "https://replay.rinse.fm/uk/PapaNugs170326.mp3": {
   "channel": "uk",
   "date": "2026-07-10T18:00:00+01:00",
@@ -41868,6 +42038,17 @@
   "minutes": 120,
   "size": 290448037,
   "title": "Papaoul - 15/09/2026 - 10:00"
+ },
+ "https://replay.rinse.fm/uk/Papaoul151226.mp3": {
+  "channel": "uk",
+  "date": "2026-12-15T10:00:00+00:00",
+  "genres": [
+   "Multigenre"
+  ],
+  "image": "https://image.rinse.fm/_/ap.jpg",
+  "minutes": 120,
+  "size": 288095637,
+  "title": "Papaoul - 15/12/2026 - 10:00"
  },
  "https://replay.rinse.fm/uk/Papaoul171126_.mp3": {
   "channel": "uk",
@@ -44303,6 +44484,18 @@
   "size": 144233343,
   "title": "Surusinghe - 15/09/2026 - 22:00"
  },
+ "https://replay.rinse.fm/uk/Surusinghe151226.mp3": {
+  "channel": "uk",
+  "date": "2026-12-15T22:00:00+00:00",
+  "genres": [
+   "House",
+   "Techno"
+  ],
+  "image": "https://image.rinse.fm/_/WhatsApp-Image-2026-12-14-at-10.09.09-Suze-Gurusinghe.jpeg",
+  "minutes": 60,
+  "size": 144745056,
+  "title": "Surusinghe - 15/12/2026 - 22:00"
+ },
  "https://replay.rinse.fm/uk/Surusinghe180826.mp3": {
   "channel": "uk",
   "date": "2026-08-18T22:00:00+01:00",
@@ -44324,6 +44517,18 @@
   "minutes": 60,
   "size": 142824681,
   "title": "Surusinghe - 20/10/2026 - 22:00"
+ },
+ "https://replay.rinse.fm/uk/SuzieBakos151226.mp3": {
+  "channel": "uk",
+  "date": "2026-12-15T13:00:00+00:00",
+  "genres": [
+   "Podcast",
+   "Presenters"
+  ],
+  "image": "https://image.rinse.fm/_/20260801_142422-Suzie-Bakos.jpg",
+  "minutes": 60,
+  "size": 144390036,
+  "title": "Suzie Bakos - 15/12/2026 - 13:00"
  },
  "https://replay.rinse.fm/uk/SuzieBakos171126.mp3": {
   "channel": "uk",

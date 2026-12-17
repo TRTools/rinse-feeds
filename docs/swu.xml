@@ -12,6 +12,16 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/swu.jpg?v=349c5b9a</url><title>SWU FM</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/swu.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Sofa Sound Bristol - 16/12/2026 - 19:00</title>
+<description>SWU FM, broadcast 16 Dec 2026 19:00. Drum &amp; Bass, Jump Up, Jungle</description>
+<enclosure url="https://replay.rinse.fm/swu/SofaSoundBristol161226.mp3" length="288010830" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288010830</guid>
+<pubDate>Wed, 16 Dec 2026 19:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/LD50_DEC_2026.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>Milly on Air - 16/12/2026 - 14:00</title>
 <description>SWU FM, broadcast 16 Dec 2026 14:00. Electronic, House</description>
 <enclosure url="https://replay.rinse.fm/swu/MillyOnAir161226.mp3" length="288012892" type="audio/mpeg"/>
@@ -3000,16 +3010,6 @@
 <itunes:author>SWU FM</itunes:author>
 <itunes:duration>7200</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/SPICYIVY_SEPT_2026.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Felix Joy - 24/09/2026 - 10:00</title>
-<description>SWU FM, broadcast 24 Sep 2026 10:00</description>
-<enclosure url="https://replay.rinse.fm/swu/FelixJoy240926.mp3" length="312259962" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-312259962</guid>
-<pubDate>Thu, 24 Sep 2026 10:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/FelixJoy2024.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

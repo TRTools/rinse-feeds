@@ -12,6 +12,76 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/kool.jpg?v=33b207a6</url><title>Kool FM</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/kool.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Swampman - 15/12/2026 - 23:00</title>
+<description>Kool FM, broadcast 15 Dec 2026 23:00. Drum &amp; Bass, Liquid, minimal</description>
+<enclosure url="https://replay.rinse.fm/kool/Swampman151226.mp3" length="291754969" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-291754969</guid>
+<pubDate>Tue, 15 Dec 2026 23:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/image0-1_2026-12-15-105603_rquh.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Hugh Hardie - 15/12/2026 - 21:00</title>
+<description>Kool FM, broadcast 15 Dec 2026 21:00. Drum &amp; Bass, Liquid, Rollers</description>
+<enclosure url="https://replay.rinse.fm/kool/HughHardie151226.mp3" length="288948294" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288948294</guid>
+<pubDate>Tue, 15 Dec 2026 21:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/HUGH_PRESS_V2_JPEG-12-Hugh.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Marly Marl - 15/12/2026 - 19:00</title>
+<description>Kool FM, broadcast 15 Dec 2026 19:00</description>
+<enclosure url="https://replay.rinse.fm/kool/MarlyMarl151226.mp3" length="288311140" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288311140</guid>
+<pubDate>Tue, 15 Dec 2026 19:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Marly-Marl-April-2023.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Jamie G presents the United Colours Of Jungle Show - 15/12/2026 - 17:00</title>
+<description>Kool FM, broadcast 15 Dec 2026 17:00. Jungle, Oldskool, Drum &amp; Bass</description>
+<enclosure url="https://replay.rinse.fm/kool/JamieG151226.mp3" length="287658870" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-287658870</guid>
+<pubDate>Tue, 15 Dec 2026 17:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/ba688f75-9ba0-4408-a2e2-f78cf596dc51-Jamie-G_2026-12-14-175503_ceoy.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Future Flavas with Profile - 14/12/2026 - 19:00</title>
+<description>Kool FM, broadcast 14 Dec 2026 19:00. Drum &amp; Bass, Jump Up, Rollers</description>
+<enclosure url="https://replay.rinse.fm/kool/Profile141226.mp3" length="286826337" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-286826337</guid>
+<pubDate>Mon, 14 Dec 2026 19:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Audit-Clive-Bourne.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Yanneck - 14/12/2026 - 00:00</title>
+<description>Kool FM, broadcast 14 Dec 2026 00:00. Drum &amp; Bass</description>
+<enclosure url="https://replay.rinse.fm/kool/Yanneck131226.mp3" length="143767273" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-143767273</guid>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/IMG_3523-Yann-Bonnet.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>DJ Uno - 13/12/2026 - 22:00</title>
+<description>Kool FM, broadcast 13 Dec 2026 22:00. Drum &amp; Bass, Liquid</description>
+<enclosure url="https://replay.rinse.fm/kool/DJUNO131226.mp3" length="144500778" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144500778</guid>
+<pubDate>Sun, 13 Dec 2026 22:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Uno-corfu-djuno2000%40hotmail.com.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>Battery &amp; Philth present Majesty - 13/12/2026 - 19:00</title>
 <description>Kool FM, broadcast 13 Dec 2026 19:00. Drum &amp; Bass, Jungle, Breakbeat</description>
 <enclosure url="https://replay.rinse.fm/kool/BatteryPhilth131226.mp3" length="288919275" type="audio/mpeg"/>
@@ -2939,76 +3009,6 @@
 <itunes:author>Kool FM</itunes:author>
 <itunes:duration>7200</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/608875713_1450294140435638_5462968846075430283_n-Mark-Xtc.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Sheba Q - 25/09/2026 - 23:00</title>
-<description>Kool FM, broadcast 25 Sep 2026 23:00. Jungle, Dubstep, Old Skool</description>
-<enclosure url="https://replay.rinse.fm/kool/ShebaQ250926.mp3" length="288154126" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288154126</guid>
-<pubDate>Fri, 25 Sep 2026 23:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/DSC00699-Margaret-Atugonza.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Chinese Daughter - 25/09/2026 - 21:00</title>
-<description>Kool FM, broadcast 25 Sep 2026 21:00</description>
-<enclosure url="https://replay.rinse.fm/kool/ChineseDaughter250926.mp3" length="285640054" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-285640054</guid>
-<pubDate>Fri, 25 Sep 2026 21:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Chinese-Daughter-March-2023.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Singularity UK - 25/09/2026 - 19:00</title>
-<description>Kool FM, broadcast 25 Sep 2026 19:00</description>
-<enclosure url="https://replay.rinse.fm/kool/Singularity250926.mp3" length="288226731" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288226731</guid>
-<pubDate>Fri, 25 Sep 2026 19:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/pmad-Benjamin-Roch.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Ibiza Records Show - 25/09/2026 - 16:00</title>
-<description>Kool FM, broadcast 25 Sep 2026 16:00</description>
-<enclosure url="https://replay.rinse.fm/kool/IbizaRecords250926.mp3" length="142882463" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-142882463</guid>
-<pubDate>Fri, 25 Sep 2026 16:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Paul-Ibiza-April-2023.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Crate Classics - 25/09/2026 - 14:00</title>
-<description>Kool FM, broadcast 25 Sep 2026 14:00</description>
-<enclosure url="https://replay.rinse.fm/kool/CrateClassicsTX250926_FINAL.mp3" length="289639917" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-289639917</guid>
-<pubDate>Fri, 25 Sep 2026 14:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Crate-Classics-March-2023_3.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Rompa's Reggae Shack - 25/09/2026 - 09:00</title>
-<description>Kool FM, broadcast 25 Sep 2026 09:00. Reggae, Dub, Dancehall</description>
-<enclosure url="https://replay.rinse.fm/kool/RompasReggaeShack250926.mp3" length="287655039" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-287655039</guid>
-<pubDate>Fri, 25 Sep 2026 09:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/DJ-Dansey-Daddy-Nature-Rompas-Reggae-Shack-Concrete-PR.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Sounds of Ukraine - 24/09/2026 - 23:00</title>
-<description>Kool FM, broadcast 24 Sep 2026 23:00. Drum &amp; Bass, Electrofunk, Intelligent</description>
-<enclosure url="https://replay.rinse.fm/kool/Soundsofukraine240926.mp3" length="288344221" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288344221</guid>
-<pubDate>Thu, 24 Sep 2026 23:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/CrucifyMe-Sharky-Photo-Olena-Yashchenko.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>
