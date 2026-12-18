@@ -12,6 +12,16 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/uk.jpg?v=543baf20</url><title>Rinse FM</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/uk.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Tim Reaper - 18/12/2026 - 19:00</title>
+<description>Rinse FM, broadcast 18 Dec 2026 19:00. Grime</description>
+<enclosure url="https://replay.rinse.fm/uk/TimReaper181226.mp3" length="271016896" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-271016896</guid>
+<pubDate>Fri, 18 Dec 2026 19:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Tim-Reaper-B2B-Chamber45-B2B-Frost-B2B-Toura-Website-Photo.png?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>Surusinghe - 15/12/2026 - 22:00</title>
 <description>Rinse FM, broadcast 15 Dec 2026 22:00. House, Techno</description>
 <enclosure url="https://replay.rinse.fm/uk/Surusinghe151226.mp3" length="144745056" type="audio/mpeg"/>
@@ -3000,16 +3010,6 @@
 <itunes:author>Rinse FM</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/WhatsApp-Image-2026-10-23-at-17.11.25-Canegiallo23.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Ghoulish - 26/10/2026 - 17:00</title>
-<description>Rinse FM, broadcast 26 Oct 2026 17:00. House, Garage, Techno</description>
-<enclosure url="https://replay.rinse.fm/uk/GhoulishTX261026.mp3" length="144711851" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-144711851</guid>
-<pubDate>Mon, 26 Oct 2026 17:00:00 +0000</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/20260710_Hi_Dom_Dolla_0040_5000x4000px_-Adam-Harper.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

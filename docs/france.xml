@@ -12,6 +12,86 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/france.jpg?v=423662cb</url><title>Rinse France</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/france.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Useless Seconds - 18/12/2026 - 20:00</title>
+<description>Rinse France, broadcast 18 Dec 2026 20:00. Techno, Ambient</description>
+<enclosure url="https://replay.rinse.fm/france/UselessSeconds181226(VBR).mp3" length="115771295" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-115771295</guid>
+<pubDate>Fri, 18 Dec 2026 20:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/severja_aion.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Exa-Terra - 18/12/2026 - 19:00</title>
+<description>Rinse France, broadcast 18 Dec 2026 19:00. Electronic, Dub, Experiental</description>
+<enclosure url="https://replay.rinse.fm/france/ExaTerrainviteEleftheria181226(320).mp3" length="129179442" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-129179442</guid>
+<pubDate>Fri, 18 Dec 2026 19:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/957673377_4807905012826037_8177678891366244654_n-Guillaume-Arnaud.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Misantropical - 18/12/2026 - 17:00</title>
+<description>Rinse France, broadcast 18 Dec 2026 17:00. Latin, Techno, Electronic</description>
+<enclosure url="https://replay.rinse.fm/france/Misantropical1812VBR.mp3" length="117014606" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-117014606</guid>
+<pubDate>Fri, 18 Dec 2026 17:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/choupetik-12_2026-MISANTROPICAL.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Queer Cult - 18/12/2026 - 16:00</title>
+<description>Rinse France, broadcast 18 Dec 2026 16:00</description>
+<enclosure url="https://replay.rinse.fm/france/QueerCult181226(VBR).mp3" length="135261827" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-135261827</guid>
+<pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/932359873_29121367044201563_8283171451158012892_n-la-bambaataa.png?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>MumBeats - 18/12/2026 - 14:00</title>
+<description>Rinse France, broadcast 18 Dec 2026 14:00. Podcast, Talk, Multigenre</description>
+<enclosure url="https://replay.rinse.fm/france/MumbeatsavecClaireMarie181226(320).mp3" length="140238244" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-140238244</guid>
+<pubDate>Fri, 18 Dec 2026 14:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/49C53F90-EAFB-47FC-88D3-8CD6FAA86B8E-Marie-Ayme%CC%81.JPEG?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>LAZE - 17/12/2026 - 20:00</title>
+<description>Rinse France, broadcast 17 Dec 2026 20:00. Dance, Electronic, Multigenre</description>
+<enclosure url="https://replay.rinse.fm/france/LAZEPlanetMultivibe171226(VBR).mp3" length="142839632" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-142839632</guid>
+<pubDate>Thu, 17 Dec 2026 20:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/LAZE-Planet-Multivibe171226.00_15_46_11.Still001.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Soeurs Malsaines - 17/12/2026 - 19:00</title>
+<description>Rinse France, broadcast 17 Dec 2026 19:00. Multigenre, Techno, broken beats</description>
+<enclosure url="https://replay.rinse.fm/france/SoeursMalsainesinviteMariaKalash171226(VBR).mp3" length="142469051" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-142469051</guid>
+<pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Soeurs-Malsaines-invite-Maria-Kalash171226.00_01_30_08.Still001.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>TTristana - 17/12/2026 - 18:00</title>
+<description>Rinse France, broadcast 17 Dec 2026 18:00. Dubstep, Bass, EDM</description>
+<enclosure url="https://replay.rinse.fm/france/TTristanainviteBABY-B181226(VBR).mp3" length="106755776" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-106755776</guid>
+<pubDate>Thu, 17 Dec 2026 18:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/VISUEL-RINSE-BABY-B-TTristana.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>Hyas - 16/12/2026 - 19:00</title>
 <description>Rinse France, broadcast 16 Dec 2026 19:00. Bass, Techno, Grime</description>
 <enclosure url="https://replay.rinse.fm/france/HyasB2BMathisRuffing_161226(VBR).mp3" length="115204769" type="audio/mpeg"/>
@@ -110,6 +190,16 @@
 <itunes:author>Rinse France</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/INSTA_SOUZO.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Souzo - 14/12/2026 - 19:00</title>
+<description>Rinse France, broadcast 14 Dec 2026 19:00</description>
+<enclosure url="https://replay.rinse.fm/france/Souzo141226(320).mp3" length="127780913" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-127780913</guid>
+<pubDate>Mon, 14 Dec 2026 19:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/WhatsApp-Image-2026-12-18-at-16.06.54.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 <item>
 <title>Marli - 14/12/2026 - 18:00</title>
@@ -2915,96 +3005,6 @@
 <itunes:author>Rinse France</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/Kiala-Ogawa-Octobre-2026-Kiala-Ogawa_2026-10-13-133318_jmda.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Miley Serious - 12/10/2026 - 20:00</title>
-<description>Rinse France, broadcast 12 Oct 2026 20:00. Multigenre, Jungle, Dance</description>
-<enclosure url="https://replay.rinse.fm/france/MileySeriousinviterokriley(VBR).mp3" length="108489617" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-108489617</guid>
-<pubDate>Mon, 12 Oct 2026 20:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/IMG_4010-Miley-Serious.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Rinse France Guest Show - 12/10/2026 - 18:00</title>
-<description>Rinse France, broadcast 12 Oct 2026 18:00. House, Rap, Breakbeat</description>
-<enclosure url="https://replay.rinse.fm/france/AlexCostes121026(VBR).mp3" length="135510372" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-135510372</guid>
-<pubDate>Mon, 12 Oct 2026 18:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Alex-Costes-121026.00_23_32_06.Still001.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Sabor A Mi - 12/10/2026 - 16:00</title>
-<description>Rinse France, broadcast 12 Oct 2026 16:00. Latin</description>
-<enclosure url="https://replay.rinse.fm/france/SaboraMiMusicadelAlma121026(VBR).mp3" length="68084480" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-68084480</guid>
-<pubDate>Mon, 12 Oct 2026 16:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/be13f0d2-210b-4e74-bfab-42a30f4cd79e-Sophie.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Walla P - 12/10/2026 - 15:00</title>
-<description>Rinse France, broadcast 12 Oct 2026 15:00. Soul, R&amp;B, Funk</description>
-<enclosure url="https://replay.rinse.fm/france/WallaP121026(VBR).mp3" length="141068867" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-141068867</guid>
-<pubDate>Mon, 12 Oct 2026 15:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Walla-P-121026.00_37_45_16.Still001.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>LU2K - 11/10/2026 - 19:00</title>
-<description>Rinse France, broadcast 11 Oct 2026 19:00. Techno, Ambient</description>
-<enclosure url="https://replay.rinse.fm/france/LU2K111026(VBR).mp3" length="118993332" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-118993332</guid>
-<pubDate>Sun, 11 Oct 2026 19:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/f247e-33-lu-2k.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>[re]sources - 11/10/2026 - 18:00</title>
-<description>Rinse France, broadcast 11 Oct 2026 18:00. Drum &amp; Bass</description>
-<enclosure url="https://replay.rinse.fm/france/resourcesavectommykid(320).mp3" length="183064870" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-183064870</guid>
-<pubDate>Sun, 11 Oct 2026 18:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/visuel-tommy-kid-dnb-11_10-Thomas-Ferrare%CC%81.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Paloma Colombe - 11/10/2026 - 17:00</title>
-<description>Rinse France, broadcast 11 Oct 2026 17:00. Multigenre, Bass, Techno</description>
-<enclosure url="https://replay.rinse.fm/france/PalomaColombe111026(320).mp3" length="141346212" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-141346212</guid>
-<pubDate>Sun, 11 Oct 2026 17:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Gotham-Hugo-57-Paloma-Colombe.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Eclipse Tribez - 11/10/2026 - 16:00</title>
-<description>Rinse France, broadcast 11 Oct 2026 16:00. Bass, Dubstep</description>
-<enclosure url="https://replay.rinse.fm/france/EclipseTribezinviteQueenParamount(320).mp3" length="145792007" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-145792007</guid>
-<pubDate>Sun, 11 Oct 2026 16:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/ET-Queen-Paramount1026-Le%CC%81a-Landu.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>ElectrAfrique - 11/10/2026 - 15:00</title>
-<description>Rinse France, broadcast 11 Oct 2026 15:00. Amapiano, House, Funk</description>
-<enclosure url="https://replay.rinse.fm/france/ElectrAfriqueinviteAMIRA111026(320).mp3" length="138207036" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-138207036</guid>
-<pubDate>Sun, 11 Oct 2026 15:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/ElectrAfrique-invite-AMIRA01-ElectrAfrique-1.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

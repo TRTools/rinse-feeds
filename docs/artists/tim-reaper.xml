@@ -8,6 +8,18 @@
 <itunes:author>Tim Reaper on Rinse</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 <itunes:block>Yes</itunes:block>
+<itunes:image href="https://image.rinse.fm/_/Tim-Reaper-B2B-Chamber45-B2B-Frost-B2B-Toura-Website-Photo.png?w=1400&amp;h=1400&amp;fit=crop"/>
+<image><url>https://image.rinse.fm/_/Tim-Reaper-B2B-Chamber45-B2B-Frost-B2B-Toura-Website-Photo.png?w=1400&amp;h=1400&amp;fit=crop</url><title>Tim Reaper on Rinse</title><link>https://www.rinse.fm/shows/tim-reaper</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/artists/tim-reaper.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Tim Reaper - 18/12/2026 - 19:00</title>
+<description>Rinse FM, broadcast 18 Dec 2026 19:00. Grime</description>
+<enclosure url="https://replay.rinse.fm/uk/TimReaper181226.mp3" length="271016896" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-271016896</guid>
+<pubDate>Fri, 18 Dec 2026 19:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Tim-Reaper-B2B-Chamber45-B2B-Frost-B2B-Toura-Website-Photo.png?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
 </channel>
 </rss>
