@@ -12,6 +12,16 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/swu.jpg?v=349c5b9a</url><title>SWU FM</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/swu.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Ruth Royall &amp; Euphonique - 18/12/2026 - 16:00</title>
+<description>SWU FM, broadcast 18 Dec 2026 16:00</description>
+<enclosure url="https://replay.rinse.fm/swu/RuthRoyall181226.mp3" length="288009967" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288009967</guid>
+<pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Euphonique-July-2026.png?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>Longeez - 17/12/2026 - 23:00</title>
 <description>SWU FM, broadcast 17 Dec 2026 23:00. Drum &amp; Bass, Jungle, Techstep</description>
 <enclosure url="https://replay.rinse.fm/swu/Longeez171226.mp3" length="144010667" type="audio/mpeg"/>
@@ -3000,16 +3010,6 @@
 <itunes:author>SWU FM</itunes:author>
 <itunes:duration>7200</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/Dedman_Sept_2026.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Universal Magnetic - 07/10/2026 - 03:00</title>
-<description>SWU FM, broadcast 24 Sep 2026 14:00. Broken Beat, Jazz</description>
-<enclosure url="https://replay.rinse.fm/swu/UniversalMagnetic240926.mp3" length="288009862" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288009862</guid>
-<pubDate>Thu, 24 Sep 2026 14:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/UniversalMagnetic_SEPT_2026.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

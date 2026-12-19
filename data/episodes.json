@@ -280,6 +280,19 @@
   "size": 134208601,
   "title": "ARTEM - 01/10/2026 - 17:00"
  },
+ "https://replay.rinse.fm/france/ARTEMinvitesGORO&SAWOPO181226(VBR).mp3": {
+  "channel": "france",
+  "date": "2026-12-18T15:00:00+00:00",
+  "genres": [
+   "Electronic",
+   "Multigenre",
+   "Raggaeton"
+  ],
+  "image": "https://image.rinse.fm/_/ARTEM-DECEMBRE-2026-ARTEM-1.jpeg",
+  "minutes": 60,
+  "size": 120829463,
+  "title": "ARTEM - 18/12/2026 - 15:00"
+ },
  "https://replay.rinse.fm/france/ASIANCOREINVITENHUXUANHUA250926(VBR)mp3.mp3": {
   "channel": "france",
   "date": "2026-09-25T19:00:00+01:00",
@@ -2003,6 +2016,15 @@
   "size": 106227848,
   "title": "Dubquake Records - 29/11/2026 - 20:00"
  },
+ "https://replay.rinse.fm/france/ELECTRAFRIQUE131226.mp3": {
+  "channel": "france",
+  "date": "2026-12-13T15:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/EA-avec-Omzo-Massaly-ElectrAfrique-2.jpeg",
+  "minutes": 60,
+  "size": 112380233,
+  "title": "ElectrAfrique - 13/12/2026 - 15:00"
+ },
  "https://replay.rinse.fm/france/ELECTRAFRIQUEinviteHARUNA130926(VBR).mp3": {
   "channel": "france",
   "date": "2026-09-13T15:00:00+01:00",
@@ -3036,6 +3058,15 @@
   "minutes": 60,
   "size": 145251486,
   "title": "HORS-SOL - 23/11/2026 - 18:00"
+ },
+ "https://replay.rinse.fm/france/HumanDiseaseNetworjkpresenteOzelite191226(VBR).mp3": {
+  "channel": "france",
+  "date": "2026-12-19T15:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Ozelite-promo-hdn.jpg",
+  "minutes": 60,
+  "size": 118154007,
+  "title": "Human Disease Network - 19/12/2026 - 15:00"
  },
  "https://replay.rinse.fm/france/HumanDiseaseNetwork180726(VBR).mp3": {
   "channel": "france",
@@ -7269,6 +7300,19 @@
   "minutes": 60,
   "size": 132920267,
   "title": "SYLVERE - 17/10/2026 - 18:00"
+ },
+ "https://replay.rinse.fm/france/SYYLVERE191226(VBR).mp3": {
+  "channel": "france",
+  "date": "2026-12-19T18:00:00+00:00",
+  "genres": [
+   "Bass",
+   "Techno",
+   "Electronic"
+  ],
+  "image": "https://image.rinse.fm/_/image0-Sylve%CC%80re-Letellier.png",
+  "minutes": 60,
+  "size": 118398580,
+  "title": "SYLVERE - 19/12/2026 - 18:00"
  },
  "https://replay.rinse.fm/france/SaborAMiMusicadelAlma140926(VBR).mp3": {
   "channel": "france",
@@ -20451,6 +20495,19 @@
   "size": 144010435,
   "title": "Cheff The Boy - 18/09/2026 - 20:00"
  },
+ "https://replay.rinse.fm/swu/CheffTheBoy181226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-18T20:00:00+00:00",
+  "genres": [
+   "Hardcore",
+   "Breakbeat",
+   "Jungle"
+  ],
+  "image": "https://image.rinse.fm/_/Cheff-The-Boy-December-2026-Cheff-The-Boy.png",
+  "minutes": 60,
+  "size": 144010408,
+  "title": "Cheff The Boy - 18/12/2026 - 20:00"
+ },
  "https://replay.rinse.fm/swu/CheffTheBoy190626.mp3": {
   "channel": "swu",
   "date": "2026-06-19T20:00:00+01:00",
@@ -28931,6 +28988,19 @@
   "size": 288011032,
   "title": "Ruffneck Ting with Dazee - 04/10/2026 - 01:00"
  },
+ "https://replay.rinse.fm/swu/RuffneckTing181226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-18T14:00:00+00:00",
+  "genres": [
+   "Drum & Bass",
+   "Jump Up",
+   "Jungle"
+  ],
+  "image": "https://image.rinse.fm/_/Megatron_Dec_2026.jpg",
+  "minutes": 120,
+  "size": 288010248,
+  "title": "Ruffneck Ting with Dazee - 18/12/2026 - 14:00"
+ },
  "https://replay.rinse.fm/swu/RuffneckTing190626.mp3": {
   "channel": "swu",
   "date": "2026-06-19T14:00:00+01:00",
@@ -29252,6 +29322,15 @@
   "minutes": 120,
   "size": 288010992,
   "title": "Ruth Royall & Euphonique - 18/09/2026 - 16:00"
+ },
+ "https://replay.rinse.fm/swu/RuthRoyall181226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-18T16:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Euphonique-July-2026.png",
+  "minutes": 120,
+  "size": 288009967,
+  "title": "Ruth Royall & Euphonique - 18/12/2026 - 16:00"
  },
  "https://replay.rinse.fm/swu/RuthRoyall201126.mp3": {
   "channel": "swu",
@@ -32123,6 +32202,17 @@
   "minutes": 60,
   "size": 142909098,
   "title": "Yanari - 18/09/2026 - 18:00"
+ },
+ "https://replay.rinse.fm/swu/Yanari181226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-18T18:00:00+00:00",
+  "genres": [
+   "Electronic"
+  ],
+  "image": "https://image.rinse.fm/_/Screenshot-2026-12-17-at-13.03.57.png",
+  "minutes": 60,
+  "size": 144010394,
+  "title": "Yanari - 18/12/2026 - 18:00"
  },
  "https://replay.rinse.fm/swu/Yanari190626_FIX.mp3": {
   "channel": "swu",
@@ -35632,6 +35722,19 @@
   "size": 144579205,
   "title": "DJ Polo - 18/09/2026 - 18:00"
  },
+ "https://replay.rinse.fm/uk/DJPolo181226.mp3": {
+  "channel": "uk",
+  "date": "2026-12-18T18:00:00+00:00",
+  "genres": [
+   "Amapiano",
+   "Broken Beat",
+   "Funky"
+  ],
+  "image": "https://image.rinse.fm/_/Photo.jpeg",
+  "minutes": 60,
+  "size": 148512135,
+  "title": "DJ Polo - 18/12/2026 - 18:00"
+ },
  "https://replay.rinse.fm/uk/DJPolo201126.mp3": {
   "channel": "uk",
   "date": "2026-11-20T18:00:00+00:00",
@@ -38560,6 +38663,19 @@
   "minutes": 120,
   "size": 287194900,
   "title": "Hi-Fidelity - 14/06/2025 - 11:00"
+ },
+ "https://replay.rinse.fm/uk/HiFidelity221125.mp3": {
+  "channel": "uk",
+  "date": "2026-12-19T11:00:00+00:00",
+  "genres": [
+   "Jazz",
+   "Funk",
+   "House"
+  ],
+  "image": "https://image.rinse.fm/_/IMG_8458-Pegasvs.JPG",
+  "minutes": 120,
+  "size": 286258376,
+  "title": "Hi-Fidelity - 22/11/2025 - 11:00"
  },
  "https://replay.rinse.fm/uk/Hifidelity300526.mp3": {
   "channel": "uk",
@@ -44444,6 +44560,18 @@
   "size": 144012948,
   "title": "Steel City Dance Discs - 19/11/2026 - 22:00"
  },
+ "https://replay.rinse.fm/uk/Steelcitydancediscs171226.mp3": {
+  "channel": "uk",
+  "date": "2026-12-17T22:00:00+00:00",
+  "genres": [
+   "Electronic",
+   "Trance"
+  ],
+  "image": "https://image.rinse.fm/_/RNS_2026-12-11_13-52-12-Sebastian-Swanborough.png",
+  "minutes": 60,
+  "size": 145599026,
+  "title": "Steel City Dance Discs - 17/12/2026 - 22:00"
+ },
  "https://replay.rinse.fm/uk/StickyDub010726.mp3": {
   "channel": "uk",
   "date": "2026-07-01T12:00:00+01:00",
@@ -46880,6 +47008,17 @@
   "minutes": 60,
   "size": 144481950,
   "title": "Bok Bok - 15/11/2026 - 19:00"
+ },
+ "https://replay.rinse.fm/uk/brucetantrum17122026.mp3.mp3": {
+  "channel": "uk",
+  "date": "2026-12-17T13:00:00+00:00",
+  "genres": [
+   "Talk"
+  ],
+  "image": "https://image.rinse.fm/_/ANDI_25-Bruce-Tantum.jpg",
+  "minutes": 60,
+  "size": -1,
+  "title": "Bruce Tantum - 17/12/2026 - 13:00"
  },
  "https://replay.rinse.fm/uk/bullettooth020726.mp3": {
   "channel": "uk",

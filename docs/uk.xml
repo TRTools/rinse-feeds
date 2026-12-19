@@ -12,6 +12,16 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/uk.jpg?v=543baf20</url><title>Rinse FM</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/uk.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Hi-Fidelity - 22/11/2025 - 11:00</title>
+<description>Rinse FM, broadcast 19 Dec 2026 11:00. Jazz, Funk, House</description>
+<enclosure url="https://replay.rinse.fm/uk/HiFidelity221125.mp3" length="286258376" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-286258376</guid>
+<pubDate>Sat, 19 Dec 2026 11:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/IMG_8458-Pegasvs.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>Tim Reaper - 18/12/2026 - 19:00</title>
 <description>Rinse FM, broadcast 18 Dec 2026 19:00. Grime</description>
 <enclosure url="https://replay.rinse.fm/uk/TimReaper181226.mp3" length="271016896" type="audio/mpeg"/>
@@ -20,6 +30,26 @@
 <itunes:author>Rinse FM</itunes:author>
 <itunes:duration>7200</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/Tim-Reaper-B2B-Chamber45-B2B-Frost-B2B-Toura-Website-Photo.png?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>DJ Polo - 18/12/2026 - 18:00</title>
+<description>Rinse FM, broadcast 18 Dec 2026 18:00. Amapiano, Broken Beat, Funky</description>
+<enclosure url="https://replay.rinse.fm/uk/DJPolo181226.mp3" length="148512135" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-148512135</guid>
+<pubDate>Fri, 18 Dec 2026 18:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Photo.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Steel City Dance Discs - 17/12/2026 - 22:00</title>
+<description>Rinse FM, broadcast 17 Dec 2026 22:00. Electronic, Trance</description>
+<enclosure url="https://replay.rinse.fm/uk/Steelcitydancediscs171226.mp3" length="145599026" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-145599026</guid>
+<pubDate>Thu, 17 Dec 2026 22:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/RNS_2026-12-11_13-52-12-Sebastian-Swanborough.png?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 <item>
 <title>Surusinghe - 15/12/2026 - 22:00</title>
@@ -2980,36 +3010,6 @@
 <itunes:author>Rinse FM</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/IntrospektProdMix-Sage-Hunt.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>DJ Stingray 313 - 26/10/2026 - 20:00</title>
-<description>Rinse FM, broadcast 26 Oct 2026 20:00. Techno</description>
-<enclosure url="https://replay.rinse.fm/uk/DJStingrayTX261026.mp3" length="137361041" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-137361041</guid>
-<pubDate>Mon, 26 Oct 2026 20:00:00 +0000</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/2____0110-Isa-Modern-Matters.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Katy B - 26/10/2026 - 19:00</title>
-<description>Rinse FM, broadcast 26 Oct 2026 19:00. Funky, House</description>
-<enclosure url="https://replay.rinse.fm/uk/KatyB150126.mp3" length="86554280" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-86554280</guid>
-<pubDate>Mon, 26 Oct 2026 19:00:00 +0000</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/3e12721e-cddb-44f1-83ea-0d68ba452ac3.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>COIDO - 26/10/2026 - 18:00</title>
-<description>Rinse FM, broadcast 26 Oct 2026 18:00. Bass, Dubstep, Breakbeat</description>
-<enclosure url="https://replay.rinse.fm/uk/COIDOTX261026.mp3" length="144397322" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-144397322</guid>
-<pubDate>Mon, 26 Oct 2026 18:00:00 +0000</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/WhatsApp-Image-2026-10-23-at-17.11.25-Canegiallo23.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

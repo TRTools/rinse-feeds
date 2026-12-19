@@ -8,32 +8,66 @@
     "channelColour": [
      {
       "__typename": "colour_Entry",
-      "id": "1331125",
-      "slug": "swu-purple",
-      "title": "SWU Purple"
+      "id": "95198",
+      "slug": "rinse-cyan",
+      "title": "Rinse Cyan"
      }
     ],
-    "channelLaunchDateTime": "2023-09-09T11:00:00+00:00",
+    "channelLaunchDateTime": null,
     "channelPagePreviewDateTime": null,
     "defaultTimezoneOffset": "Europe/London",
-    "extract": null,
-    "id": "1016220",
+    "extract": "Live from London",
+    "id": "35",
     "isPermanentChannel": true,
-    "lft": 12,
-    "slug": "swu",
-    "streamerMountPoint": "https://admin.stream.rinse.fm/proxy/swu/stream",
-    "title": "SWU FM"
+    "lft": 2,
+    "slug": "uk",
+    "streamerMountPoint": "https://admin.stream.rinse.fm/proxy/rinse_uk/stream",
+    "title": "UK"
    }
   ],
   "displayTitle": null,
-  "episodeDate": "2026-12-01T00:00:00+00:00",
+  "episodeDate": "2026-12-12T00:00:00+00:00",
   "episodeLength": 60,
-  "episodeTime": "2026-12-18T18:00:00+00:00",
-  "extract": null,
-  "featuredImage": [],
-  "fileUrl": "https://replay.rinse.fm/swu/Jurango011226.mp3",
-  "genreTag": [],
-  "id": "2328573",
+  "episodeTime": "2026-12-19T23:00:00+00:00",
+  "extract": "7ip7o3 rounds out 2026 with an hour of personal favorites, celebrating 3 years on Rinse FM.",
+  "featuredImage": [
+   {
+    "__typename": "media_Asset",
+    "filename": "IMG_9401.jpeg",
+    "focalPoint": [
+     0.5,
+     0.5
+    ],
+    "hasFocalPoint": false,
+    "height": 3657,
+    "width": 3648
+   }
+  ],
+  "fileUrl": "https://replay.rinse.fm/uk/7ip7o3121226.mp3",
+  "genreTag": [
+   {
+    "__typename": "genre_Tag",
+    "isFeaturedTag": false,
+    "isVisibleTag": true,
+    "slug": "breakbeat",
+    "title": "Breakbeat"
+   },
+   {
+    "__typename": "genre_Tag",
+    "isFeaturedTag": true,
+    "isVisibleTag": true,
+    "slug": "experimental",
+    "title": "Experimental"
+   },
+   {
+    "__typename": "genre_Tag",
+    "isFeaturedTag": true,
+    "isVisibleTag": true,
+    "slug": "bass",
+    "title": "Bass"
+   }
+  ],
+  "id": "2331727",
   "isRebroadcast": false,
   "parentShow": [
    {
@@ -41,53 +75,53 @@
     "channel": [
      {
       "__typename": "channel_channel_Entry",
-      "slug": "swu"
+      "slug": "uk"
      }
     ],
     "defaultEpisodeImage": [],
-    "extract": "Selections of fringed and up-front bass, techno, sound-system and worldwide club sounds. Jurango explores the deep, hypnotic, direct and divergent sides of electronic music.",
+    "extract": "A fun hour run with almost any genre of music you can dance to mixed by 7ip7o3.",
     "featuredImage": [
      {
       "__typename": "media_Asset",
-      "filename": "Jurango-September-2023.jpg",
+      "filename": "7ip7o3-October-2023.jpeg",
       "focalPoint": [
        0.5,
        0.5
       ],
       "hasFocalPoint": false,
-      "height": 1536,
-      "width": 2048
+      "height": 5760,
+      "width": 3840
      }
     ],
     "genreTag": [
      {
       "__typename": "genre_Tag",
-      "slug": "bass",
-      "title": "Bass"
+      "slug": "breakbeat",
+      "title": "Breakbeat"
      },
      {
       "__typename": "genre_Tag",
-      "slug": "techno",
-      "title": "Techno"
+      "slug": "electro",
+      "title": "Electro"
      },
      {
       "__typename": "genre_Tag",
-      "slug": "electronic",
-      "title": "Electronic"
+      "slug": "dance",
+      "title": "Dance"
      }
     ],
-    "id": "1384314",
+    "id": "1461525",
     "showStatus": "highlighted",
-    "slug": "jurango",
-    "title": "Jurango",
-    "url": "https://admin.rinse.fm/shows/jurango"
+    "slug": "7ip7o3",
+    "title": "7ip7o3",
+    "url": "https://admin.rinse.fm/shows/7ip7o3"
    }
   ],
-  "slug": "jurango-01-12-2026-1800",
+  "slug": "7ip7o3-12-12-2026-2300",
   "subtitle": null,
-  "title": "Jurango - 01/12/2026 - 18:00",
+  "title": "7ip7o3 - 12/12/2026 - 23:00",
   "youtubeStreamUrl": null
  },
- "image": "https://image.rinse.fm/_/Jurango-September-2023.jpg",
- "image_found_at": ".parentShow.featuredImage.filename"
+ "image": "https://image.rinse.fm/_/IMG_9401.jpeg",
+ "image_found_at": ".featuredImage.filename"
 }
