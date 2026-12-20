@@ -12,6 +12,56 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/france.jpg?v=423662cb</url><title>Rinse France</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/france.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>MUTEK - 20/12/2026 - 19:00</title>
+<description>Rinse France, broadcast 20 Dec 2026 19:00. Electro, Pop, Multigenre</description>
+<enclosure url="https://replay.rinse.fm/france/MUTEKinviteALANHARMAN201226(VBR).mp3" length="109139643" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-109139643</guid>
+<pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/MUTEKinviteAlanHarman_20DEC26-Thomas-Giboudeaux.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Jokkoo Collective - 20/12/2026 - 18:00</title>
+<description>Rinse France, broadcast 20 Dec 2026 18:00. Funk, Experimental, Multigenre</description>
+<enclosure url="https://replay.rinse.fm/france/JokkooCollectiveinvitesRafush201226.mp3" length="109567906" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-109567906</guid>
+<pubDate>Sun, 20 Dec 2026 18:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Rafush-122026-Jokkoo-Collective.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Promesses - 20/12/2026 - 16:00</title>
+<description>Rinse France, broadcast 20 Dec 2026 16:00. Trap, Experimental, Bass</description>
+<enclosure url="https://replay.rinse.fm/france/PromessesinviteTommyRich201226(VBR).mp3" length="207533548" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-207533548</guid>
+<pubDate>Sun, 20 Dec 2026 16:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/RINSE-DEC-carre%CC%81-Promesses.png?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>MELANIN - 20/12/2026 - 15:00</title>
+<description>Rinse France, broadcast 20 Dec 2026 15:00. Ambient, Dub, Bass</description>
+<enclosure url="https://replay.rinse.fm/france/MELANIN201226(VBR).mp3" length="142168684" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-142168684</guid>
+<pubDate>Sun, 20 Dec 2026 15:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/MELANIN-DE%CC%81CEMBRE2026-Myriam-Konte%CC%81.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Maya-Joy - 20/12/2026 - 14:00</title>
+<description>Rinse France, broadcast 20 Dec 2026 14:00. Podcast, Rap, Afrobeat</description>
+<enclosure url="https://replay.rinse.fm/france/SoundsGoodMayaJoyinviteDAVINHOR201226(VBR).mp3" length="102205584" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-102205584</guid>
+<pubDate>Sun, 20 Dec 2026 14:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/IMG_5732-Peluso-Maya-Joy.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>SYLVERE - 19/12/2026 - 18:00</title>
 <description>Rinse France, broadcast 19 Dec 2026 18:00. Bass, Techno, Electronic</description>
 <enclosure url="https://replay.rinse.fm/france/SYYLVERE191226(VBR).mp3" length="118398580" type="audio/mpeg"/>
@@ -2955,56 +3005,6 @@
 <itunes:author>Rinse France</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/842607271_1785724302632805_3840483447072351806_n-Franc%CC%A7ois-Leclinche.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>MOMENTUM Highlight - 14/10/2026 - 17:00</title>
-<description>Rinse France, broadcast 14 Oct 2026 17:00. Podcast, Afrobeat, R&amp;B</description>
-<enclosure url="https://replay.rinse.fm/france/MOMENTUMHighlightLykuin&amp;LC141026(VBR).mp3" length="134756422" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-134756422</guid>
-<pubDate>Wed, 14 Oct 2026 17:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/BannieE%CC%8Cre1.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>ShayBySchai - 14/10/2026 - 16:00</title>
-<description>Rinse France, broadcast 14 Oct 2026 16:00. Afrobeat, R&amp;B, Multigenre</description>
-<enclosure url="https://replay.rinse.fm/france/SHAYBYSCHAIINVITEKINTANA141026(VBR).mp3" length="140419509" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-140419509</guid>
-<pubDate>Wed, 14 Oct 2026 16:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/image00001-1-schaitine-AURIVEL_2026-10-14-162818_ekmb.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Amor Satyr - 13/10/2026 - 20:00</title>
-<description>Rinse France, broadcast 13 Oct 2026 20:00. Electro, Bass, Techno</description>
-<enclosure url="https://replay.rinse.fm/france/AmorSatyr131026(VBR).mp3" length="143217353" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-143217353</guid>
-<pubDate>Tue, 13 Oct 2026 20:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Capture-d%E2%80%99e%CC%81cran-2026-10-13-a%CC%80-14.06.11.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Farsight - 13/10/2026 - 19:00</title>
-<description>Rinse France, broadcast 13 Oct 2026 19:00. Dubstep, Garage</description>
-<enclosure url="https://replay.rinse.fm/france/Farsight131026(VBR).mp3" length="116689973" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-116689973</guid>
-<pubDate>Tue, 13 Oct 2026 19:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Farsight-Promo-Pic-A.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Missy Da Kunt - 13/10/2026 - 18:00</title>
-<description>Rinse France, broadcast 13 Oct 2026 18:00. Multigenre, Bass, Electronic</description>
-<enclosure url="https://replay.rinse.fm/france/MissyDakuntKuntKill'hainvitesDyneB2BJAD131026(VBR).mp3" length="143481431" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-143481431</guid>
-<pubDate>Tue, 13 Oct 2026 18:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Missy-Da-Kunt-Kunt-Killha-invites-Dyne-b2b-JAD-13_10_26-Malcolm-Charlery.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

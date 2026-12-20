@@ -12,6 +12,16 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/swu.jpg?v=349c5b9a</url><title>SWU FM</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/swu.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Banoffee Pies with DJ Autumn - 19/12/2026 - 19:00</title>
+<description>SWU FM, broadcast 19 Dec 2026 19:00. Dancefloor, Bass, Dubstep</description>
+<enclosure url="https://replay.rinse.fm/swu/BanoffeePies191226.mp3" length="288010258" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288010258</guid>
+<pubDate>Sat, 19 Dec 2026 19:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Banoffee_DEC_2026.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>Ruth Royall &amp; Euphonique - 18/12/2026 - 16:00</title>
 <description>SWU FM, broadcast 18 Dec 2026 16:00</description>
 <enclosure url="https://replay.rinse.fm/swu/RuthRoyall181226.mp3" length="288009967" type="audio/mpeg"/>
@@ -1213,13 +1223,13 @@
 </item>
 <item>
 <title>Spiney - 15/11/2026 - 14:00</title>
-<description>SWU FM, broadcast 15 Nov 2026 14:00. House, Garage, Amapiano</description>
+<description>SWU FM, broadcast 15 Nov 2026 14:00. Tribal, Amapiano, House</description>
 <enclosure url="https://replay.rinse.fm/swu/Spiney151126.mp3" length="288010988" type="audio/mpeg"/>
 <guid isPermaLink="false">rinse-size-288010988</guid>
 <pubDate>Sun, 15 Nov 2026 14:00:00 +0000</pubDate>
 <itunes:author>SWU FM</itunes:author>
 <itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Screenshot-2026-11-15-at-16.43.37.png?w=1400&amp;h=1400&amp;fit=crop"/>
+<itunes:image href="https://image.rinse.fm/_/PedroP_DEC_2026.png?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 <item>
 <title>King Original - 15/11/2026 - 12:00</title>
@@ -3000,16 +3010,6 @@
 <itunes:author>SWU FM</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/Disaffected_Sept_26.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Rea - 01/10/2026 - 01:00</title>
-<description>SWU FM, broadcast 24 Sep 2026 19:00. Breakbeat, Dance, Latin</description>
-<enclosure url="https://replay.rinse.fm/swu/Rea240926.mp3" length="288010195" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288010195</guid>
-<pubDate>Thu, 24 Sep 2026 19:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Dedman_Sept_2026.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

@@ -8,49 +8,56 @@
     "channelColour": [
      {
       "__typename": "colour_Entry",
-      "id": "95198",
-      "slug": "rinse-cyan",
-      "title": "Rinse Cyan"
+      "id": "1331125",
+      "slug": "swu-purple",
+      "title": "SWU Purple"
      }
     ],
-    "channelLaunchDateTime": null,
+    "channelLaunchDateTime": "2023-09-09T11:00:00+00:00",
     "channelPagePreviewDateTime": null,
     "defaultTimezoneOffset": "Europe/London",
-    "extract": "Live from London",
-    "id": "35",
+    "extract": null,
+    "id": "1016220",
     "isPermanentChannel": true,
-    "lft": 2,
-    "slug": "uk",
-    "streamerMountPoint": "https://admin.stream.rinse.fm/proxy/rinse_uk/stream",
-    "title": "UK"
+    "lft": 12,
+    "slug": "swu",
+    "streamerMountPoint": "https://admin.stream.rinse.fm/proxy/swu/stream",
+    "title": "SWU FM"
    }
   ],
   "displayTitle": null,
-  "episodeDate": "2026-12-12T00:00:00+00:00",
-  "episodeLength": 60,
-  "episodeTime": "2026-12-19T23:00:00+00:00",
-  "extract": "7ip7o3 rounds out 2026 with an hour of personal favorites, celebrating 3 years on Rinse FM.",
+  "episodeDate": "2026-12-06T00:00:00+00:00",
+  "episodeLength": 120,
+  "episodeTime": "2026-12-20T19:00:00+00:00",
+  "extract": "2 hours of dubstep, dub, reggae, industrial and experimental bass music!",
   "featuredImage": [
    {
     "__typename": "media_Asset",
-    "filename": "IMG_9401.jpeg",
+    "filename": "ChadLotu_DEC_2026.jpg",
     "focalPoint": [
      0.5,
      0.5
     ],
     "hasFocalPoint": false,
-    "height": 3657,
-    "width": 3648
+    "height": 3125,
+    "width": 2379
    }
   ],
-  "fileUrl": "https://replay.rinse.fm/uk/7ip7o3121226.mp3",
+  "fileUrl": "https://replay.rinse.fm/swu/ChadDubz&Lotu061226.mp3",
   "genreTag": [
    {
     "__typename": "genre_Tag",
     "isFeaturedTag": false,
     "isVisibleTag": true,
-    "slug": "breakbeat",
-    "title": "Breakbeat"
+    "slug": "dubstep",
+    "title": "Dubstep"
+   },
+   {
+    "__typename": "genre_Tag",
+    "isFeaturedTag": false,
+    "isVisibleTag": true,
+    "slug": "dub",
+    "title": "Dub"
    },
    {
     "__typename": "genre_Tag",
@@ -58,16 +65,9 @@
     "isVisibleTag": true,
     "slug": "experimental",
     "title": "Experimental"
-   },
-   {
-    "__typename": "genre_Tag",
-    "isFeaturedTag": true,
-    "isVisibleTag": true,
-    "slug": "bass",
-    "title": "Bass"
    }
   ],
-  "id": "2331727",
+  "id": "2330710",
   "isRebroadcast": false,
   "parentShow": [
    {
@@ -75,53 +75,53 @@
     "channel": [
      {
       "__typename": "channel_channel_Entry",
-      "slug": "uk"
+      "slug": "swu"
      }
     ],
     "defaultEpisodeImage": [],
-    "extract": "A fun hour run with almost any genre of music you can dance to mixed by 7ip7o3.",
+    "extract": null,
     "featuredImage": [
      {
       "__typename": "media_Asset",
-      "filename": "7ip7o3-October-2023.jpeg",
+      "filename": "Chad-Dubz-Feb2026_2026-12-03-200035_fszg.jpg",
       "focalPoint": [
        0.5,
        0.5
       ],
       "hasFocalPoint": false,
-      "height": 5760,
-      "width": 3840
+      "height": 3648,
+      "width": 5472
      }
     ],
     "genreTag": [
      {
       "__typename": "genre_Tag",
-      "slug": "breakbeat",
-      "title": "Breakbeat"
+      "slug": "dubstep",
+      "title": "Dubstep"
      },
      {
       "__typename": "genre_Tag",
-      "slug": "electro",
-      "title": "Electro"
+      "slug": "bass",
+      "title": "Bass"
      },
      {
       "__typename": "genre_Tag",
-      "slug": "dance",
-      "title": "Dance"
+      "slug": "electronic",
+      "title": "Electronic"
      }
     ],
-    "id": "1461525",
+    "id": "2330699",
     "showStatus": "highlighted",
-    "slug": "7ip7o3",
-    "title": "7ip7o3",
-    "url": "https://admin.rinse.fm/shows/7ip7o3"
+    "slug": "chad-dubz-lotu",
+    "title": "Chad Dubz & LOTU",
+    "url": "https://admin.rinse.fm/shows/chad-dubz-lotu"
    }
   ],
-  "slug": "7ip7o3-12-12-2026-2300",
+  "slug": "chad-dubz-lotu-06-12-2026-1900",
   "subtitle": null,
-  "title": "7ip7o3 - 12/12/2026 - 23:00",
+  "title": "Chad Dubz & LOTU - 06/12/2026 - 19:00",
   "youtubeStreamUrl": null
  },
- "image": "https://image.rinse.fm/_/IMG_9401.jpeg",
+ "image": "https://image.rinse.fm/_/ChadLotu_DEC_2026.jpg",
  "image_found_at": ".featuredImage.filename"
 }
