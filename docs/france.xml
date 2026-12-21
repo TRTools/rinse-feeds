@@ -12,6 +12,26 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/france.jpg?v=423662cb</url><title>Rinse France</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/france.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Didi Han - 21/12/2026 - 17:00</title>
+<description>Rinse France, broadcast 21 Dec 2026 17:00. Talk</description>
+<enclosure url="https://replay.rinse.fm/france/DidiHan211226(VBR).mp3" length="124778532" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-124778532</guid>
+<pubDate>Mon, 21 Dec 2026 17:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Didi-Han211226.00_51_00_24.Still003.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Young Pulse - 21/12/2026 - 16:00</title>
+<description>Rinse France, broadcast 21 Dec 2026 16:00. House, Garage, deep</description>
+<enclosure url="https://replay.rinse.fm/france/YoungPulse-Boogie2TheTop_211226(VBR).mp3" length="144952106" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144952106</guid>
+<pubDate>Mon, 21 Dec 2026 16:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Young-Pulse-Boogie-2-The-Top_211226.00_50_13_20.Still001.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>MUTEK - 20/12/2026 - 19:00</title>
 <description>Rinse France, broadcast 20 Dec 2026 19:00. Electro, Pop, Multigenre</description>
 <enclosure url="https://replay.rinse.fm/france/MUTEKinviteALANHARMAN201226(VBR).mp3" length="109139643" type="audio/mpeg"/>
@@ -2985,26 +3005,6 @@
 <itunes:author>Rinse France</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/NES5-CANDIDATS-Keita-Andre%CC%81e.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>RONI - 14/10/2026 - 20:00</title>
-<description>Rinse France, broadcast 14 Oct 2026 20:00. Bass, Techno, Garage</description>
-<enclosure url="https://replay.rinse.fm/france/RONIetherea141026(VBR).mp3" length="140053095" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-140053095</guid>
-<pubDate>Wed, 14 Oct 2026 20:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Capture-d%E2%80%99e%CC%81cran-2026-10-12-a%CC%80-5.03.53-PM-Jasmina-Solente.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Menace Progressive - 14/10/2026 - 18:00</title>
-<description>Rinse France, broadcast 14 Oct 2026 18:00. Bass, Experimental, Ambient</description>
-<enclosure url="https://replay.rinse.fm/france/MenaceProgressive141026(VBR).mp3" length="134513910" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-134513910</guid>
-<pubDate>Wed, 14 Oct 2026 18:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/842607271_1785724302632805_3840483447072351806_n-Franc%CC%A7ois-Leclinche.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>
