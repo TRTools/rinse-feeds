@@ -12,6 +12,36 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/france.jpg?v=423662cb</url><title>Rinse France</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/france.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>carin kelly - 22/12/2026 - 20:00</title>
+<description>Rinse France, broadcast 22 Dec 2026 20:00</description>
+<enclosure url="https://replay.rinse.fm/france/Carinkelly221226(VBR).mp3" length="143686927" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-143686927</guid>
+<pubDate>Tue, 22 Dec 2026 20:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Carinkelly221226.00_52_02_19.Still002.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Kokoprisci - 22/12/2026 - 19:00</title>
+<description>Rinse France, broadcast 22 Dec 2026 19:00. Breakbeat, Bass, Jungle</description>
+<enclosure url="https://replay.rinse.fm/france/Kokoprisciinvite221226(320).mp3" length="121201259" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-121201259</guid>
+<pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Ms.-Renegade-2-by-Mario-AD-Dalla-Torres-1.1-kokoprisci.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Louis Roméo - 22/12/2026 - 16:00</title>
+<description>Rinse France, broadcast 22 Dec 2026 16:00. R&amp;B</description>
+<enclosure url="https://replay.rinse.fm/france/LouisRome221226VBR.mp3" length="145161761" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-145161761</guid>
+<pubDate>Tue, 22 Dec 2026 16:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/LOUIS_PRESSKIT2025-20-Louis-Romeo.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>Didi Han - 21/12/2026 - 17:00</title>
 <description>Rinse France, broadcast 21 Dec 2026 17:00. Talk</description>
 <enclosure url="https://replay.rinse.fm/france/DidiHan211226(VBR).mp3" length="124778532" type="audio/mpeg"/>
@@ -2975,36 +3005,6 @@
 <itunes:author>Rinse France</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/ab9d462b-51c3-4c16-b53f-31d734d5936d.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Shilita - 15/10/2026 - 16:00</title>
-<description>Rinse France, broadcast 15 Oct 2026 16:00. Latin, Reggaeton, Trance</description>
-<enclosure url="https://replay.rinse.fm/france/MamiPistola121026(VBR).mp3" length="125787494" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-125787494</guid>
-<pubDate>Thu, 15 Oct 2026 16:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/MAMI-PISTOLA-10_2026-Mami-Pistola.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Andy4000 - 15/10/2026 - 14:00</title>
-<description>Rinse France, broadcast 15 Oct 2026 14:00. Rap, Hiphop, Trap</description>
-<enclosure url="https://replay.rinse.fm/france/Andy4000141026(320).mp3" length="172163173" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-172163173</guid>
-<pubDate>Thu, 15 Oct 2026 14:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/NES5-CANDIDATS-Keita-Andre%CC%81e.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Andy4000 - 15/10/2026 - 14:00</title>
-<description>Rinse France, broadcast 15 Oct 2026 14:00. Rap, Hiphop, Trap</description>
-<enclosure url="https://replay.rinse.fm/france/GOODAndy4000141026(320).mp3" length="170552300" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-170552300</guid>
-<pubDate>Thu, 15 Oct 2026 14:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/NES5-CANDIDATS-Keita-Andre%CC%81e.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

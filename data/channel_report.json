@@ -26,10 +26,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/france/Aurèle211226(VBR).mp3"
+  "sample_url": "https://replay.rinse.fm/france/Carinkelly221226(VBR).mp3"
  },
  "kool": {
-  "count": 17,
+  "count": 21,
   "sample_fields": {
    "channel": [
     {
@@ -55,10 +55,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/kool/Xeonz20122026.mp3"
+  "sample_url": "https://replay.rinse.fm/kool/L-Side221226.mp3"
  },
  "swu": {
-  "count": 109,
+  "count": 110,
   "sample_fields": {
    "channel": [
     {
@@ -84,10 +84,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/swu/KloseOne261223.mp3"
+  "sample_url": "https://replay.rinse.fm/swu/KaotikKartel201226.mp3"
  },
  "uk": {
-  "count": 25,
+  "count": 29,
   "sample_fields": {
    "channel": [
     {
@@ -113,6 +113,6 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/uk/Donsurf211226.mp3"
+  "sample_url": "https://replay.rinse.fm/uk/DyedSoundorom221226.mp3"
  }
 }
