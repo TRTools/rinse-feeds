@@ -8,66 +8,52 @@
     "channelColour": [
      {
       "__typename": "colour_Entry",
-      "id": "1164956",
-      "slug": "kool-red",
-      "title": "Kool Red"
+      "id": "95198",
+      "slug": "rinse-cyan",
+      "title": "Rinse Cyan"
      }
     ],
-    "channelLaunchDateTime": "2023-04-23T11:00:00+00:00",
+    "channelLaunchDateTime": null,
     "channelPagePreviewDateTime": null,
     "defaultTimezoneOffset": "Europe/London",
-    "extract": null,
-    "id": "946125",
+    "extract": "Live from London",
+    "id": "35",
     "isPermanentChannel": true,
-    "lft": 10,
-    "slug": "kool",
-    "streamerMountPoint": "https://admin.stream.rinse.fm/proxy/kool/stream",
-    "title": "Kool FM"
+    "lft": 2,
+    "slug": "uk",
+    "streamerMountPoint": "https://admin.stream.rinse.fm/proxy/rinse_uk/stream",
+    "title": "UK"
    }
   ],
   "displayTitle": null,
-  "episodeDate": "2026-12-22T00:00:00+00:00",
-  "episodeLength": 120,
-  "episodeTime": "2026-12-22T21:00:00+00:00",
-  "extract": "L-Side playing some fresh & favorites D&B",
+  "episodeDate": "2026-12-23T00:00:00+00:00",
+  "episodeLength": 60,
+  "episodeTime": "2026-12-23T23:00:00+00:00",
+  "extract": "shekdash guides you on this final sonic journey of the year.",
   "featuredImage": [
    {
     "__typename": "media_Asset",
-    "filename": "WhatsApp-Image-2026-12-19-at-11.11.27-Leonardo-Silva.jpeg",
+    "filename": "BDA938AB-7C9A-4E5F-82F2-0B503E26CBD5-Shek-Ahmed-Jarrett.JPG",
     "focalPoint": [
      0.5,
      0.5
     ],
     "hasFocalPoint": false,
-    "height": 960,
-    "width": 1440
+    "height": 3088,
+    "width": 2316
    }
   ],
-  "fileUrl": "https://replay.rinse.fm/kool/L-Side221226.mp3",
+  "fileUrl": "https://replay.rinse.fm/uk/Shekdash231226.mp3",
   "genreTag": [
    {
     "__typename": "genre_Tag",
     "isFeaturedTag": true,
     "isVisibleTag": true,
-    "slug": "dnb",
-    "title": "Drum & Bass"
-   },
-   {
-    "__typename": "genre_Tag",
-    "isFeaturedTag": false,
-    "isVisibleTag": false,
-    "slug": "liquid",
-    "title": "Liquid"
-   },
-   {
-    "__typename": "genre_Tag",
-    "isFeaturedTag": false,
-    "isVisibleTag": false,
-    "slug": "rolllers",
-    "title": "Rolllers"
+    "slug": "techno",
+    "title": "Techno"
    }
   ],
-  "id": "2335152",
+  "id": "2336169",
   "isRebroadcast": false,
   "originalEpisode": [],
   "parentShow": [
@@ -76,53 +62,48 @@
     "channel": [
      {
       "__typename": "channel_channel_Entry",
-      "slug": "kool"
+      "slug": "uk"
      }
     ],
     "defaultEpisodeImage": [],
-    "extract": "Join L-Side for a journey through the best of Drum & Bass, featuring brand-new releases, exclusive dubplates, and timeless classics. Tune in for the heavy beats and fresh sounds",
+    "extract": "shekdash on Rinse FM. Techno with no apologies and nowhere to be.",
     "featuredImage": [
      {
       "__typename": "media_Asset",
-      "filename": "DSC1616-Edit-2-Leonardo-Silva.jpg",
+      "filename": "C35E3CF1-EE59-4476-849D-959B89DC023B-1-Shek-Ahmed-Jarrett.JPG",
       "focalPoint": [
        0.5,
        0.5
       ],
       "hasFocalPoint": false,
-      "height": 7952,
-      "width": 5304
+      "height": 6000,
+      "width": 4000
      }
     ],
     "genreTag": [
      {
       "__typename": "genre_Tag",
-      "slug": "jungle",
-      "title": "Jungle"
+      "slug": "techno",
+      "title": "Techno"
      },
      {
       "__typename": "genre_Tag",
-      "slug": "rollers",
-      "title": "Rollers"
-     },
-     {
-      "__typename": "genre_Tag",
-      "slug": "liquid",
-      "title": "Liquid"
+      "slug": "electronic",
+      "title": "Electronic"
      }
     ],
-    "id": "2310021",
+    "id": "2154056",
     "showStatus": "highlighted",
-    "slug": "l-side",
-    "title": "L-Side",
-    "url": "https://admin.rinse.fm/shows/l-side"
+    "slug": "shekdash",
+    "title": "shekdash",
+    "url": "https://admin.rinse.fm/shows/shekdash"
    }
   ],
-  "slug": "l-side-22-12-2026-2100",
+  "slug": "shekdash-23-12-2026-2300",
   "subtitle": null,
-  "title": "L-Side - 22/12/2026 - 21:00",
+  "title": "shekdash - 23/12/2026 - 23:00",
   "youtubeStreamUrl": null
  },
- "image": "https://image.rinse.fm/_/WhatsApp-Image-2026-12-19-at-11.11.27-Leonardo-Silva.jpeg",
+ "image": "https://image.rinse.fm/_/BDA938AB-7C9A-4E5F-82F2-0B503E26CBD5-Shek-Ahmed-Jarrett.JPG",
  "image_found_at": ".featuredImage.filename"
 }

@@ -12,6 +12,36 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/kool.jpg?v=33b207a6</url><title>Kool FM</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/kool.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>SETTLE DOWN - 23/12/2026 - 23:00</title>
+<description>Kool FM, broadcast 23 Dec 2026 23:00</description>
+<enclosure url="https://replay.rinse.fm/kool/SettleDown231226_.mp3" length="288429164" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288429164</guid>
+<pubDate>Wed, 23 Dec 2026 23:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Greg-Settle-Down-12-greg-hepworth.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Space Cadet - 23/12/2026 - 21:00</title>
+<description>Kool FM, broadcast 23 Dec 2026 21:00</description>
+<enclosure url="https://replay.rinse.fm/kool/SpaceCadet231226.mp3" length="288504467" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288504467</guid>
+<pubDate>Wed, 23 Dec 2026 21:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/20200715-Redeyes-SelfPortrait-64-break-circle.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Bryan Gee - 23/12/2026 - 19:00</title>
+<description>Kool FM, broadcast 23 Dec 2026 19:00</description>
+<enclosure url="https://replay.rinse.fm/kool/BryanGee231226.mp3" length="288410351" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288410351</guid>
+<pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Bryan-Gee-April-2023_22.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>L-Side - 22/12/2026 - 21:00</title>
 <description>Kool FM, broadcast 22 Dec 2026 21:00. Drum &amp; Bass, Liquid, Rolllers</description>
 <enclosure url="https://replay.rinse.fm/kool/L-Side221226.mp3" length="288516953" type="audio/mpeg"/>
@@ -193,13 +223,13 @@
 </item>
 <item>
 <title>Metalheadz - 17/12/2026 - 19:00</title>
-<description>Kool FM, broadcast 17 Dec 2026 19:00</description>
+<description>Kool FM, broadcast 17 Dec 2026 19:00. Drum &amp; Bass, Jungle</description>
 <enclosure url="https://replay.rinse.fm/kool/Metalheadz171226.mp3" length="289212929" type="audio/mpeg"/>
 <guid isPermaLink="false">rinse-size-289212929</guid>
 <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
 <itunes:author>Kool FM</itunes:author>
 <itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Metalheadz_Press-Shot_1600x900.png?w=1400&amp;h=1400&amp;fit=crop"/>
+<itunes:image href="https://image.rinse.fm/_/Press-shot-Tom-Dagless.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 <item>
 <title>Benny V - 17/12/2026 - 17:00</title>
@@ -2979,36 +3009,6 @@
 <itunes:author>Kool FM</itunes:author>
 <itunes:duration>7200</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/Man-dem-kol-oct-inside-Phil-Stanley.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>OS:MAN - 02/10/2026 - 21:00</title>
-<description>Kool FM, broadcast 02 Oct 2026 21:00. Jungle, Drum &amp; Bass, Hardcore</description>
-<enclosure url="https://replay.rinse.fm/kool/OSMAN021026.mp3" length="288588073" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288588073</guid>
-<pubDate>Fri, 02 Oct 2026 21:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/mix-man-Jake-Osman.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Monaghan - 02/10/2026 - 17:00</title>
-<description>Kool FM, broadcast 02 Oct 2026 17:00. Drum &amp; Bass, Liquid, Jungle</description>
-<enclosure url="https://replay.rinse.fm/kool/Monaghan021026.mp3" length="288540653" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288540653</guid>
-<pubDate>Fri, 02 Oct 2026 17:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/LIAM-OTB_DSC047481633016875729-Liam-Monaghan_2026-10-01-152532_ioie.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Ibiza Records Show - 02/10/2026 - 16:00</title>
-<description>Kool FM, broadcast 02 Oct 2026 16:00</description>
-<enclosure url="https://replay.rinse.fm/kool/IbizaRecordsShow021026.mp3" length="143306532" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-143306532</guid>
-<pubDate>Fri, 02 Oct 2026 16:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Paul-Ibiza-April-2023.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

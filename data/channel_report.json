@@ -1,6 +1,6 @@
 {
  "france": {
-  "count": 33,
+  "count": 30,
   "sample_fields": {
    "channel": [
     {
@@ -26,10 +26,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/france/Carinkelly221226(VBR).mp3"
+  "sample_url": "https://replay.rinse.fm/france/Kokoprisciinvite221226(320).mp3"
  },
  "kool": {
-  "count": 21,
+  "count": 24,
   "sample_fields": {
    "channel": [
     {
@@ -55,10 +55,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/kool/L-Side221226.mp3"
+  "sample_url": "https://replay.rinse.fm/kool/SettleDown231226_.mp3"
  },
  "swu": {
-  "count": 110,
+  "count": 115,
   "sample_fields": {
    "channel": [
     {
@@ -84,10 +84,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/swu/KaotikKartel201226.mp3"
+  "sample_url": "https://replay.rinse.fm/swu/KloseOne261223.mp3"
  },
  "uk": {
-  "count": 29,
+  "count": 39,
   "sample_fields": {
    "channel": [
     {
@@ -113,6 +113,6 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/uk/DyedSoundorom221226.mp3"
+  "sample_url": "https://replay.rinse.fm/uk/Shekdash231226.mp3"
  }
 }

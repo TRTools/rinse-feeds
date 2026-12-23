@@ -12,6 +12,25 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/france.jpg?v=423662cb</url><title>Rinse France</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/france.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Feadz - 23/12/2026 - 18:00</title>
+<description>Rinse France, broadcast 23 Dec 2026 18:00. Electronic, Experimental, Dance</description>
+<enclosure url="https://replay.rinse.fm/france/FEADZ231226(320).mp3" length="137442398" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-137442398</guid>
+<pubDate>Wed, 23 Dec 2026 18:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/FDZ-AT-RNS-jpg-FEADZ.png?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Naomi - 23/12/2026 - 17:00</title>
+<description>Rinse France, broadcast 23 Dec 2026 17:00</description>
+<enclosure url="https://replay.rinse.fm/france/NaomiinviteRomsy241226(320).mp3" length="21203136" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-21203136</guid>
+<pubDate>Wed, 23 Dec 2026 17:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+</item>
+<item>
 <title>carin kelly - 22/12/2026 - 20:00</title>
 <description>Rinse France, broadcast 22 Dec 2026 20:00</description>
 <enclosure url="https://replay.rinse.fm/france/Carinkelly221226(VBR).mp3" length="143686927" type="audio/mpeg"/>
@@ -2985,26 +3004,6 @@
 <itunes:author>Rinse France</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/Petite-mort-Octobre-2026-Charlotte-Bouchoux.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>TTristana - 15/10/2026 - 18:00</title>
-<description>Rinse France, broadcast 15 Oct 2026 18:00. Breakbeat, Techno, Bass</description>
-<enclosure url="https://replay.rinse.fm/france/TTristanaB2BSaturday26151026(VBR).mp3" length="122986804" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-122986804</guid>
-<pubDate>Thu, 15 Oct 2026 18:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/TTRistana.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>ERNA - 15/10/2026 - 17:00</title>
-<description>Rinse France, broadcast 15 Oct 2026 17:00. Latin, Techno, Ekectronic</description>
-<enclosure url="https://replay.rinse.fm/france/ErnaSIDEQUESTavecTEDESCO150926(320).mp3" length="95068646" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-95068646</guid>
-<pubDate>Thu, 15 Oct 2026 17:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/ab9d462b-51c3-4c16-b53f-31d734d5936d.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>
