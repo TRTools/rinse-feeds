@@ -12,6 +12,56 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/swu.jpg?v=349c5b9a</url><title>SWU FM</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/swu.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>SWU Christmas Specials - 24/12/2026 - 23:00</title>
+<description>SWU FM, broadcast 24 Dec 2026 23:00</description>
+<enclosure url="https://replay.rinse.fm/swu/Jon1stTX221224_FINAL.mp3" length="144010625" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144010625</guid>
+<pubDate>Thu, 24 Dec 2026 23:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Jon1st.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>SWU Christmas Specials - 24/12/2026 - 22:00</title>
+<description>SWU FM, broadcast 24 Dec 2026 22:00</description>
+<enclosure url="https://replay.rinse.fm/swu/TheLibrarian221224.mp3" length="144010823" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144010823</guid>
+<pubDate>Thu, 24 Dec 2026 22:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Librarian.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>SWU Christmas Specials - 24/12/2026 - 16:00</title>
+<description>SWU FM, broadcast 24 Dec 2026 16:00</description>
+<enclosure url="https://replay.rinse.fm/swu/DJDieGutterfunkP2_131223.mp3" length="288010427" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288010427</guid>
+<pubDate>Thu, 24 Dec 2026 16:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/DJ-Die-Feb-2026.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>SWU Christmas Specials - 24/12/2026 - 14:00</title>
+<description>SWU FM, broadcast 24 Dec 2026 14:00</description>
+<enclosure url="https://replay.rinse.fm/swu/DJDieGutterfunkP1_131223.mp3" length="288010412" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288010412</guid>
+<pubDate>Thu, 24 Dec 2026 14:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/KoLAB-Studios-Alastair-BrookesWeTheRide-BTS202056.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>SWU Christmas Specials - 24/12/2026 - 00:00</title>
+<description>SWU FM, broadcast 24 Dec 2026 00:00</description>
+<enclosure url="https://replay.rinse.fm/swu/ReaPresentsNeffaT121224.mp3" length="144010813" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144010813</guid>
+<pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Neffa-T-Press-Shot.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>SWU Christmas Specials - 23/12/2026 - 23:00</title>
 <description>SWU FM, broadcast 23 Dec 2026 23:00</description>
 <enclosure url="https://replay.rinse.fm/swu/oblig181223.mp3" length="144039731" type="audio/mpeg"/>
@@ -2960,56 +3010,6 @@
 <itunes:author>SWU FM</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/HIJINX-JUNE23.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>OH91 - 10/10/2026 - 16:00</title>
-<description>SWU FM, broadcast 10 Oct 2026 16:00. Grime, Dubstep, Bass</description>
-<enclosure url="https://replay.rinse.fm/swu/0H91CocoDubz101026.mp3" length="144010908" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-144010908</guid>
-<pubDate>Sat, 10 Oct 2026 16:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/OH91.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Amity - 10/10/2026 - 14:00</title>
-<description>SWU FM, broadcast 10 Oct 2026 14:00. House, Techno, Experimental</description>
-<enclosure url="https://replay.rinse.fm/swu/AmityClub101026.mp3" length="141562612" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-141562612</guid>
-<pubDate>Sat, 10 Oct 2026 14:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/IMG_1804-Amity-Club.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Ternion Sound - 09/10/2026 - 23:00</title>
-<description>SWU FM, broadcast 09 Oct 2026 23:00. Dubstep, Bass</description>
-<enclosure url="https://replay.rinse.fm/swu/TernionSound240325.mp3" length="288009879" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288009879</guid>
-<pubDate>Fri, 09 Oct 2026 23:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Ternion-Sound_MARCH_2025.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Headset with Skillis - 09/10/2026 - 21:00</title>
-<description>SWU FM, broadcast 09 Oct 2026 21:00. Bass, House, Dubstep</description>
-<enclosure url="https://replay.rinse.fm/swu/Skillis091026FIX.mp3" length="288010303" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288010303</guid>
-<pubDate>Fri, 09 Oct 2026 21:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Skillis_OCT_2026.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Lily Huu - 09/10/2026 - 18:00</title>
-<description>SWU FM, broadcast 09 Oct 2026 18:00. Dubstep, Bass, Electronic</description>
-<enclosure url="https://replay.rinse.fm/swu/LilyHuu091026.mp3" length="133460106" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-133460106</guid>
-<pubDate>Fri, 09 Oct 2026 18:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Lily-Huu_July_2025_2025-10-01-131402_wyro.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

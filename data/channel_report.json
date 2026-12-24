@@ -1,6 +1,6 @@
 {
  "france": {
-  "count": 30,
+  "count": 26,
   "sample_fields": {
    "channel": [
     {
@@ -26,10 +26,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/france/Kokoprisciinvite221226(320).mp3"
+  "sample_url": "https://replay.rinse.fm/france/TONAK-fm_w-ctrlzora_241226(VBR).mp3"
  },
  "kool": {
-  "count": 24,
+  "count": 31,
   "sample_fields": {
    "channel": [
     {
@@ -55,10 +55,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/kool/SettleDown231226_.mp3"
+  "sample_url": "https://replay.rinse.fm/kool/CPTN18122026.mp3"
  },
  "swu": {
-  "count": 115,
+  "count": 111,
   "sample_fields": {
    "channel": [
     {
@@ -84,7 +84,7 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/swu/KloseOne261223.mp3"
+  "sample_url": "https://replay.rinse.fm/swu/Jon1stTX221224_FINAL.mp3"
  },
  "uk": {
   "count": 39,
@@ -113,6 +113,6 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/uk/Shekdash231226.mp3"
+  "sample_url": "https://replay.rinse.fm/uk/Anastazja241225.mp3"
  }
 }

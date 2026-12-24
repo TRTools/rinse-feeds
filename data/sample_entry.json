@@ -8,52 +8,54 @@
     "channelColour": [
      {
       "__typename": "colour_Entry",
-      "id": "95198",
-      "slug": "rinse-cyan",
-      "title": "Rinse Cyan"
+      "id": "95203",
+      "slug": "rinse-steel",
+      "title": "Rinse Steel"
      }
     ],
     "channelLaunchDateTime": null,
     "channelPagePreviewDateTime": null,
-    "defaultTimezoneOffset": "Europe/London",
-    "extract": "Live from London",
-    "id": "35",
+    "defaultTimezoneOffset": "Europe/Paris",
+    "extract": "France Extract",
+    "id": "32",
     "isPermanentChannel": true,
-    "lft": 2,
-    "slug": "uk",
-    "streamerMountPoint": "https://admin.stream.rinse.fm/proxy/rinse_uk/stream",
-    "title": "UK"
+    "lft": 4,
+    "slug": "france",
+    "streamerMountPoint": "https://radio10.pro-fhi.net/flux-trmqtiat/stream",
+    "title": "France"
    }
   ],
-  "displayTitle": null,
-  "episodeDate": "2026-12-23T00:00:00+00:00",
-  "episodeLength": 60,
-  "episodeTime": "2026-12-23T23:00:00+00:00",
-  "extract": "shekdash guides you on this final sonic journey of the year.",
-  "featuredImage": [
-   {
-    "__typename": "media_Asset",
-    "filename": "BDA938AB-7C9A-4E5F-82F2-0B503E26CBD5-Shek-Ahmed-Jarrett.JPG",
-    "focalPoint": [
-     0.5,
-     0.5
-    ],
-    "hasFocalPoint": false,
-    "height": 3088,
-    "width": 2316
-   }
-  ],
-  "fileUrl": "https://replay.rinse.fm/uk/Shekdash231226.mp3",
+  "displayTitle": "W/ctrlzora",
+  "episodeDate": "2026-12-24T00:00:00+00:00",
+  "episodeLength": 120,
+  "episodeTime": "2026-12-24T15:00:00+00:00",
+  "extract": null,
+  "featuredImage": [],
+  "fileUrl": "https://replay.rinse.fm/france/TONAK-fm_w-ctrlzora_241226(VBR).mp3",
   "genreTag": [
+   {
+    "__typename": "genre_Tag",
+    "isFeaturedTag": false,
+    "isVisibleTag": false,
+    "slug": "deep-house",
+    "title": "Deep House"
+   },
+   {
+    "__typename": "genre_Tag",
+    "isFeaturedTag": false,
+    "isVisibleTag": false,
+    "slug": "talk",
+    "title": "Talk"
+   },
    {
     "__typename": "genre_Tag",
     "isFeaturedTag": true,
     "isVisibleTag": true,
-    "slug": "techno",
-    "title": "Techno"
+    "slug": "house",
+    "title": "House"
    }
   ],
-  "id": "2336169",
+  "id": "2334344",
   "isRebroadcast": false,
   "originalEpisode": [],
   "parentShow": [
@@ -62,48 +64,37 @@
     "channel": [
      {
       "__typename": "channel_channel_Entry",
-      "slug": "uk"
+      "slug": "france"
      }
     ],
     "defaultEpisodeImage": [],
-    "extract": "shekdash on Rinse FM. Techno with no apologies and nowhere to be.",
+    "extract": null,
     "featuredImage": [
      {
       "__typename": "media_Asset",
-      "filename": "C35E3CF1-EE59-4476-849D-959B89DC023B-1-Shek-Ahmed-Jarrett.JPG",
+      "filename": "Cover-Rinse_2025-09-01-133646_spsm.png",
       "focalPoint": [
        0.5,
        0.5
       ],
       "hasFocalPoint": false,
-      "height": 6000,
-      "width": 4000
+      "height": 3000,
+      "width": 8880
      }
     ],
-    "genreTag": [
-     {
-      "__typename": "genre_Tag",
-      "slug": "techno",
-      "title": "Techno"
-     },
-     {
-      "__typename": "genre_Tag",
-      "slug": "electronic",
-      "title": "Electronic"
-     }
-    ],
-    "id": "2154056",
-    "showStatus": "highlighted",
-    "slug": "shekdash",
-    "title": "shekdash",
-    "url": "https://admin.rinse.fm/shows/shekdash"
+    "genreTag": [],
+    "id": "1795913",
+    "showStatus": "hidden",
+    "slug": "tonak-fm",
+    "title": "TONAK.fm",
+    "url": "https://admin.rinse.fm/shows/tonak-fm"
    }
   ],
-  "slug": "shekdash-23-12-2026-2300",
+  "slug": "tonak-fm-24-12-2026-1400",
   "subtitle": null,
-  "title": "shekdash - 23/12/2026 - 23:00",
+  "title": "TONAK.fm - 24/12/2026 - 15:00",
   "youtubeStreamUrl": null
  },
- "image": "https://image.rinse.fm/_/BDA938AB-7C9A-4E5F-82F2-0B503E26CBD5-Shek-Ahmed-Jarrett.JPG",
- "image_found_at": ".featuredImage.filename"
+ "image": "https://image.rinse.fm/_/Cover-Rinse_2025-09-01-133646_spsm.png",
+ "image_found_at": ".parentShow.featuredImage.filename"
 }

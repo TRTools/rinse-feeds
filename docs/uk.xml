@@ -12,6 +12,46 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/uk.jpg?v=543baf20</url><title>Rinse FM</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/uk.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Wisdom Teeth - 24/12/2026 - 23:00</title>
+<description>Rinse FM, broadcast 24 Dec 2026 23:00</description>
+<enclosure url="https://replay.rinse.fm/uk/FactaKLone291224.mp3" length="143798380" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-143798380</guid>
+<pubDate>Thu, 24 Dec 2026 23:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/image5.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Dance Regular - 24/12/2026 - 13:00</title>
+<description>Rinse FM, broadcast 24 Dec 2026 13:00</description>
+<enclosure url="https://replay.rinse.fm/uk/DanceRegular241222.mp3" length="574395136" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-574395136</guid>
+<pubDate>Thu, 24 Dec 2026 13:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>14400</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Webite-Episode-_No-Text-Overlayed_-Square_JC_2022-12-28-182120_haga.png?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Anastazja - 24/12/2026 - 12:00</title>
+<description>Rinse FM, broadcast 24 Dec 2026 12:00. House, Dance, Electronic</description>
+<enclosure url="https://replay.rinse.fm/uk/Anastazja241225.mp3" length="288009859" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288009859</guid>
+<pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/WhatsApp-Image-2025-12-05-at-17.01.25-Charley-Read.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Camille Munn - 24/12/2026 - 09:00</title>
+<description>Rinse FM, broadcast 24 Dec 2026 09:00. Reggae, Soul</description>
+<enclosure url="https://replay.rinse.fm/uk/CamilleMunn221225.mp3" length="144339957" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144339957</guid>
+<pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/188B6A15-793F-45E1-A920-B1A88AE49A78.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>shekdash - 23/12/2026 - 23:00</title>
 <description>Rinse FM, broadcast 23 Dec 2026 23:00. Techno</description>
 <enclosure url="https://replay.rinse.fm/uk/Shekdash231226.mp3" length="144381617" type="audio/mpeg"/>
@@ -49,6 +89,7 @@
 <pubDate>Wed, 23 Dec 2026 18:00:00 +0000</pubDate>
 <itunes:author>Rinse FM</itunes:author>
 <itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/VD-Ines-Presspics-3-Ines-Rau.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 <item>
 <title>Jasper James - 23/12/2026 - 14:00</title>
@@ -2969,46 +3010,6 @@
 <itunes:author>Rinse FM</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/Lila-October-2023.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>OSSX - 02/11/2026 - 23:00</title>
-<description>Rinse FM, broadcast 02 Nov 2026 23:00. House, Dance</description>
-<enclosure url="https://replay.rinse.fm/uk/OSSX021126.mp3" length="287536448" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-287536448</guid>
-<pubDate>Mon, 02 Nov 2026 23:00:00 +0000</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/IMG_2387-chris-equiss.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>re:lax - 02/11/2026 - 18:00</title>
-<description>Rinse FM, broadcast 02 Nov 2026 18:00. Dub, Dancehall, Hip-Hop</description>
-<enclosure url="https://replay.rinse.fm/uk/relax021126.mp3" length="144092211" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-144092211</guid>
-<pubDate>Mon, 02 Nov 2026 18:00:00 +0000</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/image_2023-10-26-081020_fzqc.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Delilah - 02/11/2026 - 17:00</title>
-<description>Rinse FM, broadcast 02 Nov 2026 17:00. Techno</description>
-<enclosure url="https://replay.rinse.fm/uk/Delilah021126.mp3" length="145108245" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-145108245</guid>
-<pubDate>Mon, 02 Nov 2026 17:00:00 +0000</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Delilah-35mm-05-Delilah-Saxena.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Charles Green - 02/11/2026 - 14:00</title>
-<description>Rinse FM, broadcast 02 Nov 2026 14:00. Techno, Electronic</description>
-<enclosure url="https://replay.rinse.fm/uk/CharlesGreen021126.mp3" length="144265393" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-144265393</guid>
-<pubDate>Mon, 02 Nov 2026 14:00:00 +0000</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/881746797_18654512083023079_3779336856363070393_n-Charles-Green.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

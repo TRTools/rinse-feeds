@@ -12,6 +12,16 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/france.jpg?v=423662cb</url><title>Rinse France</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/france.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>TONAK.fm - 24/12/2026 - 15:00</title>
+<description>Rinse France, broadcast 24 Dec 2026 15:00. Deep House, Talk, House</description>
+<enclosure url="https://replay.rinse.fm/france/TONAK-fm_w-ctrlzora_241226(VBR).mp3" length="266776949" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-266776949</guid>
+<pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Cover-Rinse_2025-09-01-133646_spsm.png?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>Feadz - 23/12/2026 - 18:00</title>
 <description>Rinse France, broadcast 23 Dec 2026 18:00. Electronic, Experimental, Dance</description>
 <enclosure url="https://replay.rinse.fm/france/FEADZ231226(320).mp3" length="137442398" type="audio/mpeg"/>
@@ -2994,16 +3004,6 @@
 <itunes:author>Rinse France</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/C-LAZE.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Soeurs Malsaines - 15/10/2026 - 19:00</title>
-<description>Rinse France, broadcast 15 Oct 2026 19:00. Techno</description>
-<enclosure url="https://replay.rinse.fm/france/SoeursMalsainesPetitemort151026(VBR).mp3" length="132525046" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-132525046</guid>
-<pubDate>Thu, 15 Oct 2026 19:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Petite-mort-Octobre-2026-Charlotte-Bouchoux.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

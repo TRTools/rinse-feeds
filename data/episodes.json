@@ -8154,6 +8154,19 @@
   "size": 121075221,
   "title": "Tijolo Records - 20/06/2026 - 19:00"
  },
+ "https://replay.rinse.fm/france/TONAK-fm_w-ctrlzora_241226(VBR).mp3": {
+  "channel": "france",
+  "date": "2026-12-24T15:00:00+00:00",
+  "genres": [
+   "Deep House",
+   "Talk",
+   "House"
+  ],
+  "image": "https://image.rinse.fm/_/Cover-Rinse_2025-09-01-133646_spsm.png",
+  "minutes": 120,
+  "size": 266776949,
+  "title": "TONAK.fm - 24/12/2026 - 15:00"
+ },
  "https://replay.rinse.fm/france/TONAK.fm250626(VBR).mp3": {
   "channel": "france",
   "date": "2026-06-25T14:00:00+01:00",
@@ -11403,8 +11416,12 @@
  "https://replay.rinse.fm/kool/BryanGee231226.mp3": {
   "channel": "kool",
   "date": "2026-12-23T19:00:00+00:00",
-  "genres": [],
-  "image": "https://image.rinse.fm/_/Bryan-Gee-April-2023_22.jpg",
+  "genres": [
+   "Drum & Bass",
+   "Jungle",
+   "Liquid"
+  ],
+  "image": "https://image.rinse.fm/_/IMG_3883-BRYAN-GEE.JPG",
   "minutes": 120,
   "size": 288410351,
   "title": "Bryan Gee - 23/12/2026 - 19:00"
@@ -12418,6 +12435,15 @@
   "size": 286792776,
   "title": "DJ Hype - 24/09/2026 - 19:00"
  },
+ "https://replay.rinse.fm/kool/DJHype251225.mp3": {
+  "channel": "kool",
+  "date": "2026-12-24T17:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/DJ-Hype-April-2023_2.jpeg",
+  "minutes": 120,
+  "size": 289591829,
+  "title": "DJ Hype - 24/12/2026 - 17:00"
+ },
  "https://replay.rinse.fm/kool/DJHype261126.mp3": {
   "channel": "kool",
   "date": "2026-11-26T19:00:00+00:00",
@@ -12968,6 +12994,19 @@
   "size": 288562613,
   "title": "Devious D - 27/09/2026 - 14:00"
  },
+ "https://replay.rinse.fm/kool/Dogger&Mindstate251225.mp3": {
+  "channel": "kool",
+  "date": "2026-12-24T21:00:00+00:00",
+  "genres": [
+   "Drum & Bass",
+   "Liquid",
+   "Jungle"
+  ],
+  "image": "https://image.rinse.fm/_/WhatsApp-Image-2025-12-24-at-13.58.59-paasonic.jpeg",
+  "minutes": 60,
+  "size": 144508200,
+  "title": "Precinct Show with Dogger - 24/12/2026 - 21:00"
+ },
  "https://replay.rinse.fm/kool/Eastman020826.mp3": {
   "channel": "kool",
   "date": "2026-08-02T10:00:00+01:00",
@@ -13102,6 +13141,15 @@
   "minutes": 120,
   "size": 355322115,
   "title": "Eastman - 24/08/2025 - 10:00"
+ },
+ "https://replay.rinse.fm/kool/Eastman251223.mp3": {
+  "channel": "kool",
+  "date": "2026-12-24T10:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Eastman-April-2023.jpeg",
+  "minutes": 120,
+  "size": 173010802,
+  "title": "Eastman - 24/12/2026 - 10:00"
  },
  "https://replay.rinse.fm/kool/Eastman270926.mp3": {
   "channel": "kool",
@@ -14772,6 +14820,19 @@
   "size": 175343728,
   "title": "Kara - 21/11/2026 - 21:00"
  },
+ "https://replay.rinse.fm/kool/Kara251225.mp3": {
+  "channel": "kool",
+  "date": "2026-12-24T22:00:00+00:00",
+  "genres": [
+   "Drum & Bass",
+   "Jungle",
+   "Oldskool"
+  ],
+  "image": "https://image.rinse.fm/_/DSC_0416-copy-Kara-Foundation.jpg",
+  "minutes": 60,
+  "size": 144517294,
+  "title": "Kara - 24/12/2026 - 22:00"
+ },
  "https://replay.rinse.fm/kool/Klute20526.mp3": {
   "channel": "kool",
   "date": "2026-06-22T23:00:00+01:00",
@@ -15609,6 +15670,18 @@
   "size": 290307713,
   "title": "Metalheadz - 31/07/2026 - 19:00"
  },
+ "https://replay.rinse.fm/kool/MetalheadzTX281223FINAL.mp3": {
+  "channel": "kool",
+  "date": "2026-12-24T19:00:00+00:00",
+  "genres": [
+   "Drum & Bass",
+   "Jungle"
+  ],
+  "image": "https://image.rinse.fm/_/bailey-final-Tom-Dagless.jpg",
+  "minutes": 120,
+  "size": 172562809,
+  "title": "Metalheadz - 24/12/2026 - 19:00"
+ },
  "https://replay.rinse.fm/kool/MetalheadzWithDunkAndCounterCulture151026.mp3": {
   "channel": "kool",
   "date": "2026-10-15T19:00:00+01:00",
@@ -16430,6 +16503,18 @@
   "minutes": 120,
   "size": 287229364,
   "title": "Planet Wax - 07/08/2026 - 19:00"
+ },
+ "https://replay.rinse.fm/kool/PlanetWax241225.mp3": {
+  "channel": "kool",
+  "date": "2026-12-24T12:00:00+00:00",
+  "genres": [
+   "Drum & Bass",
+   "Jungle"
+  ],
+  "image": "https://image.rinse.fm/_/20251219_153936-Chris-Dexta.jpg",
+  "minutes": 120,
+  "size": 288264519,
+  "title": "Planet Wax - 24/12/2026 - 12:00"
  },
  "https://replay.rinse.fm/kool/PressureX020826.mp3": {
   "channel": "kool",
@@ -18155,6 +18240,18 @@
   "size": 279238302,
   "title": "VXRGO - 18/09/2026 - 19:00"
  },
+ "https://replay.rinse.fm/kool/VXRGO18122026.mp3": {
+  "channel": "kool",
+  "date": "2026-12-18T19:00:00+00:00",
+  "genres": [
+   "Jungle",
+   "Drum & Bass"
+  ],
+  "image": "https://image.rinse.fm/_/IMG_2478-Monique-Wilson.jpeg",
+  "minutes": 120,
+  "size": 288155606,
+  "title": "VXRGO - 18/12/2026 - 19:00"
+ },
  "https://replay.rinse.fm/kool/VXRGO181226_.mp3": {
   "channel": "kool",
   "date": "2026-12-18T19:00:00+00:00",
@@ -18549,6 +18646,19 @@
   "size": 288370732,
   "title": "Zar - 14/08/2026 - 23:00"
  },
+ "https://replay.rinse.fm/kool/Zar241225.mp3": {
+  "channel": "kool",
+  "date": "2026-12-24T14:00:00+00:00",
+  "genres": [
+   "Drum & Bass",
+   "Liquid",
+   "Hip-Hop"
+  ],
+  "image": "https://image.rinse.fm/_/Zar-b2b-Swampman-Pierluigi-Zardetto.jpg",
+  "minutes": 60,
+  "size": 144384615,
+  "title": "Zar - 24/12/2026 - 14:00"
+ },
  "https://replay.rinse.fm/kool/basicrecords20122026.mp3": {
   "channel": "kool",
   "date": "2026-12-20T17:00:00+00:00",
@@ -18881,6 +18991,24 @@
   "minutes": 120,
   "size": 288009898,
   "title": "A For Alpha - 29/07/2026 - 19:00"
+ },
+ "https://replay.rinse.fm/swu/AGandFriendsPart1221224.mp3": {
+  "channel": "swu",
+  "date": "2026-12-24T18:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Addison-Groove-March-2023.jpg",
+  "minutes": 120,
+  "size": 288010366,
+  "title": "SWU Christmas Specials - 24/12/2026 - 18:00"
+ },
+ "https://replay.rinse.fm/swu/AGandFriendsPart2221224.mp3": {
+  "channel": "swu",
+  "date": "2026-12-24T20:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Addison-Groove-March-2023.jpg",
+  "minutes": 120,
+  "size": 288010382,
+  "title": "SWU Christmas Specials - 24/12/2026 - 20:00"
  },
  "https://replay.rinse.fm/swu/ALYAL081026.mp3": {
   "channel": "swu",
@@ -21319,6 +21447,24 @@
   "minutes": 120,
   "size": 288011052,
   "title": "DJ Die presents GutterFunk - 22/07/2026 - 19:00"
+ },
+ "https://replay.rinse.fm/swu/DJDieGutterfunkP1_131223.mp3": {
+  "channel": "swu",
+  "date": "2026-12-24T14:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/KoLAB-Studios-Alastair-BrookesWeTheRide-BTS202056.jpg",
+  "minutes": 120,
+  "size": 288010412,
+  "title": "SWU Christmas Specials - 24/12/2026 - 14:00"
+ },
+ "https://replay.rinse.fm/swu/DJDieGutterfunkP2_131223.mp3": {
+  "channel": "swu",
+  "date": "2026-12-24T16:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/DJ-Die-Feb-2026.jpg",
+  "minutes": 120,
+  "size": 288010427,
+  "title": "SWU Christmas Specials - 24/12/2026 - 16:00"
  },
  "https://replay.rinse.fm/swu/DJDiePresGutterfunk250226.mp3": {
   "channel": "swu",
@@ -26011,6 +26157,15 @@
   "size": 288008918,
   "title": "Joeti - 12/07/2026 - 23:00"
  },
+ "https://replay.rinse.fm/swu/Jon1stTX221224_FINAL.mp3": {
+  "channel": "swu",
+  "date": "2026-12-24T23:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Jon1st.jpg",
+  "minutes": 60,
+  "size": 144010625,
+  "title": "SWU Christmas Specials - 24/12/2026 - 23:00"
+ },
  "https://replay.rinse.fm/swu/JosiDevil080926.mp3": {
   "channel": "swu",
   "date": "2026-09-08T19:00:00+01:00",
@@ -29298,6 +29453,15 @@
   "size": 288012385,
   "title": "Rea - 27/08/2026 - 19:00"
  },
+ "https://replay.rinse.fm/swu/ReaPresentsNeffaT121224.mp3": {
+  "channel": "swu",
+  "date": "2026-12-24T00:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Neffa-T-Press-Shot.jpg",
+  "minutes": 60,
+  "size": 144010813,
+  "title": "SWU Christmas Specials - 24/12/2026 - 00:00"
+ },
  "https://replay.rinse.fm/swu/Redders270923.mp3": {
   "channel": "swu",
   "date": "2026-07-09T16:00:00+01:00",
@@ -32160,6 +32324,15 @@
   "size": 288010943,
   "title": "The 3T'S - 12/08/2026 - 16:00"
  },
+ "https://replay.rinse.fm/swu/TheLibrarian221224.mp3": {
+  "channel": "swu",
+  "date": "2026-12-24T22:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Librarian.jpg",
+  "minutes": 60,
+  "size": 144010823,
+  "title": "SWU Christmas Specials - 24/12/2026 - 22:00"
+ },
  "https://replay.rinse.fm/swu/TheSauce191223.mp3": {
   "channel": "swu",
   "date": "2026-12-04T19:00:00+00:00",
@@ -34264,6 +34437,19 @@
   "size": 145735817,
   "title": "Anastazja - 14/10/2026 - 14:00"
  },
+ "https://replay.rinse.fm/uk/Anastazja241225.mp3": {
+  "channel": "uk",
+  "date": "2026-12-24T12:00:00+00:00",
+  "genres": [
+   "House",
+   "Dance",
+   "Electronic"
+  ],
+  "image": "https://image.rinse.fm/_/WhatsApp-Image-2025-12-05-at-17.01.25-Charley-Read.jpeg",
+  "minutes": 60,
+  "size": 288009859,
+  "title": "Anastazja - 24/12/2026 - 12:00"
+ },
  "https://replay.rinse.fm/uk/AngelD'lite190926.mp3": {
   "channel": "uk",
   "date": "2026-09-19T17:00:00+01:00",
@@ -35469,6 +35655,18 @@
   "minutes": 60,
   "size": 143969080,
   "title": "Camille Munn - 22/06/2026 - 11:00"
+ },
+ "https://replay.rinse.fm/uk/CamilleMunn221225.mp3": {
+  "channel": "uk",
+  "date": "2026-12-24T09:00:00+00:00",
+  "genres": [
+   "Reggae",
+   "Soul"
+  ],
+  "image": "https://image.rinse.fm/_/188B6A15-793F-45E1-A920-B1A88AE49A78.JPG",
+  "minutes": 60,
+  "size": 144339957,
+  "title": "Camille Munn - 24/12/2026 - 09:00"
  },
  "https://replay.rinse.fm/uk/CamilleMunn231126.mp3": {
   "channel": "uk",
@@ -36928,6 +37126,15 @@
   "minutes": 120,
   "size": 288362423,
   "title": "Dance Regular - 23/08/2026 - 14:00"
+ },
+ "https://replay.rinse.fm/uk/DanceRegular241222.mp3": {
+  "channel": "uk",
+  "date": "2026-12-24T13:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Webite-Episode-_No-Text-Overlayed_-Square_JC_2022-12-28-182120_haga.png",
+  "minutes": 240,
+  "size": 574395136,
+  "title": "Dance Regular - 24/12/2026 - 13:00"
  },
  "https://replay.rinse.fm/uk/DanceRegular251026.mp3": {
   "channel": "uk",
@@ -38701,6 +38908,15 @@
   "size": 285585745,
   "title": "FYI Robyn - 24/05/2026 - 09:00"
  },
+ "https://replay.rinse.fm/uk/FactaKLone291224.mp3": {
+  "channel": "uk",
+  "date": "2026-12-24T23:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/image5.jpeg",
+  "minutes": 60,
+  "size": 143798380,
+  "title": "Wisdom Teeth - 24/12/2026 - 23:00"
+ },
  "https://replay.rinse.fm/uk/Farsight301026.mp3": {
   "channel": "uk",
   "date": "2026-10-30T21:00:00+00:00",
@@ -39872,7 +40088,7 @@
   "channel": "uk",
   "date": "2026-12-23T18:00:00+00:00",
   "genres": [],
-  "image": null,
+  "image": "https://image.rinse.fm/_/VD-Ines-Presspics-3-Ines-Rau.jpeg",
   "minutes": 60,
   "size": 152201633,
   "title": "Ines Rau - 23/12/2026 - 18:00"

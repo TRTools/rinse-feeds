@@ -12,6 +12,76 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/kool.jpg?v=33b207a6</url><title>Kool FM</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/kool.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Kara - 24/12/2026 - 22:00</title>
+<description>Kool FM, broadcast 24 Dec 2026 22:00. Drum &amp; Bass, Jungle, Oldskool</description>
+<enclosure url="https://replay.rinse.fm/kool/Kara251225.mp3" length="144517294" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144517294</guid>
+<pubDate>Thu, 24 Dec 2026 22:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/DSC_0416-copy-Kara-Foundation.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Precinct Show with Dogger - 24/12/2026 - 21:00</title>
+<description>Kool FM, broadcast 24 Dec 2026 21:00. Drum &amp; Bass, Liquid, Jungle</description>
+<enclosure url="https://replay.rinse.fm/kool/Dogger&amp;Mindstate251225.mp3" length="144508200" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144508200</guid>
+<pubDate>Thu, 24 Dec 2026 21:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/WhatsApp-Image-2025-12-24-at-13.58.59-paasonic.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Metalheadz - 24/12/2026 - 19:00</title>
+<description>Kool FM, broadcast 24 Dec 2026 19:00. Drum &amp; Bass, Jungle</description>
+<enclosure url="https://replay.rinse.fm/kool/MetalheadzTX281223FINAL.mp3" length="172562809" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-172562809</guid>
+<pubDate>Thu, 24 Dec 2026 19:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/bailey-final-Tom-Dagless.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>DJ Hype - 24/12/2026 - 17:00</title>
+<description>Kool FM, broadcast 24 Dec 2026 17:00</description>
+<enclosure url="https://replay.rinse.fm/kool/DJHype251225.mp3" length="289591829" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-289591829</guid>
+<pubDate>Thu, 24 Dec 2026 17:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/DJ-Hype-April-2023_2.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Zar - 24/12/2026 - 14:00</title>
+<description>Kool FM, broadcast 24 Dec 2026 14:00. Drum &amp; Bass, Liquid, Hip-Hop</description>
+<enclosure url="https://replay.rinse.fm/kool/Zar241225.mp3" length="144384615" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144384615</guid>
+<pubDate>Thu, 24 Dec 2026 14:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Zar-b2b-Swampman-Pierluigi-Zardetto.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Planet Wax - 24/12/2026 - 12:00</title>
+<description>Kool FM, broadcast 24 Dec 2026 12:00. Drum &amp; Bass, Jungle</description>
+<enclosure url="https://replay.rinse.fm/kool/PlanetWax241225.mp3" length="288264519" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288264519</guid>
+<pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/20251219_153936-Chris-Dexta.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Eastman - 24/12/2026 - 10:00</title>
+<description>Kool FM, broadcast 24 Dec 2026 10:00</description>
+<enclosure url="https://replay.rinse.fm/kool/Eastman251223.mp3" length="173010802" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-173010802</guid>
+<pubDate>Thu, 24 Dec 2026 10:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Eastman-April-2023.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>SETTLE DOWN - 23/12/2026 - 23:00</title>
 <description>Kool FM, broadcast 23 Dec 2026 23:00</description>
 <enclosure url="https://replay.rinse.fm/kool/SettleDown231226_.mp3" length="288429164" type="audio/mpeg"/>
@@ -33,13 +103,13 @@
 </item>
 <item>
 <title>Bryan Gee - 23/12/2026 - 19:00</title>
-<description>Kool FM, broadcast 23 Dec 2026 19:00</description>
+<description>Kool FM, broadcast 23 Dec 2026 19:00. Drum &amp; Bass, Jungle, Liquid</description>
 <enclosure url="https://replay.rinse.fm/kool/BryanGee231226.mp3" length="288410351" type="audio/mpeg"/>
 <guid isPermaLink="false">rinse-size-288410351</guid>
 <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
 <itunes:author>Kool FM</itunes:author>
 <itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Bryan-Gee-April-2023_22.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+<itunes:image href="https://image.rinse.fm/_/IMG_3883-BRYAN-GEE.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 <item>
 <title>L-Side - 22/12/2026 - 21:00</title>
@@ -156,6 +226,16 @@
 <description>Kool FM, broadcast 18 Dec 2026 19:00. Jungle, Drum &amp; Bass</description>
 <enclosure url="https://replay.rinse.fm/kool/VXRGO181226_.mp3" length="288579941" type="audio/mpeg"/>
 <guid isPermaLink="false">rinse-size-288579941</guid>
+<pubDate>Fri, 18 Dec 2026 19:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/IMG_2478-Monique-Wilson.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>VXRGO - 18/12/2026 - 19:00</title>
+<description>Kool FM, broadcast 18 Dec 2026 19:00. Jungle, Drum &amp; Bass</description>
+<enclosure url="https://replay.rinse.fm/kool/VXRGO18122026.mp3" length="288155606" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288155606</guid>
 <pubDate>Fri, 18 Dec 2026 19:00:00 +0000</pubDate>
 <itunes:author>Kool FM</itunes:author>
 <itunes:duration>7200</itunes:duration>
@@ -2929,86 +3009,6 @@
 <itunes:author>Kool FM</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/d6b98de9-642c-4c13-9c74-1007f5507ea8-Gem-Nicholson.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>DJ Kane - 04/10/2026 - 17:00</title>
-<description>Kool FM, broadcast 04 Oct 2026 17:00</description>
-<enclosure url="https://replay.rinse.fm/kool/DJKane041026.mp3" length="106003252" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-106003252</guid>
-<pubDate>Sun, 04 Oct 2026 17:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/DJ-KANE.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>winslow - 04/10/2026 - 16:00</title>
-<description>Kool FM, broadcast 04 Oct 2026 16:00. Drum &amp; Bass, Jungle</description>
-<enclosure url="https://replay.rinse.fm/kool/winslow041026.mp3" length="144135773" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-144135773</guid>
-<pubDate>Sun, 04 Oct 2026 16:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/000068-Duncan-Winslow.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Shockin B - 04/10/2026 - 14:00</title>
-<description>Kool FM, broadcast 04 Oct 2026 14:00. Jungle, Drum &amp; Bass, Presenters</description>
-<enclosure url="https://replay.rinse.fm/kool/ShockinB041026.mp3" length="288297230" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288297230</guid>
-<pubDate>Sun, 04 Oct 2026 14:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/PXL_20260917_100309697-Saab-Mcdj.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>The Jinx - 04/10/2026 - 12:00</title>
-<description>Kool FM, broadcast 04 Oct 2026 12:00. Hardcore</description>
-<enclosure url="https://replay.rinse.fm/kool/KoolOriginalsTheJinx041026.mp3" length="288327498" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288327498</guid>
-<pubDate>Sun, 04 Oct 2026 12:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Screenshot-2026-10-04-at-13.46.56.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Eastman - 04/10/2026 - 10:00</title>
-<description>Kool FM, broadcast 04 Oct 2026 10:00</description>
-<enclosure url="https://replay.rinse.fm/kool/Eastman041026.mp3" length="269428427" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-269428427</guid>
-<pubDate>Sun, 04 Oct 2026 10:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Eastman-April-2023.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Transparent Audio - 03/10/2026 - 23:00</title>
-<description>Kool FM, broadcast 03 Oct 2026 23:00. Drum &amp; Bass, Dubstep</description>
-<enclosure url="https://replay.rinse.fm/kool/Transparent&amp;Yamatai031026.mp3" length="289928797" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-289928797</guid>
-<pubDate>Sat, 03 Oct 2026 23:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/TAYR001_MOMENTUM_ARTWORK-Transparent-Audio.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Crucast - 03/10/2026 - 21:00</title>
-<description>Kool FM, broadcast 03 Oct 2026 21:00. Drum &amp; Bass</description>
-<enclosure url="https://replay.rinse.fm/uk/Crucast031026.mp3" length="292070684" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-292070684</guid>
-<pubDate>Sat, 03 Oct 2026 21:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/418a8d0b-6a0b-4739-873f-4f3e887eb329.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Fokus - 03/10/2026 - 19:00</title>
-<description>Kool FM, broadcast 03 Oct 2026 19:00. Drum &amp; Bass, Rollers, minimal</description>
-<enclosure url="https://replay.rinse.fm/kool/Fokus031026.mp3" length="288698838" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288698838</guid>
-<pubDate>Sat, 03 Oct 2026 19:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Man-dem-kol-oct-inside-Phil-Stanley.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>
