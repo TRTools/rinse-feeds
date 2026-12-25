@@ -894,6 +894,17 @@
   "size": null,
   "title": "Bambi - 02/11/2026 - 18:00"
  },
+ "https://replay.rinse.fm/france/Baselitz-NowëlSpecials251226(VBR).mp3": {
+  "channel": "france",
+  "date": "2026-12-25T14:00:00+00:00",
+  "genres": [
+   "Multigenre"
+  ],
+  "image": "https://image.rinse.fm/_/Baselitz-de%CC%81cembre26-original.jpg",
+  "minutes": 60,
+  "size": null,
+  "title": "Baselitz - 25/12/2026 - 14:00"
+ },
  "https://replay.rinse.fm/france/Baselitzjuniorssousgamberge191026(VBR).mp3": {
   "channel": "france",
   "date": "2026-10-19T14:00:00+01:00",
@@ -2212,6 +2223,18 @@
   "size": 138207036,
   "title": "ElectrAfrique - 11/10/2026 - 15:00"
  },
+ "https://replay.rinse.fm/france/Em1000JazzyCosy(320).mp3": {
+  "channel": "france",
+  "date": "2026-12-25T11:00:00+00:00",
+  "genres": [
+   "Jazz",
+   "Ambient"
+  ],
+  "image": "https://image.rinse.fm/_/JAZZY-COSY.jpg",
+  "minutes": 60,
+  "size": 131848615,
+  "title": "Em1000 - 25/12/2026 - 11:00"
+ },
  "https://replay.rinse.fm/france/EnzoM311026(VBR).mp3": {
   "channel": "france",
   "date": "2026-10-31T14:00:00+00:00",
@@ -2408,6 +2431,15 @@
   "minutes": 120,
   "size": 218223971,
   "title": "Promesses - 21/06/2026 - 16:00"
+ },
+ "https://replay.rinse.fm/france/Fab_UESpecialChristmas(VBR).mp3": {
+  "channel": "france",
+  "date": "2026-12-25T15:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/IMG_2516-Underground-Explorer.jpg",
+  "minutes": 60,
+  "size": 105920359,
+  "title": "Underground Explorer Radioshow - 25/12/2026 - 15:00"
  },
  "https://replay.rinse.fm/france/Fallon(VBR).mp3": {
   "channel": "france",
@@ -9225,6 +9257,19 @@
   "size": null,
   "title": "Yaël Ohayon - 18/07/2026 - 14:00"
  },
+ "https://replay.rinse.fm/france/YaëlOhayonEndoftheyearspecial251226(VBR).mp3": {
+  "channel": "france",
+  "date": "2026-12-25T12:00:00+00:00",
+  "genres": [
+   "Disco",
+   "Oldskool",
+   "Electronic"
+  ],
+  "image": "https://image.rinse.fm/_/IMG_1585-Ygal-Ohayon.jpeg",
+  "minutes": 60,
+  "size": null,
+  "title": "Yaël Ohayon - 25/12/2026 - 12:00"
+ },
  "https://replay.rinse.fm/france/Yeboyah280626(VBR).mp3": {
   "channel": "france",
   "date": "2026-06-28T18:00:00+01:00",
@@ -9529,6 +9574,19 @@
   "minutes": 60,
   "size": 131152103,
   "title": "Izzy Lindqwister - 03/11/2026 - 15:00"
+ },
+ "https://replay.rinse.fm/france/jimirieprésenteiriexmas010127(320).mp3": {
+  "channel": "france",
+  "date": "2026-12-25T13:00:00+00:00",
+  "genres": [
+   "Multigenre",
+   "Oldskool",
+   "Afrobeat"
+  ],
+  "image": "https://image.rinse.fm/_/20261130_165753-jim-bigjim.jpg",
+  "minutes": 60,
+  "size": null,
+  "title": "Jim Irie - 25/12/2026 - 13:00"
  },
  "https://replay.rinse.fm/france/jimirieprésenteonelove(320).mp3": {
   "channel": "france",
@@ -11215,6 +11273,15 @@
   "size": 288038492,
   "title": "Benny V - 25/06/2026 - 17:00"
  },
+ "https://replay.rinse.fm/kool/BennyV251226.mp3": {
+  "channel": "kool",
+  "date": "2026-12-25T14:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Cold-Ben.jpg",
+  "minutes": 120,
+  "size": 288518049,
+  "title": "Benny V - 25/12/2026 - 14:00"
+ },
  "https://replay.rinse.fm/kool/BennyV261126.mp3": {
   "channel": "kool",
   "date": "2026-11-26T17:00:00+00:00",
@@ -12395,6 +12462,15 @@
   "size": 287383275,
   "title": "DJ Flight - 14/10/2026 - 19:00"
  },
+ "https://replay.rinse.fm/kool/DJFlight251226.mp3": {
+  "channel": "kool",
+  "date": "2026-12-25T19:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/115c1b82-e9b4-43c8-8039-389f3d6aaf6d.JPG",
+  "minutes": 120,
+  "size": 289135619,
+  "title": "DJ Flight - 25/12/2026 - 19:00"
+ },
  "https://replay.rinse.fm/kool/DJFlight280426.mp3": {
   "channel": "kool",
   "date": "2026-07-28T21:00:00+01:00",
@@ -13150,6 +13226,15 @@
   "minutes": 120,
   "size": 173010802,
   "title": "Eastman - 24/12/2026 - 10:00"
+ },
+ "https://replay.rinse.fm/kool/Eastman251226.mp3": {
+  "channel": "kool",
+  "date": "2026-12-25T09:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Eastman-April-2023.jpeg",
+  "minutes": 120,
+  "size": 288908827,
+  "title": "Eastman - 25/12/2026 - 09:00"
  },
  "https://replay.rinse.fm/kool/Eastman270926.mp3": {
   "channel": "kool",
@@ -14302,6 +14387,15 @@
   "minutes": 60,
   "size": 142882463,
   "title": "Ibiza Records Show - 25/09/2026 - 16:00"
+ },
+ "https://replay.rinse.fm/kool/IbizaRecords251226.mp3": {
+  "channel": "kool",
+  "date": "2026-12-25T16:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Paul-Ibiza-April-2023.jpeg",
+  "minutes": 60,
+  "size": 144643980,
+  "title": "Ibiza Records Show - 25/12/2026 - 16:00"
  },
  "https://replay.rinse.fm/kool/IbizaRecords280826.mp3": {
   "channel": "kool",
@@ -15565,7 +15659,7 @@
   "channel": "kool",
   "date": "2026-11-17T19:00:00+00:00",
   "genres": [],
-  "image": "https://image.rinse.fm/_/48a6f5b7-5935-4f5f-aa81-dab91588bb0e.jpeg",
+  "image": "https://image.rinse.fm/_/Marly-Marl-with-Goldie-Cleveland-Watkiss-SPMC-Website-Photo.png",
   "minutes": 120,
   "size": 288601441,
   "title": "Marly Marl - 17/11/2026 - 19:00"
@@ -17131,6 +17225,15 @@
   "size": 288154126,
   "title": "Sheba Q - 25/09/2026 - 23:00"
  },
+ "https://replay.rinse.fm/kool/ShebaQ251226mp3.mp3": {
+  "channel": "kool",
+  "date": "2026-12-25T23:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Sheba-Q-March-2026.jpg",
+  "minutes": 120,
+  "size": 297689122,
+  "title": "Sheba Q - 25/12/2026 - 23:00"
+ },
  "https://replay.rinse.fm/kool/ShebaQ260626.mp3": {
   "channel": "kool",
   "date": "2026-06-26T23:00:00+01:00",
@@ -17919,6 +18022,15 @@
   "minutes": 120,
   "size": 288274572,
   "title": "Technimatic - 24/11/2026 - 19:00"
+ },
+ "https://replay.rinse.fm/kool/Technimatic251226.mp3": {
+  "channel": "kool",
+  "date": "2026-12-25T21:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Technimatic-March-2023.jpeg",
+  "minutes": 120,
+  "size": 288611029,
+  "title": "Technimatic - 25/12/2026 - 21:00"
  },
  "https://replay.rinse.fm/kool/Technimatic271026.mp3": {
   "channel": "kool",
@@ -22659,6 +22771,15 @@
   "size": 144009435,
   "title": "SWU Christmas Specials - 21/12/2026 - 12:00"
  },
+ "https://replay.rinse.fm/swu/FaulskTX221224_FINAL.mp3": {
+  "channel": "swu",
+  "date": "2026-12-25T00:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Flausk.jpg",
+  "minutes": 60,
+  "size": 144010625,
+  "title": "SWU Christmas Specials - 25/12/2026 - 00:00"
+ },
  "https://replay.rinse.fm/swu/FeelTheReal080926.mp3": {
   "channel": "swu",
   "date": "2026-09-08T12:00:00+01:00",
@@ -23807,6 +23928,15 @@
   "size": 288009902,
   "title": "Felix Joy - 25/11/2026 - 10:00"
  },
+ "https://replay.rinse.fm/swu/FelixJoy251226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-25T10:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/FelixJoy_XmasDay_2023_2026-12-18-152548_frpi.jpeg",
+  "minutes": 120,
+  "size": 288012149,
+  "title": "Felix Joy - 25/12/2026 - 10:00"
+ },
  "https://replay.rinse.fm/swu/FelixJoy260626.mp3": {
   "channel": "swu",
   "date": "2026-06-26T10:00:00+01:00",
@@ -24153,6 +24283,19 @@
   "size": 288009910,
   "title": "Finlay Shakespeare - 14/07/2026 - 23:00"
  },
+ "https://replay.rinse.fm/swu/Firenze&ChloeTX251226_FINAL.mp3": {
+  "channel": "swu",
+  "date": "2026-12-25T12:00:00+00:00",
+  "genres": [
+   "Rap",
+   "R&B",
+   "Talk"
+  ],
+  "image": "https://image.rinse.fm/_/Screenshot-2026-12-17-at-19.03.24.png",
+  "minutes": 120,
+  "size": 172808931,
+  "title": "Chloe Sage - 25/12/2026 - 12:00"
+ },
  "https://replay.rinse.fm/swu/FirenzePhoenix010726.mp3": {
   "channel": "swu",
   "date": "2026-07-01T12:00:00+01:00",
@@ -24453,6 +24596,15 @@
   "minutes": 60,
   "size": 144010415,
   "title": "GLM - 28/09/2026 - 22:00"
+ },
+ "https://replay.rinse.fm/swu/Gallegos251226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-25T16:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Gallegos_JAN_2025.png",
+  "minutes": 120,
+  "size": 288009875,
+  "title": "Room Service with Gallegos - 25/12/2026 - 16:00"
  },
  "https://replay.rinse.fm/swu/Gardna081026.mp3": {
   "channel": "swu",
@@ -28256,6 +28408,15 @@
   "minutes": 120,
   "size": 288010148,
   "title": "No Nation - 27/11/2026 - 16:00"
+ },
+ "https://replay.rinse.fm/swu/NoNationTX251226_FINAL.mp3": {
+  "channel": "swu",
+  "date": "2026-12-25T20:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/NoNationPic251226.jpg",
+  "minutes": 120,
+  "size": 172809031,
+  "title": "No Nation - 25/12/2026 - 20:00"
  },
  "https://replay.rinse.fm/swu/NoNationWEB_140826.mp3": {
   "channel": "swu",
@@ -33057,6 +33218,15 @@
   "size": 288009883,
   "title": "Waldo's Gift - 28/11/2026 - 12:00"
  },
+ "https://replay.rinse.fm/swu/Wav16Valek251226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-25T14:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/wavjoe_PIC.jpeg",
+  "minutes": 120,
+  "size": 288011193,
+  "title": "wav16 - 25/12/2026 - 14:00"
+ },
  "https://replay.rinse.fm/swu/WesternLore230726.mp3": {
   "channel": "swu",
   "date": "2026-07-23T23:00:00+01:00",
@@ -34450,6 +34620,19 @@
   "size": 288009859,
   "title": "Anastazja - 24/12/2026 - 12:00"
  },
+ "https://replay.rinse.fm/uk/AnfisaLetyago251225.mp3": {
+  "channel": "uk",
+  "date": "2026-12-25T22:00:00+00:00",
+  "genres": [
+   "Techno",
+   "Electronic",
+   "Ambient"
+  ],
+  "image": "https://image.rinse.fm/_/IMG_3474-Anfisa-Letyago.jpg",
+  "minutes": 120,
+  "size": 296014295,
+  "title": "Anfisa Letyago - 25/12/2026 - 22:00"
+ },
  "https://replay.rinse.fm/uk/AngelD'lite190926.mp3": {
   "channel": "uk",
   "date": "2026-09-19T17:00:00+01:00",
@@ -35068,6 +35251,19 @@
   "minutes": 120,
   "size": 287703071,
   "title": "Brighter Days Family - 13/10/2026 - 15:00"
+ },
+ "https://replay.rinse.fm/uk/BrighterDays251222.mp3": {
+  "channel": "uk",
+  "date": "2026-12-25T07:00:00+00:00",
+  "genres": [
+   "Garage",
+   "House",
+   "Grime"
+  ],
+  "image": "https://image.rinse.fm/_/Webite-Episode-_No-Text-Overlayed_-Square_2022-12-25-104117_gjpi.png",
+  "minutes": 120,
+  "size": 295362745,
+  "title": "Brighter Days Family - 25/12/2026 - 07:00"
  },
  "https://replay.rinse.fm/uk/BrighterDaysFamily010926.mp3": {
   "channel": "uk",
@@ -41009,6 +41205,15 @@
   "size": 143844713,
   "title": "Katy B - 18/06/2026 - 18:00"
  },
+ "https://replay.rinse.fm/uk/KatyB251226.mp3": {
+  "channel": "uk",
+  "date": "2026-12-25T19:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/170-copy.jpg",
+  "minutes": 60,
+  "size": 145426624,
+  "title": "Katy B - 25/12/2026 - 19:00"
+ },
  "https://replay.rinse.fm/uk/Keyrah180425.mp3": {
   "channel": "uk",
   "date": "2026-06-25T17:00:00+01:00",
@@ -41445,6 +41650,15 @@
   "minutes": 120,
   "size": 286771818,
   "title": "Left, Right & Centre - 28/06/2026 - 21:00"
+ },
+ "https://replay.rinse.fm/uk/Leod291224.mp3": {
+  "channel": "uk",
+  "date": "2026-12-25T00:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/image2_2024-12-29-134153_lwwt.jpeg",
+  "minutes": 60,
+  "size": 144414078,
+  "title": "Wisdom Teeth - 25/12/2026 - 00:00"
  },
  "https://replay.rinse.fm/uk/LilSilva290725.mp3": {
   "channel": "uk",
@@ -43014,6 +43228,15 @@
   "minutes": 60,
   "size": 144341990,
   "title": "Nervous Horizon - 12/12/2026 - 22:00"
+ },
+ "https://replay.rinse.fm/uk/NiaArchives231221.mp3.mp3": {
+  "channel": "uk",
+  "date": "2026-12-25T01:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Nia-Archives-November-2021-4.jpg",
+  "minutes": 60,
+  "size": 145500846,
+  "title": "Nia Archives - 25/12/2026 - 01:00"
  },
  "https://replay.rinse.fm/uk/NiallSmith051026.mp3": {
   "channel": "uk",
@@ -45316,6 +45539,15 @@
   "size": 288010135,
   "title": "Scratcha - 21/09/2026 - 15:00"
  },
+ "https://replay.rinse.fm/uk/Scratcha251226.mp3": {
+  "channel": "uk",
+  "date": "2026-12-25T14:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/241f8045-73d4-4d59-b3a2-a76f27d8a714_2024-01-31-165759_iids.JPG",
+  "minutes": 300,
+  "size": 721281360,
+  "title": "Scratchclart - 25/12/2026 - 14:00"
+ },
  "https://replay.rinse.fm/uk/Scratcha2706255mp3.mp3": {
   "channel": "uk",
   "date": "2026-07-13T16:00:00+01:00",
@@ -47535,6 +47767,15 @@
   "size": 429958801,
   "title": "Uncle Dugs - 31/07/2026 - 11:00"
  },
+ "https://replay.rinse.fm/uk/Uncledugs251226_.mp3": {
+  "channel": "uk",
+  "date": "2026-12-25T11:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/DSC04866-Uncle-Dugs.jpg",
+  "minutes": 180,
+  "size": 433162223,
+  "title": "Uncle Dugs - 25/12/2026 - 11:00"
+ },
  "https://replay.rinse.fm/uk/Unknownuntitled211126.mp3": {
   "channel": "uk",
   "date": "2026-11-21T21:00:00+00:00",
@@ -48065,6 +48306,15 @@
   "size": 287093413,
   "title": "X CLUB. - 19/11/2026 - 19:00"
  },
+ "https://replay.rinse.fm/uk/XCLUBTX251225.mp3": {
+  "channel": "uk",
+  "date": "2026-12-25T20:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/XCLUB2-MAY-2025.jpg",
+  "minutes": 120,
+  "size": 288230537,
+  "title": "X CLUB. - 25/12/2026 - 20:00"
+ },
  "https://replay.rinse.fm/uk/XClub170926.mp3": {
   "channel": "uk",
   "date": "2026-09-17T19:00:00+01:00",
@@ -48321,6 +48571,15 @@
   "minutes": 120,
   "size": 289304165,
   "title": "Yazmin Lacey - 24/09/2026 - 10:00"
+ },
+ "https://replay.rinse.fm/uk/YazminLacey251225.mp3": {
+  "channel": "uk",
+  "date": "2026-12-25T09:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/000024000002-Amy-Frenchum.jpg",
+  "minutes": 120,
+  "size": 277955337,
+  "title": "Yazmin Lacey - 25/12/2026 - 09:00"
  },
  "https://replay.rinse.fm/uk/YazminLacey260625.mp3": {
   "channel": "uk",

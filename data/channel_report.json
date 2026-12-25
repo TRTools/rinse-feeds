@@ -1,6 +1,6 @@
 {
  "france": {
-  "count": 26,
+  "count": 24,
   "sample_fields": {
    "channel": [
     {
@@ -26,10 +26,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/france/TONAK-fm_w-ctrlzora_241226(VBR).mp3"
+  "sample_url": "https://replay.rinse.fm/france/Baselitz-NowëlSpecials251226(VBR).mp3"
  },
  "kool": {
-  "count": 31,
+  "count": 34,
   "sample_fields": {
    "channel": [
     {
@@ -55,10 +55,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/kool/CPTN18122026.mp3"
+  "sample_url": "https://replay.rinse.fm/kool/ShebaQ251226mp3.mp3"
  },
  "swu": {
-  "count": 111,
+  "count": 105,
   "sample_fields": {
    "channel": [
     {
@@ -84,10 +84,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/swu/Jon1stTX221224_FINAL.mp3"
+  "sample_url": "https://replay.rinse.fm/swu/NoNationTX251226_FINAL.mp3"
  },
  "uk": {
-  "count": 39,
+  "count": 44,
   "sample_fields": {
    "channel": [
     {
@@ -113,6 +113,6 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/uk/Anastazja241225.mp3"
+  "sample_url": "https://replay.rinse.fm/uk/KatyB251226.mp3"
  }
 }

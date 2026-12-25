@@ -12,6 +12,46 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/swu.jpg?v=349c5b9a</url><title>SWU FM</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/swu.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>No Nation - 25/12/2026 - 20:00</title>
+<description>SWU FM, broadcast 25 Dec 2026 20:00</description>
+<enclosure url="https://replay.rinse.fm/swu/NoNationTX251226_FINAL.mp3" length="172809031" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-172809031</guid>
+<pubDate>Fri, 25 Dec 2026 20:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/NoNationPic251226.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>wav16 - 25/12/2026 - 14:00</title>
+<description>SWU FM, broadcast 25 Dec 2026 14:00</description>
+<enclosure url="https://replay.rinse.fm/swu/Wav16Valek251226.mp3" length="288011193" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288011193</guid>
+<pubDate>Fri, 25 Dec 2026 14:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/wavjoe_PIC.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Chloe Sage - 25/12/2026 - 12:00</title>
+<description>SWU FM, broadcast 25 Dec 2026 12:00. Rap, R&amp;B, Talk</description>
+<enclosure url="https://replay.rinse.fm/swu/Firenze&amp;ChloeTX251226_FINAL.mp3" length="172808931" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-172808931</guid>
+<pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Screenshot-2026-12-17-at-19.03.24.png?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Felix Joy - 25/12/2026 - 10:00</title>
+<description>SWU FM, broadcast 25 Dec 2026 10:00</description>
+<enclosure url="https://replay.rinse.fm/swu/FelixJoy251226.mp3" length="288012149" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288012149</guid>
+<pubDate>Fri, 25 Dec 2026 10:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/FelixJoy_XmasDay_2023_2026-12-18-152548_frpi.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>SWU Christmas Specials - 24/12/2026 - 23:00</title>
 <description>SWU FM, broadcast 24 Dec 2026 23:00</description>
 <enclosure url="https://replay.rinse.fm/swu/Jon1stTX221224_FINAL.mp3" length="144010625" type="audio/mpeg"/>
@@ -2970,46 +3010,6 @@
 <itunes:author>SWU FM</itunes:author>
 <itunes:duration>7200</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/Scuba_OcT_2026.PNG?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>SYNTAX - 10/10/2026 - 20:00</title>
-<description>SWU FM, broadcast 10 Oct 2026 20:00. Jungle, Footwork, Breakbeat</description>
-<enclosure url="https://replay.rinse.fm/swu/SyntaxCheffTheBoy101026.mp3" length="141771052" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-141771052</guid>
-<pubDate>Sat, 10 Oct 2026 20:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/IMG_0217-Ruby-Monaghan.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Josi Devil - 10/10/2026 - 19:00</title>
-<description>SWU FM, broadcast 10 Oct 2026 19:00. Garage, Dubstep, Bass</description>
-<enclosure url="https://replay.rinse.fm/swu/JosiDevilProspect101026.mp3" length="92835502" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-92835502</guid>
-<pubDate>Sat, 10 Oct 2026 19:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/2022-10-22-Poznan-190-Josi-Devil.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Pessimist &amp; Vega - 10/10/2026 - 18:00</title>
-<description>SWU FM, broadcast 10 Oct 2026 18:00. Drum &amp; Bass, Breakbeat, Bass</description>
-<enclosure url="https://replay.rinse.fm/swu/PessimistVega101026.mp3" length="141367232" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-141367232</guid>
-<pubDate>Sat, 10 Oct 2026 18:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Pessimist_April_2025.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Hijinx - 10/10/2026 - 17:00</title>
-<description>SWU FM, broadcast 10 Oct 2026 17:00. Dubstep, Garage, Bass</description>
-<enclosure url="https://replay.rinse.fm/swu/HijinxKoast101026.mp3" length="143738102" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-143738102</guid>
-<pubDate>Sat, 10 Oct 2026 17:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/HIJINX-JUNE23.png?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

@@ -1,61 +1,39 @@
 {
  "entry": {
   "__typename": "episode_episode_Entry",
-  "artistTitle": null,
+  "artistTitle": "Sheba Q B2B Chinese Daughter",
   "channel": [
    {
     "__typename": "channel_channel_Entry",
     "channelColour": [
      {
       "__typename": "colour_Entry",
-      "id": "95203",
-      "slug": "rinse-steel",
-      "title": "Rinse Steel"
+      "id": "1164956",
+      "slug": "kool-red",
+      "title": "Kool Red"
      }
     ],
-    "channelLaunchDateTime": null,
+    "channelLaunchDateTime": "2023-04-23T11:00:00+00:00",
     "channelPagePreviewDateTime": null,
-    "defaultTimezoneOffset": "Europe/Paris",
-    "extract": "France Extract",
-    "id": "32",
+    "defaultTimezoneOffset": "Europe/London",
+    "extract": null,
+    "id": "946125",
     "isPermanentChannel": true,
-    "lft": 4,
-    "slug": "france",
-    "streamerMountPoint": "https://radio10.pro-fhi.net/flux-trmqtiat/stream",
-    "title": "France"
+    "lft": 10,
+    "slug": "kool",
+    "streamerMountPoint": "https://admin.stream.rinse.fm/proxy/kool/stream",
+    "title": "Kool FM"
    }
   ],
-  "displayTitle": "W/ctrlzora",
-  "episodeDate": "2026-12-24T00:00:00+00:00",
+  "displayTitle": null,
+  "episodeDate": "2026-12-25T00:00:00+00:00",
   "episodeLength": 120,
-  "episodeTime": "2026-12-24T15:00:00+00:00",
+  "episodeTime": "2026-12-25T23:00:00+00:00",
   "extract": null,
   "featuredImage": [],
-  "fileUrl": "https://replay.rinse.fm/france/TONAK-fm_w-ctrlzora_241226(VBR).mp3",
-  "genreTag": [
-   {
-    "__typename": "genre_Tag",
-    "isFeaturedTag": false,
-    "isVisibleTag": false,
-    "slug": "deep-house",
-    "title": "Deep House"
-   },
-   {
-    "__typename": "genre_Tag",
-    "isFeaturedTag": false,
-    "isVisibleTag": false,
-    "slug": "talk",
-    "title": "Talk"
-   },
-   {
-    "__typename": "genre_Tag",
-    "isFeaturedTag": true,
-    "isVisibleTag": true,
-    "slug": "house",
-    "title": "House"
-   }
-  ],
-  "id": "2334344",
+  "fileUrl": "https://replay.rinse.fm/kool/ShebaQ251226mp3.mp3",
+  "genreTag": [],
+  "id": "2336525",
   "isRebroadcast": false,
   "originalEpisode": [],
   "parentShow": [
@@ -64,37 +42,53 @@
     "channel": [
      {
       "__typename": "channel_channel_Entry",
-      "slug": "france"
+      "slug": "kool"
      }
     ],
     "defaultEpisodeImage": [],
-    "extract": null,
+    "extract": "Sheba Q indulges in her eclectic record collection, with a focus on Afrofuturistic Bass music expression.",
     "featuredImage": [
      {
       "__typename": "media_Asset",
-      "filename": "Cover-Rinse_2025-09-01-133646_spsm.png",
+      "filename": "Sheba-Q-March-2026.jpg",
       "focalPoint": [
        0.5,
        0.5
       ],
       "hasFocalPoint": false,
-      "height": 3000,
-      "width": 8880
+      "height": 2080,
+      "width": 2600
      }
     ],
-    "genreTag": [],
-    "id": "1795913",
-    "showStatus": "hidden",
-    "slug": "tonak-fm",
-    "title": "TONAK.fm",
-    "url": "https://admin.rinse.fm/shows/tonak-fm"
+    "genreTag": [
+     {
+      "__typename": "genre_Tag",
+      "slug": "jungle",
+      "title": "Jungle"
+     },
+     {
+      "__typename": "genre_Tag",
+      "slug": "liquid",
+      "title": "Liquid"
+     },
+     {
+      "__typename": "genre_Tag",
+      "slug": "dancefloor",
+      "title": "Dancefloor"
+     }
+    ],
+    "id": "2256551",
+    "showStatus": "highlighted",
+    "slug": "sheba-q",
+    "title": "Sheba Q",
+    "url": "https://admin.rinse.fm/shows/sheba-q"
    }
   ],
-  "slug": "tonak-fm-24-12-2026-1400",
+  "slug": "sheba-q-25-12-2026-2300",
   "subtitle": null,
-  "title": "TONAK.fm - 24/12/2026 - 15:00",
+  "title": "Sheba Q - 25/12/2026 - 23:00",
   "youtubeStreamUrl": null
  },
- "image": "https://image.rinse.fm/_/Cover-Rinse_2025-09-01-133646_spsm.png",
+ "image": "https://image.rinse.fm/_/Sheba-Q-March-2026.jpg",
  "image_found_at": ".parentShow.featuredImage.filename"
 }

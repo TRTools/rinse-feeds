@@ -12,6 +12,26 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/france.jpg?v=423662cb</url><title>Rinse France</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/france.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Underground Explorer Radioshow - 25/12/2026 - 15:00</title>
+<description>Rinse France, broadcast 25 Dec 2026 15:00</description>
+<enclosure url="https://replay.rinse.fm/france/Fab_UESpecialChristmas(VBR).mp3" length="105920359" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-105920359</guid>
+<pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/IMG_2516-Underground-Explorer.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Em1000 - 25/12/2026 - 11:00</title>
+<description>Rinse France, broadcast 25 Dec 2026 11:00. Jazz, Ambient</description>
+<enclosure url="https://replay.rinse.fm/france/Em1000JazzyCosy(320).mp3" length="131848615" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-131848615</guid>
+<pubDate>Fri, 25 Dec 2026 11:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/JAZZY-COSY.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>TONAK.fm - 24/12/2026 - 15:00</title>
 <description>Rinse France, broadcast 24 Dec 2026 15:00. Deep House, Talk, House</description>
 <enclosure url="https://replay.rinse.fm/france/TONAK-fm_w-ctrlzora_241226(VBR).mp3" length="266776949" type="audio/mpeg"/>
@@ -2984,26 +3004,6 @@
 <itunes:author>Rinse France</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/Melanin-161026.00_23_32_02.Still001.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>MumBeats - 16/10/2026 - 14:00</title>
-<description>Rinse France, broadcast 16 Oct 2026 14:00. Podcast, Talk</description>
-<enclosure url="https://replay.rinse.fm/france/MumBeatsavecRamonaYacef161026(320).mp3" length="148594056" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-148594056</guid>
-<pubDate>Fri, 16 Oct 2026 14:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/RY-PREGNANT_MONO-Marie-Ayme%CC%81.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>LAZE - 15/10/2026 - 20:00</title>
-<description>Rinse France, broadcast 15 Oct 2026 20:00</description>
-<enclosure url="https://replay.rinse.fm/france/LAZE151026(320).mp3" length="143702992" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-143702992</guid>
-<pubDate>Thu, 15 Oct 2026 20:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/C-LAZE.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>
