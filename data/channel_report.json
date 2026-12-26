@@ -1,6 +1,6 @@
 {
  "france": {
-  "count": 24,
+  "count": 25,
   "sample_fields": {
    "channel": [
     {
@@ -26,10 +26,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/france/Baselitz-NowëlSpecials251226(VBR).mp3"
+  "sample_url": "https://replay.rinse.fm/france/RoulitainviteCCTV(320).mp3"
  },
  "kool": {
-  "count": 34,
+  "count": 43,
   "sample_fields": {
    "channel": [
     {
@@ -55,10 +55,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/kool/ShebaQ251226mp3.mp3"
+  "sample_url": "https://replay.rinse.fm/kool/Eastman251226.mp3"
  },
  "swu": {
-  "count": 105,
+  "count": 100,
   "sample_fields": {
    "channel": [
     {
@@ -84,10 +84,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/swu/NoNationTX251226_FINAL.mp3"
+  "sample_url": "https://replay.rinse.fm/swu/SambaGlumePhossa261226.mp3"
  },
  "uk": {
-  "count": 44,
+  "count": 42,
   "sample_fields": {
    "channel": [
     {
@@ -113,6 +113,6 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/uk/KatyB251226.mp3"
+  "sample_url": "https://replay.rinse.fm/uk/SkinOnSkin261225.mp3"
  }
 }

@@ -12,6 +12,36 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/france.jpg?v=423662cb</url><title>Rinse France</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/france.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Roulita - 26/12/2026 - 19:00</title>
+<description>Rinse France, broadcast 26 Dec 2026 19:00</description>
+<enclosure url="https://replay.rinse.fm/france/RoulitainviteCCTV(320).mp3" length="145774715" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-145774715</guid>
+<pubDate>Sat, 26 Dec 2026 19:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Capture-d%E2%80%99e%CC%81cran-2026-01-15-a%CC%80-16.55.40.png?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>King Doudou - 26/12/2026 - 17:00</title>
+<description>Rinse France, broadcast 26 Dec 2026 17:00. Raggaeton, Latin, Electronic</description>
+<enclosure url="https://replay.rinse.fm/france/KingDoudouinviteLADIABLA261226(320).mp3" length="138378958" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-138378958</guid>
+<pubDate>Sat, 26 Dec 2026 17:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/KING-DOUDOU-DEC2026-hugo-passaquin_2026-12-17-133711_trnn.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>rougail space program - 26/12/2026 - 16:00</title>
+<description>Rinse France, broadcast 26 Dec 2026 16:00. House, Techno, Ambient</description>
+<enclosure url="https://replay.rinse.fm/france/Rougail261226(VBR).mp3" length="160223813" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-160223813</guid>
+<pubDate>Sat, 26 Dec 2026 16:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/luciferoutdoor-LUCIFER.png?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>Underground Explorer Radioshow - 25/12/2026 - 15:00</title>
 <description>Rinse France, broadcast 25 Dec 2026 15:00</description>
 <enclosure url="https://replay.rinse.fm/france/Fab_UESpecialChristmas(VBR).mp3" length="105920359" type="audio/mpeg"/>
@@ -2974,36 +3004,6 @@
 <itunes:author>Rinse France</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/Screenshot-2026-10-14-at-19.40.22-Co%CC%81ili%CC%81-Collins.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Useless Seconds - 16/10/2026 - 20:00</title>
-<description>Rinse France, broadcast 16 Oct 2026 20:00. Bass, Dub, Electronic</description>
-<enclosure url="https://replay.rinse.fm/france/UselessSecondsinviteFedericoSpini161026(VBR).mp3" length="111595035" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-111595035</guid>
-<pubDate>Fri, 16 Oct 2026 20:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Federico-Spini-SEPTEMBRE-2026-Aure%CC%81lien-Proust.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Exa-Terra - 16/10/2026 - 19:00</title>
-<description>Rinse France, broadcast 16 Oct 2026 19:00. Electronic, Dub, Experimental</description>
-<enclosure url="https://replay.rinse.fm/france/EXA-TERRAwithSubsism161026(VBR).mp3" length="112619653" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-112619653</guid>
-<pubDate>Fri, 16 Oct 2026 19:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/acf2ebad-d53d-4bcd-9c7d-f2621d1d5222-Subsism.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>MELANIN - 16/10/2026 - 15:00</title>
-<description>Rinse France, broadcast 16 Oct 2026 15:00</description>
-<enclosure url="https://replay.rinse.fm/france/Melanin161026(VBR).mp3" length="134816285" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-134816285</guid>
-<pubDate>Fri, 16 Oct 2026 15:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Melanin-161026.00_23_32_02.Still001.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

@@ -3697,6 +3697,19 @@
   "size": 139045370,
   "title": "King Doudou - 27/06/2026 - 17:00"
  },
+ "https://replay.rinse.fm/france/KingDoudouinviteLADIABLA261226(320).mp3": {
+  "channel": "france",
+  "date": "2026-12-26T17:00:00+00:00",
+  "genres": [
+   "Raggaeton",
+   "Latin",
+   "Electronic"
+  ],
+  "image": "https://image.rinse.fm/_/KING-DOUDOU-DEC2026-hugo-passaquin_2026-12-17-133711_trnn.jpg",
+  "minutes": 60,
+  "size": 138378958,
+  "title": "King Doudou - 26/12/2026 - 17:00"
+ },
  "https://replay.rinse.fm/france/Klemee101126VBR.mp3": {
   "channel": "france",
   "date": "2026-11-10T15:00:00+00:00",
@@ -7268,6 +7281,19 @@
   "size": 139805488,
   "title": "Roi Luis - 06/10/2026 - 16:00"
  },
+ "https://replay.rinse.fm/france/Rougail261226(VBR).mp3": {
+  "channel": "france",
+  "date": "2026-12-26T16:00:00+00:00",
+  "genres": [
+   "House",
+   "Techno",
+   "Ambient"
+  ],
+  "image": "https://image.rinse.fm/_/luciferoutdoor-LUCIFER.png",
+  "minutes": 60,
+  "size": 160223813,
+  "title": "rougail space program - 26/12/2026 - 16:00"
+ },
  "https://replay.rinse.fm/france/Roulita250626(VBR).mp3": {
   "channel": "france",
   "date": "2026-06-25T19:00:00+01:00",
@@ -7303,6 +7329,15 @@
   "minutes": 60,
   "size": null,
   "title": "Roulita - 22/10/2026 - 19:00"
+ },
+ "https://replay.rinse.fm/france/RoulitainviteCCTV(320).mp3": {
+  "channel": "france",
+  "date": "2026-12-26T19:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Capture-d%E2%80%99e%CC%81cran-2026-01-15-a%CC%80-16.55.40.png",
+  "minutes": 60,
+  "size": 145774715,
+  "title": "Roulita - 26/12/2026 - 19:00"
  },
  "https://replay.rinse.fm/france/RoulitainviteConceptual250626(320).mp3": {
   "channel": "france",
@@ -12578,6 +12613,15 @@
   "size": 141989824,
   "title": "DJ Kane - 06/12/2026 - 17:00"
  },
+ "https://replay.rinse.fm/kool/DJKane261223.mp3": {
+  "channel": "kool",
+  "date": "2026-12-26T23:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/DJ-KANE.jpeg",
+  "minutes": 120,
+  "size": 291929395,
+  "title": "DJ Kane - 26/12/2026 - 23:00"
+ },
  "https://replay.rinse.fm/kool/DJKane291024.mp3": {
   "channel": "kool",
   "date": "2026-08-02T18:00:00+01:00",
@@ -12597,6 +12641,15 @@
   "minutes": 60,
   "size": 143930260,
   "title": "DJ Kane - 01/11/2026 - 17:00"
+ },
+ "https://replay.rinse.fm/kool/DJMarky171224withintro.mp3": {
+  "channel": "kool",
+  "date": "2026-12-26T13:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/djmarky.webp",
+  "minutes": 60,
+  "size": 144268301,
+  "title": "Bryan Gee - 26/12/2026 - 13:00"
  },
  "https://replay.rinse.fm/kool/DJPatife081026.mp3": {
   "channel": "kool",
@@ -13418,6 +13471,15 @@
   "minutes": 120,
   "size": 279471402,
   "title": "Fabio & Grooverider - 30/09/2026 - 21:00"
+ },
+ "https://replay.rinse.fm/kool/Fabio&Grooverider251225.mp3": {
+  "channel": "kool",
+  "date": "2026-12-26T19:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Fabio-Grooverider_Press-Shot_1600x.jpg",
+  "minutes": 120,
+  "size": 288508300,
+  "title": "Fabio & Grooverider - 26/12/2026 - 19:00"
  },
  "https://replay.rinse.fm/kool/Fabio&Grooverider270226.mp3": {
   "channel": "kool",
@@ -16985,6 +17047,15 @@
   "size": 294626598,
   "title": "Rompa's Reggae Shack - 28/08/2026 - 09:00"
  },
+ "https://replay.rinse.fm/kool/RoniSize171224.mp3": {
+  "channel": "kool",
+  "date": "2026-12-26T12:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/WhatsApp-Image-2024-12-16-at-20.04.30.jpeg",
+  "minutes": 60,
+  "size": 138146108,
+  "title": "Bryan Gee - 26/12/2026 - 12:00"
+ },
  "https://replay.rinse.fm/kool/RunInTheJungle190726.mp3": {
   "channel": "kool",
   "date": "2026-07-19T22:00:00+01:00",
@@ -17185,6 +17256,19 @@
   "minutes": 120,
   "size": 288340180,
   "title": "Shadow Child: DNA - 03/05/2026 - 17:00"
+ },
+ "https://replay.rinse.fm/kool/ShadyNovelle261223.mp3": {
+  "channel": "kool",
+  "date": "2026-12-26T15:00:00+00:00",
+  "genres": [
+   "Drum & Bass",
+   "Jungle",
+   "Liquid"
+  ],
+  "image": "https://image.rinse.fm/_/Screenshot_20231220_155812-Shady-Novelle.jpg",
+  "minutes": 120,
+  "size": 287656315,
+  "title": "Shady Novelle - 26/12/2026 - 15:00"
  },
  "https://replay.rinse.fm/kool/ShebaQ231026.mp3": {
   "channel": "kool",
@@ -18563,6 +18647,19 @@
   "size": 290434601,
   "title": "Workforce - 07/07/2026 - 19:00"
  },
+ "https://replay.rinse.fm/kool/Workforce261225.mp3": {
+  "channel": "kool",
+  "date": "2026-12-26T14:00:00+00:00",
+  "genres": [
+   "Drum & Bass",
+   "Liquid",
+   "Jungle"
+  ],
+  "image": "https://image.rinse.fm/_/IMG_3367-copy-Workforce-Must-Make_2025-12-17-175357_zzvx.jpg",
+  "minutes": 60,
+  "size": 145137929,
+  "title": "Workforce - 26/12/2026 - 14:00"
+ },
  "https://replay.rinse.fm/kool/Xeonz151126.mp3": {
   "channel": "kool",
   "date": "2026-11-15T23:00:00+00:00",
@@ -18770,6 +18867,18 @@
   "minutes": 60,
   "size": 144384615,
   "title": "Zar - 24/12/2026 - 14:00"
+ },
+ "https://replay.rinse.fm/kool/ZeroT261225.mp3": {
+  "channel": "kool",
+  "date": "2026-12-26T21:00:00+00:00",
+  "genres": [
+   "Drum & Bass",
+   "Jungle"
+  ],
+  "image": "https://image.rinse.fm/_/RNS_2025-12-19_18-09-39-Cian-McCann.jpg",
+  "minutes": 120,
+  "size": 288514665,
+  "title": "BRUK ROGERS VS ZERO T - 26/12/2026 - 21:00"
  },
  "https://replay.rinse.fm/kool/basicrecords20122026.mp3": {
   "channel": "kool",
@@ -22038,6 +22147,15 @@
   "size": 288009924,
   "title": "Deselecta - 26/07/2026 - 01:00"
  },
+ "https://replay.rinse.fm/swu/Deselecta261226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-26T18:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Deselecta_April_2025.jpg",
+  "minutes": 60,
+  "size": 144012672,
+  "title": "Deselecta - 26/12/2026 - 18:00"
+ },
  "https://replay.rinse.fm/swu/Deselecta280826.mp3": {
   "channel": "swu",
   "date": "2026-08-28T21:00:00+01:00",
@@ -22598,6 +22716,19 @@
   "minutes": 120,
   "size": -1,
   "title": "Elder Island - 25/11/2026 - 12:00"
+ },
+ "https://replay.rinse.fm/swu/ElderIslandTX261226_FINAL.mp3": {
+  "channel": "swu",
+  "date": "2026-12-26T12:00:00+00:00",
+  "genres": [
+   "Funk",
+   "Soul",
+   "Pop"
+  ],
+  "image": "https://image.rinse.fm/_/000027-Crop-luke-thornton.jpg",
+  "minutes": 120,
+  "size": 172808931,
+  "title": "Elder Island - 26/12/2026 - 12:00"
  },
  "https://replay.rinse.fm/swu/EllisRoberts051024.mp3": {
   "channel": "swu",
@@ -24584,6 +24715,15 @@
   "size": 144010835,
   "title": "GLM - 26/10/2026 - 22:00"
  },
+ "https://replay.rinse.fm/swu/GLM261226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-26T22:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/IMG_2027-George-Ley-Morgan.jpeg",
+  "minutes": 60,
+  "size": 144012702,
+  "title": "GLM - 26/12/2026 - 22:00"
+ },
  "https://replay.rinse.fm/swu/GLM280926.mp3": {
   "channel": "swu",
   "date": "2026-09-28T22:00:00+01:00",
@@ -25285,6 +25425,15 @@
   "minutes": 120,
   "size": 288009952,
   "title": "Hypho - 28/09/2026 - 23:00"
+ },
+ "https://replay.rinse.fm/swu/HyphoTX261226_FINAL.mp3": {
+  "channel": "swu",
+  "date": "2026-12-26T23:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/IMG_0475-Areen-Kojikian.jpeg",
+  "minutes": 60,
+  "size": 86409345,
+  "title": "Hypho - 26/12/2026 - 23:00"
  },
  "https://replay.rinse.fm/swu/IZCO221126.mp3": {
   "channel": "swu",
@@ -27406,6 +27555,15 @@
   "size": 144010394,
   "title": "MINNIM - 23/11/2026 - 18:00"
  },
+ "https://replay.rinse.fm/swu/MINNIM261226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-26T17:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Minnim_BoxingDayPIC.JPG",
+  "minutes": 60,
+  "size": 144011690,
+  "title": "MINNIM - 26/12/2026 - 17:00"
+ },
  "https://replay.rinse.fm/swu/MWDAD170925.mp3": {
   "channel": "swu",
   "date": "2026-10-05T09:00:00+01:00",
@@ -28004,6 +28162,19 @@
   "minutes": 120,
   "size": 288009000,
   "title": "More Soup DJs - 28/09/2026 - 12:00"
+ },
+ "https://replay.rinse.fm/swu/MoreSoupDJs261226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-26T10:00:00+00:00",
+  "genres": [
+   "Disco",
+   "Funk",
+   "Soul"
+  ],
+  "image": "https://image.rinse.fm/_/MoreSoupXMAS2026.jpeg",
+  "minutes": 120,
+  "size": 288012157,
+  "title": "More Soup DJs - 26/12/2026 - 10:00"
  },
  "https://replay.rinse.fm/swu/MoreSoupTX240826.mp3": {
   "channel": "swu",
@@ -29922,6 +30093,15 @@
   "size": 144010706,
   "title": "Rose Holland - 15/08/2026 - 16:00"
  },
+ "https://replay.rinse.fm/swu/RoseHolland261226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-26T16:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/RoseHolland_May_2024_01.jpeg",
+  "minutes": 60,
+  "size": 144011717,
+  "title": "Rose Holland - 26/12/2026 - 16:00"
+ },
  "https://replay.rinse.fm/swu/Rotate220726.mp3": {
   "channel": "swu",
   "date": "2026-07-22T23:00:00+01:00",
@@ -30795,6 +30975,15 @@
   "minutes": 120,
   "size": 288009903,
   "title": "Samba, Glume and Phossa - 26/10/2026 - 19:00"
+ },
+ "https://replay.rinse.fm/swu/SambaGlumePhossa261226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-26T19:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/BW.JPG",
+  "minutes": 120,
+  "size": 288012177,
+  "title": "Samba, Glume and Phossa - 26/12/2026 - 19:00"
  },
  "https://replay.rinse.fm/swu/Scruz010726.mp3": {
   "channel": "swu",
@@ -40267,6 +40456,18 @@
   "size": 288995748,
   "title": "Interplanetary Criminal - 15/04/2026 - 20:00"
  },
+ "https://replay.rinse.fm/uk/IPCB2BMainPhase241224.mp3": {
+  "channel": "uk",
+  "date": "2026-12-26T22:00:00+00:00",
+  "genres": [
+   "Garage",
+   "Bass"
+  ],
+  "image": "https://image.rinse.fm/_/Interplanetary-Criminal-B2B-Main-Phase-Website-Photo.png",
+  "minutes": 120,
+  "size": 285538109,
+  "title": "Main Phase - 26/12/2026 - 22:00"
+ },
  "https://replay.rinse.fm/uk/Ineffekt120426.mp3": {
   "channel": "uk",
   "date": "2026-12-01T21:00:00+00:00",
@@ -42625,6 +42826,15 @@
   "minutes": 60,
   "size": 141830026,
   "title": "Mona Yim - 26/11/2026 - 17:00"
+ },
+ "https://replay.rinse.fm/uk/Moodswing261225.mp3": {
+  "channel": "uk",
+  "date": "2026-12-26T16:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Webite-Episode-Square_2023-09-14-131737_zlro.png",
+  "minutes": 120,
+  "size": 172924319,
+  "title": "The MoodSwing Show - 26/12/2026 - 16:00"
  },
  "https://replay.rinse.fm/uk/Morf051125.mp3": {
   "channel": "uk",
@@ -45961,6 +46171,17 @@
   "size": 285893986,
   "title": "Silva Bumpa - 10/03/2026 - 20:00"
  },
+ "https://replay.rinse.fm/uk/SilvaBumpa261225_.mp3": {
+  "channel": "uk",
+  "date": "2026-12-26T18:00:00+00:00",
+  "genres": [
+   "Garage"
+  ],
+  "image": "https://image.rinse.fm/_/000017760016-Harry-Eagle.jpg",
+  "minutes": 60,
+  "size": 144162289,
+  "title": "Silva Bumpa - 26/12/2026 - 18:00"
+ },
  "https://replay.rinse.fm/uk/Skalah170926.mp3": {
   "channel": "uk",
   "date": "2026-09-17T17:00:00+01:00",
@@ -46015,6 +46236,19 @@
   "minutes": 120,
   "size": 276109045,
   "title": "Skin On Skin - 07/08/2026 - 19:00"
+ },
+ "https://replay.rinse.fm/uk/SkinOnSkin261225.mp3": {
+  "channel": "uk",
+  "date": "2026-12-26T21:00:00+00:00",
+  "genres": [
+   "House",
+   "Techno",
+   "Dance"
+  ],
+  "image": "https://image.rinse.fm/_/Skin-On-Skin-Emmanuel-John.jpg",
+  "minutes": 60,
+  "size": 144162291,
+  "title": "Skin On Skin - 26/12/2026 - 21:00"
  },
  "https://replay.rinse.fm/uk/SkinOnSkinCORRECT221223.mp3": {
   "channel": "uk",

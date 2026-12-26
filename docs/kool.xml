@@ -12,6 +12,76 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/kool.jpg?v=33b207a6</url><title>Kool FM</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/kool.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>DJ Kane - 26/12/2026 - 23:00</title>
+<description>Kool FM, broadcast 26 Dec 2026 23:00</description>
+<enclosure url="https://replay.rinse.fm/kool/DJKane261223.mp3" length="291929395" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-291929395</guid>
+<pubDate>Sat, 26 Dec 2026 23:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/DJ-KANE.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>BRUK ROGERS VS ZERO T - 26/12/2026 - 21:00</title>
+<description>Kool FM, broadcast 26 Dec 2026 21:00. Drum &amp; Bass, Jungle</description>
+<enclosure url="https://replay.rinse.fm/kool/ZeroT261225.mp3" length="288514665" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288514665</guid>
+<pubDate>Sat, 26 Dec 2026 21:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/RNS_2025-12-19_18-09-39-Cian-McCann.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Fabio &amp; Grooverider - 26/12/2026 - 19:00</title>
+<description>Kool FM, broadcast 26 Dec 2026 19:00</description>
+<enclosure url="https://replay.rinse.fm/kool/Fabio&amp;Grooverider251225.mp3" length="288508300" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288508300</guid>
+<pubDate>Sat, 26 Dec 2026 19:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Fabio-Grooverider_Press-Shot_1600x.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Shady Novelle - 26/12/2026 - 15:00</title>
+<description>Kool FM, broadcast 26 Dec 2026 15:00. Drum &amp; Bass, Jungle, Liquid</description>
+<enclosure url="https://replay.rinse.fm/kool/ShadyNovelle261223.mp3" length="287656315" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-287656315</guid>
+<pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Screenshot_20231220_155812-Shady-Novelle.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Workforce - 26/12/2026 - 14:00</title>
+<description>Kool FM, broadcast 26 Dec 2026 14:00. Drum &amp; Bass, Liquid, Jungle</description>
+<enclosure url="https://replay.rinse.fm/kool/Workforce261225.mp3" length="145137929" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-145137929</guid>
+<pubDate>Sat, 26 Dec 2026 14:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/IMG_3367-copy-Workforce-Must-Make_2025-12-17-175357_zzvx.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Bryan Gee - 26/12/2026 - 13:00</title>
+<description>Kool FM, broadcast 26 Dec 2026 13:00</description>
+<enclosure url="https://replay.rinse.fm/kool/DJMarky171224withintro.mp3" length="144268301" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144268301</guid>
+<pubDate>Sat, 26 Dec 2026 13:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/djmarky.webp?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Bryan Gee - 26/12/2026 - 12:00</title>
+<description>Kool FM, broadcast 26 Dec 2026 12:00</description>
+<enclosure url="https://replay.rinse.fm/kool/RoniSize171224.mp3" length="138146108" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-138146108</guid>
+<pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/WhatsApp-Image-2024-12-16-at-20.04.30.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>Sheba Q - 25/12/2026 - 23:00</title>
 <description>Kool FM, broadcast 25 Dec 2026 23:00</description>
 <enclosure url="https://replay.rinse.fm/kool/ShebaQ251226mp3.mp3" length="297689122" type="audio/mpeg"/>
@@ -2939,76 +3009,6 @@
 <itunes:author>Kool FM</itunes:author>
 <itunes:duration>7200</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/Combustion-EP-ARTWORK.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>North Base - 07/10/2026 - 23:00</title>
-<description>Kool FM, broadcast 07 Oct 2026 23:00. Jungle, Drum &amp; Bass</description>
-<enclosure url="https://replay.rinse.fm/kool/NorthBase071026.mp3" length="285671351" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-285671351</guid>
-<pubDate>Wed, 07 Oct 2026 23:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/IMG_1512-NORTHBASETVUK.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>N4 Records with Pete Cannon - 07/10/2026 - 21:00</title>
-<description>Kool FM, broadcast 07 Oct 2026 21:00. Jungle, Hardcore, Oldskool</description>
-<enclosure url="https://replay.rinse.fm/kool/N4Records071026.mp3" length="288456004" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288456004</guid>
-<pubDate>Wed, 07 Oct 2026 21:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/seduction-pete-rush-Pete-Cannon.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>DJ Brockie - 07/10/2026 - 17:00</title>
-<description>Kool FM, broadcast 07 Oct 2026 17:00</description>
-<enclosure url="https://replay.rinse.fm/kool/DJBrockie071026.mp3" length="288208819" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288208819</guid>
-<pubDate>Wed, 07 Oct 2026 17:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/DJ-Brockie-March-2023.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Enta - 06/10/2026 - 23:00</title>
-<description>Kool FM, broadcast 06 Oct 2026 23:00. Darkstep, Neurofunk, Techstep</description>
-<enclosure url="https://replay.rinse.fm/kool/Enta061026.mp3" length="171896413" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-171896413</guid>
-<pubDate>Tue, 06 Oct 2026 23:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/IMG_8931-LIAM-ENTA.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Catching Cairo - 06/10/2026 - 21:00</title>
-<description>Kool FM, broadcast 06 Oct 2026 21:00. Drum &amp; Bass, Jungle, Liquid</description>
-<enclosure url="https://replay.rinse.fm/kool/CatchingCairo061026.mp3" length="278920639" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-278920639</guid>
-<pubDate>Tue, 06 Oct 2026 21:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/WhatsApp-Image-2026-10-06-at-14.24.54-Ronnie-Zubic-Nahvi.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Workforce - 06/10/2026 - 19:00</title>
-<description>Kool FM, broadcast 06 Oct 2026 19:00. Drum &amp; Bass, Liquid</description>
-<enclosure url="https://replay.rinse.fm/kool/Workforce061026.mp3" length="288322741" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288322741</guid>
-<pubDate>Tue, 06 Oct 2026 19:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/L1006617-no-tufts-COVER_-Workforce-Must-Make.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Jamie G presents the United Colours Of Jungle Show - 06/10/2026 - 17:00</title>
-<description>Kool FM, broadcast 06 Oct 2026 17:00. Jungle, Drum &amp; Bass</description>
-<enclosure url="https://replay.rinse.fm/kool/JamieG061026.mp3" length="288105954" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288105954</guid>
-<pubDate>Tue, 06 Oct 2026 17:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/3d56c0fa-ba62-44e4-8eb5-06bed61dbf0a-Jamie-G_2026-10-06-094613_bfrf.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

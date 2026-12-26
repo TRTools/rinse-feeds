@@ -12,6 +12,46 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/uk.jpg?v=543baf20</url><title>Rinse FM</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/uk.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Main Phase - 26/12/2026 - 22:00</title>
+<description>Rinse FM, broadcast 26 Dec 2026 22:00. Garage, Bass</description>
+<enclosure url="https://replay.rinse.fm/uk/IPCB2BMainPhase241224.mp3" length="285538109" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-285538109</guid>
+<pubDate>Sat, 26 Dec 2026 22:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Interplanetary-Criminal-B2B-Main-Phase-Website-Photo.png?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Skin On Skin - 26/12/2026 - 21:00</title>
+<description>Rinse FM, broadcast 26 Dec 2026 21:00. House, Techno, Dance</description>
+<enclosure url="https://replay.rinse.fm/uk/SkinOnSkin261225.mp3" length="144162291" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144162291</guid>
+<pubDate>Sat, 26 Dec 2026 21:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Skin-On-Skin-Emmanuel-John.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Silva Bumpa - 26/12/2026 - 18:00</title>
+<description>Rinse FM, broadcast 26 Dec 2026 18:00. Garage</description>
+<enclosure url="https://replay.rinse.fm/uk/SilvaBumpa261225_.mp3" length="144162289" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144162289</guid>
+<pubDate>Sat, 26 Dec 2026 18:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/000017760016-Harry-Eagle.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>The MoodSwing Show - 26/12/2026 - 16:00</title>
+<description>Rinse FM, broadcast 26 Dec 2026 16:00</description>
+<enclosure url="https://replay.rinse.fm/uk/Moodswing261225.mp3" length="172924319" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-172924319</guid>
+<pubDate>Sat, 26 Dec 2026 16:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Webite-Episode-Square_2023-09-14-131737_zlro.png?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>Anfisa Letyago - 25/12/2026 - 22:00</title>
 <description>Rinse FM, broadcast 25 Dec 2026 22:00. Techno, Electronic, Ambient</description>
 <enclosure url="https://replay.rinse.fm/uk/AnfisaLetyago251225.mp3" length="296014295" type="audio/mpeg"/>
@@ -2970,46 +3010,6 @@
 <itunes:author>Rinse FM</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/Rinse_Fever-AM_Rhyw_04.11.2026-Fever-AM.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Riria - 04/11/2026 - 20:00</title>
-<description>Rinse FM, broadcast 04 Nov 2026 20:00. Garage, Bass</description>
-<enclosure url="https://replay.rinse.fm/uk/riria041126.mp3" length="86572893" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-86572893</guid>
-<pubDate>Wed, 04 Nov 2026 20:00:00 +0000</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/IMG_6341-Riria-Booking.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>ESC - 04/11/2026 - 18:00</title>
-<description>Rinse FM, broadcast 04 Nov 2026 18:00. Bass, Garage, Electro</description>
-<enclosure url="https://replay.rinse.fm/uk/ESC041126.mp3" length="145230817" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-145230817</guid>
-<pubDate>Wed, 04 Nov 2026 18:00:00 +0000</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Screenshot-2026-11-03-at-08.00.40-Ella.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Serenda - 04/11/2026 - 17:00</title>
-<description>Rinse FM, broadcast 04 Nov 2026 17:00. Electronic</description>
-<enclosure url="https://replay.rinse.fm/uk/Serenda041126_.mp3" length="85230565" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-85230565</guid>
-<pubDate>Wed, 04 Nov 2026 17:00:00 +0000</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Screenshot-2026-10-01-at-12.16.44-Serenda-Music.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Utopia Presents - 04/11/2026 - 15:00</title>
-<description>Rinse FM, broadcast 04 Nov 2026 15:00. Soul, House, Hip-Hop</description>
-<enclosure url="https://replay.rinse.fm/uk/UtopiaPresents041126.mp3" length="173416448" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-173416448</guid>
-<pubDate>Wed, 04 Nov 2026 15:00:00 +0000</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/IMG_8629-2-Utopia-Presents.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

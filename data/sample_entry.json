@@ -1,7 +1,7 @@
 {
  "entry": {
   "__typename": "episode_episode_Entry",
-  "artistTitle": "Sheba Q B2B Chinese Daughter",
+  "artistTitle": null,
   "channel": [
    {
     "__typename": "channel_channel_Entry",
@@ -28,14 +28,13 @@
   "displayTitle": null,
   "episodeDate": "2026-12-25T00:00:00+00:00",
   "episodeLength": 120,
-  "episodeTime": "2026-12-25T23:00:00+00:00",
+  "episodeTime": "2026-12-26T09:00:00+00:00",
   "extract": null,
   "featuredImage": [],
-  "fileUrl": "https://replay.rinse.fm/kool/ShebaQ251226mp3.mp3",
+  "fileUrl": "https://replay.rinse.fm/kool/Eastman251226.mp3",
   "genreTag": [],
-  "id": "2336525",
+  "id": "2336515",
   "isRebroadcast": false,
-  "originalEpisode": [],
   "parentShow": [
    {
     "__typename": "show_show_Entry",
@@ -46,49 +45,33 @@
      }
     ],
     "defaultEpisodeImage": [],
-    "extract": "Sheba Q indulges in her eclectic record collection, with a focus on Afrofuturistic Bass music expression.",
+    "extract": null,
     "featuredImage": [
      {
       "__typename": "media_Asset",
-      "filename": "Sheba-Q-March-2026.jpg",
+      "filename": "Eastman-April-2023.jpeg",
       "focalPoint": [
        0.5,
        0.5
       ],
       "hasFocalPoint": false,
-      "height": 2080,
-      "width": 2600
+      "height": 500,
+      "width": 500
      }
     ],
-    "genreTag": [
-     {
-      "__typename": "genre_Tag",
-      "slug": "jungle",
-      "title": "Jungle"
-     },
-     {
-      "__typename": "genre_Tag",
-      "slug": "liquid",
-      "title": "Liquid"
-     },
-     {
-      "__typename": "genre_Tag",
-      "slug": "dancefloor",
-      "title": "Dancefloor"
-     }
-    ],
-    "id": "2256551",
+    "genreTag": [],
+    "id": "1038993",
     "showStatus": "highlighted",
-    "slug": "sheba-q",
-    "title": "Sheba Q",
-    "url": "https://admin.rinse.fm/shows/sheba-q"
+    "slug": "eastman",
+    "title": "Eastman",
+    "url": "https://admin.rinse.fm/shows/eastman"
    }
   ],
-  "slug": "sheba-q-25-12-2026-2300",
+  "slug": "eastman-25-12-2026-0900",
   "subtitle": null,
-  "title": "Sheba Q - 25/12/2026 - 23:00",
+  "title": "Eastman - 25/12/2026 - 09:00",
   "youtubeStreamUrl": null
  },
- "image": "https://image.rinse.fm/_/Sheba-Q-March-2026.jpg",
+ "image": "https://image.rinse.fm/_/Eastman-April-2023.jpeg",
  "image_found_at": ".parentShow.featuredImage.filename"
 }
