@@ -25,15 +25,27 @@
     "title": "Kool FM"
    }
   ],
-  "displayTitle": null,
+  "displayTitle": "Christmas Special",
   "episodeDate": "2026-12-25T00:00:00+00:00",
   "episodeLength": 120,
-  "episodeTime": "2026-12-26T09:00:00+00:00",
+  "episodeTime": "2026-12-27T14:00:00+00:00",
   "extract": null,
-  "featuredImage": [],
-  "fileUrl": "https://replay.rinse.fm/kool/Eastman251226.mp3",
+  "featuredImage": [
+   {
+    "__typename": "media_Asset",
+    "filename": "Cold-Ben.jpg",
+    "focalPoint": [
+     0.5,
+     0.5
+    ],
+    "hasFocalPoint": false,
+    "height": 2448,
+    "width": 3264
+   }
+  ],
+  "fileUrl": "https://replay.rinse.fm/kool/BennyV251226.mp3",
   "genreTag": [],
-  "id": "2336515",
+  "id": "2336517",
   "isRebroadcast": false,
   "parentShow": [
    {
@@ -44,34 +56,62 @@
       "slug": "kool"
      }
     ],
-    "defaultEpisodeImage": [],
-    "extract": null,
-    "featuredImage": [
+    "defaultEpisodeImage": [
      {
       "__typename": "media_Asset",
-      "filename": "Eastman-April-2023.jpeg",
+      "filename": "New-Press-For-Kool_2026-10-29-144250_wybk.png",
       "focalPoint": [
        0.5,
        0.5
       ],
       "hasFocalPoint": false,
-      "height": 500,
-      "width": 500
+      "height": 1254,
+      "width": 1254
      }
     ],
-    "genreTag": [],
-    "id": "1038993",
+    "extract": "Born & bred in London & trained at one of the top London Stage Schools, DJ/Producer Benny V has been working professionally in Television, Radio & Music since childhood.",
+    "featuredImage": [
+     {
+      "__typename": "media_Asset",
+      "filename": "New-Press-For-Kool.png",
+      "focalPoint": [
+       0.5,
+       0.5
+      ],
+      "hasFocalPoint": false,
+      "height": 1254,
+      "width": 1254
+     }
+    ],
+    "genreTag": [
+     {
+      "__typename": "genre_Tag",
+      "slug": "dnb",
+      "title": "Drum & Bass"
+     },
+     {
+      "__typename": "genre_Tag",
+      "slug": "rollers",
+      "title": "Rollers"
+     },
+     {
+      "__typename": "genre_Tag",
+      "slug": "jungle",
+      "title": "Jungle"
+     }
+    ],
+    "id": "1021799",
     "showStatus": "highlighted",
-    "slug": "eastman",
-    "title": "Eastman",
-    "url": "https://admin.rinse.fm/shows/eastman"
+    "slug": "benny-v",
+    "title": "Benny V",
+    "url": "https://admin.rinse.fm/shows/benny-v"
    }
   ],
-  "slug": "eastman-25-12-2026-0900",
+  "slug": "benny-v-25-12-2026-1400",
   "subtitle": null,
-  "title": "Eastman - 25/12/2026 - 09:00",
+  "title": "Benny V - 25/12/2026 - 14:00",
   "youtubeStreamUrl": null
  },
- "image": "https://image.rinse.fm/_/Eastman-April-2023.jpeg",
- "image_found_at": ".parentShow.featuredImage.filename"
+ "image": "https://image.rinse.fm/_/Cold-Ben.jpg",
+ "image_found_at": ".featuredImage.filename"
 }

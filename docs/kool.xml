@@ -12,6 +12,86 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/kool.jpg?v=33b207a6</url><title>Kool FM</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/kool.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Metalheadz - 27/12/2026 - 22:00</title>
+<description>Kool FM, broadcast 27 Dec 2026 22:00</description>
+<enclosure url="https://replay.rinse.fm/kool/Digital221224.mp3" length="144362081" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144362081</guid>
+<pubDate>Sun, 27 Dec 2026 22:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Digital.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Metalheadz - 27/12/2026 - 21:00</title>
+<description>Kool FM, broadcast 27 Dec 2026 21:00</description>
+<enclosure url="https://replay.rinse.fm/kool/SpecialRequest221224.mp3" length="144289029" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144289029</guid>
+<pubDate>Sun, 27 Dec 2026 21:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Metalheadz_Press-Shot_1600x900.png?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Metalheadz - 27/12/2026 - 19:00</title>
+<description>Kool FM, broadcast 27 Dec 2026 19:00</description>
+<enclosure url="https://replay.rinse.fm/kool/DJStorm221224.mp3" length="286416837" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-286416837</guid>
+<pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/DJ-Storm.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Metalheadz - 27/12/2026 - 18:00</title>
+<description>Kool FM, broadcast 27 Dec 2026 18:00</description>
+<enclosure url="https://replay.rinse.fm/kool/Loxy221224.mp3" length="142982945" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-142982945</guid>
+<pubDate>Sun, 27 Dec 2026 18:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Loxy.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Metalheadz - 27/12/2026 - 16:00</title>
+<description>Kool FM, broadcast 27 Dec 2026 16:00</description>
+<enclosure url="https://replay.rinse.fm/kool/Detboi221224.mp3" length="144460213" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144460213</guid>
+<pubDate>Sun, 27 Dec 2026 16:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/detboi.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Metalheadz - 27/12/2026 - 15:00</title>
+<description>Kool FM, broadcast 27 Dec 2026 15:00</description>
+<enclosure url="https://replay.rinse.fm/kool/ZeroT221224.mp3" length="144679451" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144679451</guid>
+<pubDate>Sun, 27 Dec 2026 15:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Zero-T.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Metalheadz - 27/12/2026 - 14:00</title>
+<description>Kool FM, broadcast 27 Dec 2026 14:00</description>
+<enclosure url="https://replay.rinse.fm/kool/ConradSubs221224.mp3" length="144226379" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144226379</guid>
+<pubDate>Sun, 27 Dec 2026 14:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Conrad-Subs.png?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Metalheadz - 27/12/2026 - 12:00</title>
+<description>Kool FM, broadcast 27 Dec 2026 12:00</description>
+<enclosure url="https://replay.rinse.fm/kool/Diverge22122.mp3" length="141456624" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-141456624</guid>
+<pubDate>Sun, 27 Dec 2026 12:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Diverge.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>DJ Kane - 26/12/2026 - 23:00</title>
 <description>Kool FM, broadcast 26 Dec 2026 23:00</description>
 <enclosure url="https://replay.rinse.fm/kool/DJKane261223.mp3" length="291929395" type="audio/mpeg"/>
@@ -2929,86 +3009,6 @@
 <itunes:author>Kool FM</itunes:author>
 <itunes:duration>7200</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/ME-PRESS-1-Concrete-PR.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Funky Flirt - 10/10/2026 - 17:00</title>
-<description>Kool FM, broadcast 10 Oct 2026 17:00</description>
-<enclosure url="https://replay.rinse.fm/kool/FunkyFlirt101026.mp3" length="288010244" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288010244</guid>
-<pubDate>Sat, 10 Oct 2026 17:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Screenshot-2026-10-08-at-19.38.51.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Goldfat Music - 09/10/2026 - 17:00</title>
-<description>Kool FM, broadcast 09 Oct 2026 17:00. Jungle, Drum &amp; Bass, Liquid</description>
-<enclosure url="https://replay.rinse.fm/kool/GoldfatMusic091026.mp3" length="288755345" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288755345</guid>
-<pubDate>Fri, 09 Oct 2026 17:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Pinks-Headshot-6-Cherece-Lucina.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Crate Classics - 09/10/2026 - 14:00</title>
-<description>Kool FM, broadcast 09 Oct 2026 14:00</description>
-<enclosure url="https://replay.rinse.fm/kool/CrateClassics091026.mp3" length="287370802" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-287370802</guid>
-<pubDate>Fri, 09 Oct 2026 14:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Crate-Classics-March-2023_3.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Rompa's Reggae Shack - 09/10/2026 - 09:00</title>
-<description>Kool FM, broadcast 09 Oct 2026 09:00. Reggae, Dubstep, Jungle</description>
-<enclosure url="https://replay.rinse.fm/kool/RompasReggaeShack091026.mp3" length="173159308" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-173159308</guid>
-<pubDate>Fri, 09 Oct 2026 09:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/RRS-LION-SQUARE-TEXT-ONLY-LOGO-BLACK-BG_1-Concrete-PR.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>DJ Patife - 08/10/2026 - 23:00</title>
-<description>Kool FM, broadcast 08 Oct 2026 23:00. Drum &amp; Bass, Liquid, Sambass</description>
-<enclosure url="https://replay.rinse.fm/kool/DJPatife081026.mp3" length="288574473" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288574473</guid>
-<pubDate>Thu, 08 Oct 2026 23:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/DJ-Patife-Sep-2004-DJ-Patife.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Soul In Motion Records - 08/10/2026 - 21:00</title>
-<description>Kool FM, broadcast 08 Oct 2026 21:00. Drum &amp; Bass, Experimental, Rollers</description>
-<enclosure url="https://replay.rinse.fm/kool/SoulInMotion081026.mp3" length="288383365" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288383365</guid>
-<pubDate>Thu, 08 Oct 2026 21:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/heron-flow-Soul-In-Motion.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Ant TC1 presents Dispatch Recordings - 08/10/2026 - 19:00</title>
-<description>Kool FM, broadcast 08 Oct 2026 19:00. Drum &amp; Bass, Jungle, Techstep</description>
-<enclosure url="https://replay.rinse.fm/kool/AntTC1081026.mp3" length="288466963" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288466963</guid>
-<pubDate>Thu, 08 Oct 2026 19:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/2026-08-16-17.47.50-Ant-C.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Benny V - 08/10/2026 - 17:00</title>
-<description>Kool FM, broadcast 08 Oct 2026 17:00</description>
-<enclosure url="https://replay.rinse.fm/kool/BennyV081026.mp3" length="287385398" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-287385398</guid>
-<pubDate>Thu, 08 Oct 2026 17:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Combustion-EP-ARTWORK.png?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

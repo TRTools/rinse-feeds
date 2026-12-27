@@ -6414,6 +6414,19 @@
   "size": 121965157,
   "title": "RAAR - 04/07/2026 - 18:00"
  },
+ "https://replay.rinse.fm/france/POLAAR-SoreabsBestof271226(VBR).mp3": {
+  "channel": "france",
+  "date": "2026-12-27T17:00:00+00:00",
+  "genres": [
+   "Dub",
+   "Dubstep",
+   "Techno"
+  ],
+  "image": "https://image.rinse.fm/_/soreab-01-Flore-Music.jpg",
+  "minutes": 60,
+  "size": 124553081,
+  "title": "POLAAR - 27/12/2026 - 17:00"
+ },
  "https://replay.rinse.fm/france/POLAARFloreB2BEHUA260727(320).mp3": {
   "channel": "france",
   "date": "2026-07-26T17:00:00+01:00",
@@ -8628,6 +8641,19 @@
   "minutes": 60,
   "size": 142928355,
   "title": "To Van Kao - 24/09/2026 - 20:00"
+ },
+ "https://replay.rinse.fm/france/ToVanKaoinviteKikiRaikkonen271226(VBR).mp3": {
+  "channel": "france",
+  "date": "2026-12-27T18:00:00+00:00",
+  "genres": [
+   "Ambient",
+   "Experimental",
+   "Multigenre"
+  ],
+  "image": "https://image.rinse.fm/_/941389142_29877453491891759_6398690626828930490_n-To-Van-Kao.jpg",
+  "minutes": 60,
+  "size": 144050272,
+  "title": "To Van Kao - 27/12/2026 - 18:00"
  },
  "https://replay.rinse.fm/france/TomValLeJazzEstDangereux260726(VBR).mp3": {
   "channel": "france",
@@ -11912,6 +11938,15 @@
   "size": 289561928,
   "title": "Collette Warren - 27/11/2026 - 17:00"
  },
+ "https://replay.rinse.fm/kool/ConradSubs221224.mp3": {
+  "channel": "kool",
+  "date": "2026-12-27T14:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Conrad-Subs.png",
+  "minutes": 60,
+  "size": 144226379,
+  "title": "Metalheadz - 27/12/2026 - 14:00"
+ },
  "https://replay.rinse.fm/kool/CrateClassic021026.mp3": {
   "channel": "kool",
   "date": "2026-10-02T14:00:00+01:00",
@@ -12758,6 +12793,15 @@
   "size": 261905531,
   "title": "DJ Ron - 21/08/2026 - 17:00"
  },
+ "https://replay.rinse.fm/kool/DJStorm221224.mp3": {
+  "channel": "kool",
+  "date": "2026-12-27T19:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/DJ-Storm.jpg",
+  "minutes": 120,
+  "size": 286416837,
+  "title": "Metalheadz - 27/12/2026 - 19:00"
+ },
  "https://replay.rinse.fm/kool/DJUNO131226.mp3": {
   "channel": "kool",
   "date": "2026-12-13T22:00:00+00:00",
@@ -12987,6 +13031,15 @@
   "size": 144504102,
   "title": "MC Det - 19/07/2026 - 21:00"
  },
+ "https://replay.rinse.fm/kool/Detboi221224.mp3": {
+  "channel": "kool",
+  "date": "2026-12-27T16:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/detboi.jpg",
+  "minutes": 60,
+  "size": 144460213,
+  "title": "Metalheadz - 27/12/2026 - 16:00"
+ },
  "https://replay.rinse.fm/kool/DeviousD061226.mp3": {
   "channel": "kool",
   "date": "2026-12-06T14:00:00+00:00",
@@ -13122,6 +13175,24 @@
   "minutes": 120,
   "size": 288562613,
   "title": "Devious D - 27/09/2026 - 14:00"
+ },
+ "https://replay.rinse.fm/kool/Digital221224.mp3": {
+  "channel": "kool",
+  "date": "2026-12-27T22:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Digital.jpg",
+  "minutes": 60,
+  "size": 144362081,
+  "title": "Metalheadz - 27/12/2026 - 22:00"
+ },
+ "https://replay.rinse.fm/kool/Diverge22122.mp3": {
+  "channel": "kool",
+  "date": "2026-12-27T12:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Diverge.jpg",
+  "minutes": 60,
+  "size": 141456624,
+  "title": "Metalheadz - 27/12/2026 - 12:00"
  },
  "https://replay.rinse.fm/kool/Dogger&Mindstate251225.mp3": {
   "channel": "kool",
@@ -15494,6 +15565,15 @@
   "size": 285506742,
   "title": "Loxy - 06/05/2026 - 19:00"
  },
+ "https://replay.rinse.fm/kool/Loxy221224.mp3": {
+  "channel": "kool",
+  "date": "2026-12-27T18:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Loxy.jpg",
+  "minutes": 60,
+  "size": 142982945,
+  "title": "Metalheadz - 27/12/2026 - 18:00"
+ },
  "https://replay.rinse.fm/kool/MCDet170425.mp3": {
   "channel": "kool",
   "date": "2026-06-21T22:00:00+01:00",
@@ -17842,6 +17922,15 @@
   "size": 288461642,
   "title": "Spearhead Records - 14/11/2026 - 23:00"
  },
+ "https://replay.rinse.fm/kool/SpecialRequest221224.mp3": {
+  "channel": "kool",
+  "date": "2026-12-27T21:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Metalheadz_Press-Shot_1600x900.png",
+  "minutes": 60,
+  "size": 144289029,
+  "title": "Metalheadz - 27/12/2026 - 21:00"
+ },
  "https://replay.rinse.fm/kool/StretchAKO061226.mp3": {
   "channel": "kool",
   "date": "2026-12-06T19:00:00+00:00",
@@ -18867,6 +18956,15 @@
   "minutes": 60,
   "size": 144384615,
   "title": "Zar - 24/12/2026 - 14:00"
+ },
+ "https://replay.rinse.fm/kool/ZeroT221224.mp3": {
+  "channel": "kool",
+  "date": "2026-12-27T15:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Zero-T.JPG",
+  "minutes": 60,
+  "size": 144679451,
+  "title": "Metalheadz - 27/12/2026 - 15:00"
  },
  "https://replay.rinse.fm/kool/ZeroT261225.mp3": {
   "channel": "kool",
@@ -24719,7 +24817,7 @@
   "channel": "swu",
   "date": "2026-12-26T22:00:00+00:00",
   "genres": [],
-  "image": "https://image.rinse.fm/_/IMG_2027-George-Ley-Morgan.jpeg",
+  "image": "https://image.rinse.fm/_/GLM-Boxing-Day_2026.jpeg",
   "minutes": 60,
   "size": 144012702,
   "title": "GLM - 26/12/2026 - 22:00"
@@ -25430,7 +25528,7 @@
   "channel": "swu",
   "date": "2026-12-26T23:00:00+00:00",
   "genres": [],
-  "image": "https://image.rinse.fm/_/IMG_0475-Areen-Kojikian.jpeg",
+  "image": "https://image.rinse.fm/_/Hypho_BoxingDay_2026.jpeg",
   "minutes": 60,
   "size": 86409345,
   "title": "Hypho - 26/12/2026 - 23:00"
@@ -31859,6 +31957,17 @@
   "size": 138416192,
   "title": "Keeno - 30/06/2026 - 21:00"
  },
+ "https://replay.rinse.fm/swu/StayOnTopic271226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-27T12:00:00+00:00",
+  "genres": [
+   "Talk"
+  ],
+  "image": "https://image.rinse.fm/_/Screenshot-2026-12-27-at-14.46.10.png",
+  "minutes": 120,
+  "size": 288010258,
+  "title": "Feel The Real - 27/12/2026 - 12:00"
+ },
  "https://replay.rinse.fm/swu/StayUpForever150826.mp3": {
   "channel": "swu",
   "date": "2026-08-15T23:00:00+01:00",
@@ -37560,6 +37669,15 @@
   "size": 288025043,
   "title": "Dance Regular - 28/06/2026 - 13:00"
  },
+ "https://replay.rinse.fm/uk/Dark00291224.mp3": {
+  "channel": "uk",
+  "date": "2026-12-27T20:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Dark0_2024-12-29-133932_ktvb.jpeg",
+  "minutes": 60,
+  "size": 135134895,
+  "title": "Oblig - 27/12/2026 - 20:00"
+ },
  "https://replay.rinse.fm/uk/DeanBryce081126.mp3": {
   "channel": "uk",
   "date": "2026-11-08T12:00:00+00:00",
@@ -38948,6 +39066,15 @@
   "size": 287770120,
   "title": "Ella Knight - 20/02/2026 - 18:00"
  },
+ "https://replay.rinse.fm/uk/EllaKnight301224.mp3": {
+  "channel": "uk",
+  "date": "2026-12-27T17:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Ella-Knight-October-2023_1.png",
+  "minutes": 60,
+  "size": 144111602,
+  "title": "Ella Knight - 27/12/2026 - 17:00"
+ },
  "https://replay.rinse.fm/uk/ElleClark090726.mp3": {
   "channel": "uk",
   "date": "2026-07-09T14:00:00+01:00",
@@ -39900,6 +40027,15 @@
   "size": 149672044,
   "title": "Greentea Peng - 18/06/2026 - 11:00"
  },
+ "https://replay.rinse.fm/uk/Gremlinz221224.mp3": {
+  "channel": "kool",
+  "date": "2026-12-27T13:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Gremlinz.jpg",
+  "minutes": 60,
+  "size": -1,
+  "title": "Metalheadz - 27/12/2026 - 13:00"
+ },
  "https://replay.rinse.fm/uk/HABITAT080926.mp3": {
   "channel": "uk",
   "date": "2026-09-08T14:00:00+01:00",
@@ -39962,6 +40098,15 @@
   "minutes": 60,
   "size": 144258373,
   "title": "HLRTY - 17/09/2026 - 21:00"
+ },
+ "https://replay.rinse.fm/uk/HLZ221224.mp3": {
+  "channel": "kool",
+  "date": "2026-12-27T17:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/HLZ.jpg",
+  "minutes": 60,
+  "size": -1,
+  "title": "Metalheadz - 27/12/2026 - 17:00"
  },
  "https://replay.rinse.fm/uk/Habitat131026.mp3": {
   "channel": "uk",
@@ -41415,6 +41560,15 @@
   "size": 145426624,
   "title": "Katy B - 25/12/2026 - 19:00"
  },
+ "https://replay.rinse.fm/uk/KerriChandler301224.mp3": {
+  "channel": "uk",
+  "date": "2026-12-27T16:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Kerri-Chandler-2022-Press-Picture-2-Shot-by-Joe-Finch.jpg",
+  "minutes": 60,
+  "size": 142024839,
+  "title": "Ella Knight - 27/12/2026 - 16:00"
+ },
  "https://replay.rinse.fm/uk/Keyrah180425.mp3": {
   "channel": "uk",
   "date": "2026-06-25T17:00:00+01:00",
@@ -42111,6 +42265,15 @@
   "size": 144762692,
   "title": "Lu.Re - 16/10/2026 - 21:00"
  },
+ "https://replay.rinse.fm/uk/Lvis291224.mp3": {
+  "channel": "uk",
+  "date": "2026-12-27T19:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/LVIS-1990-PRESS-SHOT-_-2024-_-SQ.jpeg",
+  "minutes": 60,
+  "size": 141721891,
+  "title": "Oblig - 27/12/2026 - 19:00"
+ },
  "https://replay.rinse.fm/uk/MASTERplano300626.mp3": {
   "channel": "uk",
   "date": "2026-07-01T02:00:00+01:00",
@@ -42123,6 +42286,15 @@
   "minutes": 60,
   "size": 141627072,
   "title": "MASTERplano - 01/07/2026 - 02:00"
+ },
+ "https://replay.rinse.fm/uk/MJKb2bPlastician291224.mp3": {
+  "channel": "uk",
+  "date": "2026-12-27T22:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/ac8b788d-499e-4db7-bbe3-6c4f72675708.jpeg",
+  "minutes": 60,
+  "size": 143728863,
+  "title": "Oblig - 27/12/2026 - 22:00"
  },
  "https://replay.rinse.fm/uk/MadCats040426_.mp3": {
   "channel": "uk",
@@ -42671,6 +42843,15 @@
   "size": 137089346,
   "title": "Meena Sears - 10/11/2026 - 13:00"
  },
+ "https://replay.rinse.fm/uk/MelleBrown301224.mp3": {
+  "channel": "uk",
+  "date": "2026-12-27T13:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/f993ce19-222b-4d5f-b821-3cd8b21e918f.JPG",
+  "minutes": 60,
+  "size": 144136833,
+  "title": "Ella Knight - 27/12/2026 - 13:00"
+ },
  "https://replay.rinse.fm/uk/MiNNA290926.mp3": {
   "channel": "uk",
   "date": "2026-09-29T14:00:00+01:00",
@@ -42764,6 +42945,15 @@
   "minutes": 120,
   "size": 274620830,
   "title": "Modern Funktion - 07/12/2026 - 15:00"
+ },
+ "https://replay.rinse.fm/uk/ModernFunktion301224.mp3": {
+  "channel": "uk",
+  "date": "2026-12-27T12:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/PHOTO-2024-12-19-14-18-13.jpg",
+  "minutes": 60,
+  "size": -1,
+  "title": "Ella Knight - 27/12/2026 - 12:00"
  },
  "https://replay.rinse.fm/uk/MonaYim221026.mp3": {
   "channel": "uk",
@@ -43772,6 +43962,15 @@
   "size": 143302411,
   "title": "Oblig - 28/06/2026 - 20:00"
  },
+ "https://replay.rinse.fm/uk/ObligwithRollDeep291224.mp3": {
+  "channel": "uk",
+  "date": "2026-12-27T21:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Screenshot-2025-01-19-at-17.58.20.png",
+  "minutes": 60,
+  "size": 143946563,
+  "title": "Oblig - 27/12/2026 - 21:00"
+ },
  "https://replay.rinse.fm/uk/Oneman011126.mp3": {
   "channel": "uk",
   "date": "2026-11-01T18:00:00+00:00",
@@ -43816,6 +44015,15 @@
   "minutes": 120,
   "size": 286267866,
   "title": "Oneman - 21/02/2023 - 20:00"
+ },
+ "https://replay.rinse.fm/uk/Oneman261225.mp3": {
+  "channel": "uk",
+  "date": "2026-12-27T01:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Oneman-September-2026.jpeg",
+  "minutes": 60,
+  "size": 142990949,
+  "title": "Oneman - 27/12/2026 - 01:00"
  },
  "https://replay.rinse.fm/uk/Oneman280323.mp3": {
   "channel": "uk",
@@ -43928,6 +44136,15 @@
   "minutes": 60,
   "size": 150400151,
   "title": "OSSX - 05/10/2026 - 23:00"
+ },
+ "https://replay.rinse.fm/uk/Overjoyed261225.mp3": {
+  "channel": "uk",
+  "date": "2026-12-27T10:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/usgs-hoS3dzgpHzw-unsplash.jpeg",
+  "minutes": 120,
+  "size": 172951951,
+  "title": "Russ Ryan - 27/12/2026 - 10:00"
  },
  "https://replay.rinse.fm/uk/P-RALLEL101226.mp3": {
   "channel": "uk",
@@ -45864,6 +46081,15 @@
   "size": 135617193,
   "title": "Serenda - 20/06/2026 - 15:00"
  },
+ "https://replay.rinse.fm/uk/Sexyladymassive29122024.mp3": {
+  "channel": "uk",
+  "date": "2026-12-27T18:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/IMG_7394.png",
+  "minutes": 60,
+  "size": 139646266,
+  "title": "Oblig - 27/12/2026 - 18:00"
+ },
  "https://replay.rinse.fm/uk/ShaeReid301126.mp3": {
   "channel": "uk",
   "date": "2026-11-30T17:00:00+00:00",
@@ -47528,6 +47754,15 @@
   "size": 271016896,
   "title": "Tim Reaper - 18/12/2026 - 19:00"
  },
+ "https://replay.rinse.fm/uk/ToddEdwards301224.mp3": {
+  "channel": "uk",
+  "date": "2026-12-27T15:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/1.-Todd-1-Press-Cover-Shot-Credit-Tonje-Thilesen.jpg",
+  "minutes": 60,
+  "size": 144089795,
+  "title": "Ella Knight - 27/12/2026 - 15:00"
+ },
  "https://replay.rinse.fm/uk/TomRavenscroft030926.mp3": {
   "channel": "uk",
   "date": "2026-09-03T15:00:00+01:00",
@@ -47777,6 +48012,17 @@
   "minutes": 60,
   "size": 141196858,
   "title": "Tommy Gold - 19/10/2026 - 14:00"
+ },
+ "https://replay.rinse.fm/uk/TravsPresents261225.mp3": {
+  "channel": "uk",
+  "date": "2026-12-27T00:00:00+00:00",
+  "genres": [
+   "Grime"
+  ],
+  "image": "https://image.rinse.fm/_/TP-Xmas-Special-No-Logo.png",
+  "minutes": 60,
+  "size": 144338052,
+  "title": "Travs Presents - 27/12/2026 - 00:00"
  },
  "https://replay.rinse.fm/uk/TribalBrothers070925.mp3": {
   "channel": "uk",
@@ -49142,6 +49388,15 @@
   "minutes": 120,
   "size": 287752409,
   "title": "Interplanetary Criminal - 15/10/2025 - 20:00"
+ },
+ "https://replay.rinse.fm/uk/madmiran291224.mp3": {
+  "channel": "uk",
+  "date": "2026-12-27T23:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/IMG_7410_2024-12-29-134045_svbd.jpeg",
+  "minutes": 60,
+  "size": 144042587,
+  "title": "Oblig - 27/12/2026 - 23:00"
  },
  "https://replay.rinse.fm/uk/malix050326.mp3": {
   "channel": "uk",

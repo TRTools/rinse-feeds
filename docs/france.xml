@@ -12,6 +12,26 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/france.jpg?v=423662cb</url><title>Rinse France</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/france.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>To Van Kao - 27/12/2026 - 18:00</title>
+<description>Rinse France, broadcast 27 Dec 2026 18:00. Ambient, Experimental, Multigenre</description>
+<enclosure url="https://replay.rinse.fm/france/ToVanKaoinviteKikiRaikkonen271226(VBR).mp3" length="144050272" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144050272</guid>
+<pubDate>Sun, 27 Dec 2026 18:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/941389142_29877453491891759_6398690626828930490_n-To-Van-Kao.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>POLAAR - 27/12/2026 - 17:00</title>
+<description>Rinse France, broadcast 27 Dec 2026 17:00. Dub, Dubstep, Techno</description>
+<enclosure url="https://replay.rinse.fm/france/POLAAR-SoreabsBestof271226(VBR).mp3" length="124553081" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-124553081</guid>
+<pubDate>Sun, 27 Dec 2026 17:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/soreab-01-Flore-Music.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>Roulita - 26/12/2026 - 19:00</title>
 <description>Rinse France, broadcast 26 Dec 2026 19:00</description>
 <enclosure url="https://replay.rinse.fm/france/RoulitainviteCCTV(320).mp3" length="145774715" type="audio/mpeg"/>
@@ -2984,26 +3004,6 @@
 <itunes:author>Rinse France</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/DJ-Spanish-Fly-lead-press-shot-by-Neva-miss-sheitana.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>SYLVERE - 17/10/2026 - 18:00</title>
-<description>Rinse France, broadcast 17 Oct 2026 18:00. Techno</description>
-<enclosure url="https://replay.rinse.fm/france/SYLVERE(VBR).mp3" length="132920267" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-132920267</guid>
-<pubDate>Sat, 17 Oct 2026 18:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/IMG_3314.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Shampain - 17/10/2026 - 17:00</title>
-<description>Rinse France, broadcast 17 Oct 2026 17:00. Soul, Multigenre, Ambient</description>
-<enclosure url="https://replay.rinse.fm/france/ShampainYouAreNotAlone171026(VBR).mp3" length="57139726" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-57139726</guid>
-<pubDate>Sat, 17 Oct 2026 17:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Screenshot-2026-10-14-at-19.40.22-Co%CC%81ili%CC%81-Collins.png?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>
