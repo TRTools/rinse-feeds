@@ -5713,6 +5713,19 @@
   "size": 108489617,
   "title": "Miley Serious - 12/10/2026 - 20:00"
  },
+ "https://replay.rinse.fm/france/Mileyserious281226.mp3": {
+  "channel": "france",
+  "date": "2026-12-28T20:00:00+00:00",
+  "genres": [
+   "Techno",
+   "Breakbeat",
+   "Multigenre"
+  ],
+  "image": "https://image.rinse.fm/_/R1-09497-0034-Miley-Serious.JPG",
+  "minutes": 60,
+  "size": 128946474,
+  "title": "Miley Serious - 28/12/2026 - 20:00"
+ },
  "https://replay.rinse.fm/france/Misantropical1812VBR.mp3": {
   "channel": "france",
   "date": "2026-12-18T17:00:00+00:00",
@@ -5998,6 +6011,19 @@
   "minutes": 60,
   "size": 124831703,
   "title": "Neida - 26/10/2026 - 19:00"
+ },
+ "https://replay.rinse.fm/france/Neida_281226(VBR).mp3": {
+  "channel": "france",
+  "date": "2026-12-28T19:00:00+00:00",
+  "genres": [
+   "Bass",
+   "Techno",
+   "Electronic"
+  ],
+  "image": "https://image.rinse.fm/_/1797004762780-Neida-NDA.jpg",
+  "minutes": 60,
+  "size": 135453081,
+  "title": "Neida - 28/12/2026 - 19:00"
  },
  "https://replay.rinse.fm/france/NonoGigsta190626(VBR).mp3": {
   "channel": "france",
@@ -10902,7 +10928,9 @@
  "https://replay.rinse.fm/kool/BasicRhythm221226_.mp3": {
   "channel": "kool",
   "date": "2026-12-22T23:00:00+00:00",
-  "genres": [],
+  "genres": [
+   "Drum & Bass"
+  ],
   "image": "https://image.rinse.fm/_/Basic-Rhythm-Kool-FM-221226.JPG",
   "minutes": 120,
   "size": 288363573,
@@ -13193,6 +13221,15 @@
   "minutes": 60,
   "size": 141456624,
   "title": "Metalheadz - 27/12/2026 - 12:00"
+ },
+ "https://replay.rinse.fm/kool/DocScott221224.mp3": {
+  "channel": "kool",
+  "date": "2026-12-28T00:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Doc-Scott.jpg",
+  "minutes": 60,
+  "size": 144381921,
+  "title": "Metalheadz - 28/12/2026 - 00:00"
  },
  "https://replay.rinse.fm/kool/Dogger&Mindstate251225.mp3": {
   "channel": "kool",
@@ -17231,6 +17268,19 @@
   "size": 287894942,
   "title": "Kool Originals - 23/03/2025 - 12:00"
  },
+ "https://replay.rinse.fm/kool/STLLRD281226.mp3": {
+  "channel": "kool",
+  "date": "2026-12-28T19:00:00+00:00",
+  "genres": [
+   "Drum & Bass",
+   "Jungle",
+   "Liquid"
+  ],
+  "image": "https://image.rinse.fm/_/Whitagram-Image-2.JPG",
+  "minutes": 60,
+  "size": 148117181,
+  "title": "Rinse Friends & Family - 28/12/2026 - 19:00"
+ },
  "https://replay.rinse.fm/kool/SUNANDBASS291126.mp3": {
   "channel": "kool",
   "date": "2026-11-29T21:00:00+00:00",
@@ -18130,6 +18180,18 @@
   "minutes": 120,
   "size": -1,
   "title": "Sweetpea - 03/12/2026 - 19:00"
+ },
+ "https://replay.rinse.fm/kool/SyndenyBryce080326.mp3": {
+  "channel": "kool",
+  "date": "2026-12-28T20:00:00+00:00",
+  "genres": [
+   "Drum & Bass",
+   "Liquid"
+  ],
+  "image": "https://image.rinse.fm/_/160925_Sydney_CamdenStudio_Sept_7-Sydney-Bryce_2026-03-04-150422_krxi.jpg",
+  "minutes": 60,
+  "size": 138306860,
+  "title": "Sydney Bryce - 28/12/2026 - 20:00"
  },
  "https://replay.rinse.fm/kool/T.R.A.C.301126.mp3": {
   "channel": "kool",
@@ -19575,7 +19637,7 @@
   "channel": "swu",
   "date": "2026-12-21T18:00:00+00:00",
   "genres": [],
-  "image": "https://image.rinse.fm/_/Alexander-Nut-March-2023-3.jpeg",
+  "image": "https://image.rinse.fm/_/Alexander-Nut.png",
   "minutes": 60,
   "size": 100052260,
   "title": "SWU Christmas Specials - 21/12/2026 - 18:00"
@@ -21120,7 +21182,7 @@
   "channel": "swu",
   "date": "2026-12-21T20:00:00+00:00",
   "genres": [],
-  "image": "https://image.rinse.fm/_/Breakage-By-Chelone-Wolf-300-DPI-6.webp",
+  "image": "https://image.rinse.fm/_/Breakage-press-shot-3.jpg",
   "minutes": 60,
   "size": 104385809,
   "title": "SWU Christmas Specials - 21/12/2026 - 20:00"
@@ -21669,6 +21731,19 @@
   "minutes": 120,
   "size": 288010219,
   "title": "Club Djembe - 20/09/2026 - 12:00"
+ },
+ "https://replay.rinse.fm/swu/CongoIain_FIX271226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-27T20:00:00+00:00",
+  "genres": [
+   "Reggae",
+   "Dub",
+   "Dancehall"
+  ],
+  "image": "https://image.rinse.fm/_/CongoIain.jpeg",
+  "minutes": 60,
+  "size": 144010775,
+  "title": "Laid Blak with DJ Bunjy & MC Joe Peng - 27/12/2026 - 20:00"
  },
  "https://replay.rinse.fm/swu/Conroy151226.mp3": {
   "channel": "swu",
@@ -22999,6 +23074,15 @@
   "minutes": 60,
   "size": 144009435,
   "title": "SWU Christmas Specials - 21/12/2026 - 12:00"
+ },
+ "https://replay.rinse.fm/swu/FTR&Friends271226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-27T14:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/FTR2-June23.JPG",
+  "minutes": 120,
+  "size": 288010282,
+  "title": "Feel The Real - 27/12/2026 - 14:00"
  },
  "https://replay.rinse.fm/swu/FaulskTX221224_FINAL.mp3": {
   "channel": "swu",
@@ -24616,7 +24700,7 @@
   "channel": "swu",
   "date": "2026-12-21T21:00:00+00:00",
   "genres": [],
-  "image": "https://image.rinse.fm/_/SHOTBYTIA-OUTLOOK-2025-00001-DJ-Flight.jpg",
+  "image": "https://image.rinse.fm/_/DJ-Flight-TX200923-Square.png",
   "minutes": 60,
   "size": 105598160,
   "title": "SWU Christmas Specials - 21/12/2026 - 21:00"
@@ -24760,6 +24844,15 @@
   "minutes": 120,
   "size": 288010297,
   "title": "Friendly Records - 07/07/2026 - 07:00"
+ },
+ "https://replay.rinse.fm/swu/Friske281226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-28T14:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Friske.jpeg",
+  "minutes": 60,
+  "size": 136262849,
+  "title": "Pessimist & Vega - 28/12/2026 - 14:00"
  },
  "https://replay.rinse.fm/swu/GLM220626.mp3": {
   "channel": "swu",
@@ -25811,6 +25904,15 @@
   "size": 144010457,
   "title": "Infernal Sounds - 01/07/2026 - 00:00"
  },
+ "https://replay.rinse.fm/swu/Ink281226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-28T23:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Ink.jpeg",
+  "minutes": 60,
+  "size": 144010761,
+  "title": "Pessimist & Vega - 28/12/2026 - 23:00"
+ },
  "https://replay.rinse.fm/swu/InnerEcho221126.mp3": {
   "channel": "swu",
   "date": "2026-11-22T14:00:00+00:00",
@@ -26831,6 +26933,19 @@
   "size": 288010346,
   "title": "Kaotik Kartel - 22/06/2026 - 07:00"
  },
+ "https://replay.rinse.fm/swu/KaotikKartel271226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-27T21:00:00+00:00",
+  "genres": [
+   "Dancehall",
+   "Reggae",
+   "Dub"
+  ],
+  "image": "https://image.rinse.fm/_/Kaotik-Kartel-Sept-26_2026-12-21-155636_dqed.jpeg",
+  "minutes": 60,
+  "size": 144010781,
+  "title": "Laid Blak with DJ Bunjy & MC Joe Peng - 27/12/2026 - 21:00"
+ },
  "https://replay.rinse.fm/swu/KarenNyameKg261223.mp3": {
   "channel": "swu",
   "date": "2026-12-13T12:00:00+00:00",
@@ -27326,6 +27441,15 @@
   "size": 288009052,
   "title": "Laid Blak with DJ Bunjy & MC Joe Peng - 19/10/2026 - 14:00"
  },
+ "https://replay.rinse.fm/swu/LaidBlak271226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-27T22:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Laid-Blak-May-2023.jpg",
+  "minutes": 60,
+  "size": 140969099,
+  "title": "Laid Blak with DJ Bunjy & MC Joe Peng - 27/12/2026 - 22:00"
+ },
  "https://replay.rinse.fm/swu/Laidblak071226.mp3": {
   "channel": "swu",
   "date": "2026-12-07T14:00:00+00:00",
@@ -27604,6 +27728,15 @@
   "minutes": 60,
   "size": 144010700,
   "title": "Longeez - 20/08/2026 - 23:00"
+ },
+ "https://replay.rinse.fm/swu/Loxy281226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-28T22:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Loxy.jpeg",
+  "minutes": 60,
+  "size": 144010763,
+  "title": "Pessimist & Vega - 28/12/2026 - 22:00"
  },
  "https://replay.rinse.fm/swu/MAMBA250726.mp3": {
   "channel": "swu",
@@ -28925,6 +29058,15 @@
   "size": 288010169,
   "title": "OPR8 - 29/08/2026 - 16:00"
  },
+ "https://replay.rinse.fm/swu/October281226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-28T17:30:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/October.jpeg",
+  "minutes": 60,
+  "size": 144010769,
+  "title": "Pessimist & Vega - 28/12/2026 - 17:30"
+ },
  "https://replay.rinse.fm/swu/Oldboy080826.mp3": {
   "channel": "swu",
   "date": "2026-08-08T17:00:00+01:00",
@@ -29033,6 +29175,24 @@
   "minutes": 120,
   "size": 288033990,
   "title": "Oppidan - 30/10/2026 - 01:00"
+ },
+ "https://replay.rinse.fm/swu/OuterHeaven281226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-28T16:30:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Outer-Heaven_2026-12-16-183217_gykq.jpeg",
+  "minutes": 60,
+  "size": 144010779,
+  "title": "Pessimist & Vega - 28/12/2026 - 16:30"
+ },
+ "https://replay.rinse.fm/swu/Overlook281226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-28T13:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Overlook_2026-12-16-183127_tchb.jpeg",
+  "minutes": 60,
+  "size": 141599146,
+  "title": "Pessimist & Vega - 28/12/2026 - 13:00"
  },
  "https://replay.rinse.fm/swu/PBRStreetgang150926.mp3": {
   "channel": "swu",
@@ -29351,6 +29511,15 @@
   "size": 288011036,
   "title": "Party Response with ARLO - 18/11/2026 - 16:00"
  },
+ "https://replay.rinse.fm/swu/Pessimist&Mackenzie281226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-28T15:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Pessimist-b2b-Mackenzie.jpeg",
+  "minutes": 90,
+  "size": 216010540,
+  "title": "Pessimist & Vega - 28/12/2026 - 15:00"
+ },
  "https://replay.rinse.fm/swu/Pessimist&Vega220726.mp3": {
   "channel": "swu",
   "date": "2026-07-22T21:00:00+01:00",
@@ -29485,7 +29654,7 @@
    "House",
    "Soul"
   ],
-  "image": "https://image.rinse.fm/_/PeterStorm_NOV_2026.png",
+  "image": "https://image.rinse.fm/_/Peter-Storm1-June23.jpg",
   "minutes": 120,
   "size": 288009160,
   "title": "Peter Storm - 18/11/2026 - 12:00"
@@ -29761,6 +29930,19 @@
   "size": 144010396,
   "title": "Portway - 28/11/2026 - 20:00"
  },
+ "https://replay.rinse.fm/swu/QueenOfPressure271226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-27T18:00:00+00:00",
+  "genres": [
+   "Dub",
+   "Reggae",
+   "Roots"
+  ],
+  "image": "https://image.rinse.fm/_/Screenshot-2026-12-21-at-15.47.22.png",
+  "minutes": 60,
+  "size": 144010789,
+  "title": "Laid Blak with DJ Bunjy & MC Joe Peng - 27/12/2026 - 18:00"
+ },
  "https://replay.rinse.fm/swu/RSD161126.mp3": {
   "channel": "swu",
   "date": "2026-11-16T23:00:00+00:00",
@@ -29892,6 +30074,15 @@
   "size": 144010813,
   "title": "SWU Christmas Specials - 24/12/2026 - 00:00"
  },
+ "https://replay.rinse.fm/swu/RealBadJoose271226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-27T16:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/RealBadJoose.jpeg",
+  "minutes": 120,
+  "size": 288010260,
+  "title": "Feel The Real - 27/12/2026 - 16:00"
+ },
  "https://replay.rinse.fm/swu/Redders270923.mp3": {
   "channel": "swu",
   "date": "2026-07-09T16:00:00+01:00",
@@ -29909,6 +30100,19 @@
   "minutes": 60,
   "size": 144010831,
   "title": "SWU Christmas Specials - 23/12/2026 - 15:00"
+ },
+ "https://replay.rinse.fm/swu/Rhue271226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-27T19:00:00+00:00",
+  "genres": [
+   "Amapiano",
+   "Dancehall",
+   "Reggae"
+  ],
+  "image": "https://image.rinse.fm/_/Screenshot-2026-12-21-at-15.49.46.png",
+  "minutes": 60,
+  "size": 139778926,
+  "title": "Laid Blak with DJ Bunjy & MC Joe Peng - 27/12/2026 - 19:00"
  },
  "https://replay.rinse.fm/swu/RoamingData150926.mp3": {
   "channel": "swu",
@@ -31492,7 +31696,7 @@
   "channel": "swu",
   "date": "2026-12-21T22:00:00+00:00",
   "genres": [],
-  "image": "https://image.rinse.fm/_/Skream_15-coursePageMain.jpeg",
+  "image": "https://image.rinse.fm/_/skream-jimmy-mould-7.9.22_524a1.jpeg",
   "minutes": 60,
   "size": 86409347,
   "title": "SWU Christmas Specials - 21/12/2026 - 22:00"
@@ -31943,6 +32147,15 @@
   "minutes": 120,
   "size": 255604468,
   "title": "Spiney - 23/06/2026 - 05:00"
+ },
+ "https://replay.rinse.fm/swu/Stave281226.mp3": {
+  "channel": "swu",
+  "date": "2026-12-28T12:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Stave.jpeg",
+  "minutes": 60,
+  "size": 144010765,
+  "title": "Pessimist & Vega - 28/12/2026 - 12:00"
  },
  "https://replay.rinse.fm/swu/StayC300626.mp3": {
   "channel": "swu",
@@ -34723,6 +34936,29 @@
   "size": 196153942,
   "title": "Rinse Live From Sónar 2026 - 01/10/2026 - 21:00"
  },
+ "https://replay.rinse.fm/uk/Aleoda281226.mp3": {
+  "channel": "uk",
+  "date": "2026-12-28T16:00:00+00:00",
+  "genres": [
+   "House",
+   "Multigenre"
+  ],
+  "image": "https://image.rinse.fm/_/IMG_9749-Aloe-Vera.jpeg",
+  "minutes": 60,
+  "size": 144083905,
+  "title": "Rinse Friends & Family - 28/12/2026 - 16:00"
+ },
+ "https://replay.rinse.fm/uk/AlexQuinn281226_.mp3": {
+  "channel": "uk",
+  "date": "2026-12-28T12:00:00+00:00",
+  "genres": [
+   "House"
+  ],
+  "image": "https://image.rinse.fm/_/dougal-Alex-Quinn.png",
+  "minutes": 60,
+  "size": 143949089,
+  "title": "Rinse Friends & Family - 28/12/2026 - 12:00"
+ },
  "https://replay.rinse.fm/uk/Amaliah161126.mp3": {
   "channel": "uk",
   "date": "2026-11-16T18:00:00+00:00",
@@ -37115,6 +37351,19 @@
   "minutes": 60,
   "size": 142509628,
   "title": "Cuppa Sounds - 31/01/2025 - 10:00"
+ },
+ "https://replay.rinse.fm/uk/DARCICI281226.mp3": {
+  "channel": "uk",
+  "date": "2026-12-28T14:00:00+00:00",
+  "genres": [
+   "Dub",
+   "Electro",
+   "Bass"
+  ],
+  "image": "https://image.rinse.fm/_/IMG_4682-Darci-puchalski.jpg",
+  "minutes": 60,
+  "size": 144247913,
+  "title": "Rinse Friends & Family - 28/12/2026 - 14:00"
  },
  "https://replay.rinse.fm/uk/DJBrockiee111126.mp3": {
   "channel": "kool",
@@ -41112,6 +41361,17 @@
   "size": 144053110,
   "title": "Jaz Imsky - 12/11/2026 - 18:00"
  },
+ "https://replay.rinse.fm/uk/JennyWade281226.mp3": {
+  "channel": "uk",
+  "date": "2026-12-28T11:00:00+00:00",
+  "genres": [
+   "House"
+  ],
+  "image": "https://image.rinse.fm/_/IMG_6704-Jenny-Wade.jpg",
+  "minutes": 60,
+  "size": 144268820,
+  "title": "Rinse Friends & Family - 28/12/2026 - 11:00"
+ },
  "https://replay.rinse.fm/uk/JeremySylvester161026.mp3": {
   "channel": "uk",
   "date": "2026-10-16T14:00:00+01:00",
@@ -42028,6 +42288,19 @@
   "size": 144202978,
   "title": "Lil Silva - 29/07/2025 - 23:00"
  },
+ "https://replay.rinse.fm/uk/LilyAnn281226.mp3": {
+  "channel": "uk",
+  "date": "2026-12-28T15:00:00+00:00",
+  "genres": [
+   "Garage",
+   "House",
+   "Electronic"
+  ],
+  "image": "https://image.rinse.fm/_/IMG_3988-Lily-Ann.jpeg",
+  "minutes": 60,
+  "size": 144294942,
+  "title": "Rinse Friends & Family - 28/12/2026 - 15:00"
+ },
  "https://replay.rinse.fm/uk/LoganSama010625.mp3": {
   "channel": "uk",
   "date": "2026-07-05T21:00:00+01:00",
@@ -42230,6 +42503,19 @@
   "minutes": 60,
   "size": 144668211,
   "title": "Lu.Re - 31/07/2026 - 21:00"
+ },
+ "https://replay.rinse.fm/uk/LuceHaz281226.mp3": {
+  "channel": "uk",
+  "date": "2026-12-28T23:00:00+00:00",
+  "genres": [
+   "Footwork",
+   "Electro",
+   "Bass"
+  ],
+  "image": "https://image.rinse.fm/_/Screenshot-2026-12-24-at-02.07.50.png",
+  "minutes": 60,
+  "size": 144983517,
+  "title": "Rinse Friends & Family - 28/12/2026 - 23:00"
  },
  "https://replay.rinse.fm/uk/LupeFuentes240126.mp3": {
   "channel": "uk",
@@ -43664,6 +43950,19 @@
   "size": 143734950,
   "title": "Niall Smith - 07/09/2026 - 13:00"
  },
+ "https://replay.rinse.fm/uk/NicoleMyrie281226.mp3": {
+  "channel": "uk",
+  "date": "2026-12-28T13:00:00+00:00",
+  "genres": [
+   "House",
+   "Funky",
+   "Garage"
+  ],
+  "image": "https://image.rinse.fm/_/instc-2025-08-09-130043.221-Nicole-Myrie.jpeg",
+  "minutes": 60,
+  "size": 143210332,
+  "title": "Rinse Friends & Family - 28/12/2026 - 13:00"
+ },
  "https://replay.rinse.fm/uk/NightService250726.mp3": {
   "channel": "uk",
   "date": "2026-07-25T21:00:00+01:00",
@@ -44641,6 +44940,15 @@
   "size": 144122529,
   "title": "Pariah - 03/09/2026 - 22:00"
  },
+ "https://replay.rinse.fm/uk/Parvex281226.mp3": {
+  "channel": "uk",
+  "date": "2026-12-28T21:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/IMG_7258.jpeg",
+  "minutes": 60,
+  "size": 144426144,
+  "title": "Rinse Friends & Family - 28/12/2026 - 21:00"
+ },
  "https://replay.rinse.fm/uk/PatrickHinton080725.mp3": {
   "channel": "uk",
   "date": "2026-07-27T12:00:00+01:00",
@@ -45420,6 +45728,19 @@
   "minutes": 60,
   "size": 143814024,
   "title": "ryota - 13/06/2025 - 01:00"
+ },
+ "https://replay.rinse.fm/uk/SIKA28122826.mp3": {
+  "channel": "uk",
+  "date": "2026-12-28T17:00:00+00:00",
+  "genres": [
+   "Techno",
+   "Electronic",
+   "Ambient"
+  ],
+  "image": "https://image.rinse.fm/_/000088590009-Ansika-christi.jpeg",
+  "minutes": 60,
+  "size": 142616816,
+  "title": "Rinse Friends & Family - 28/12/2026 - 17:00"
  },
  "https://replay.rinse.fm/uk/SKALAH151026.mp3": {
   "channel": "uk",

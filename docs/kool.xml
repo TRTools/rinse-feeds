@@ -12,6 +12,36 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/kool.jpg?v=33b207a6</url><title>Kool FM</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/kool.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Sydney Bryce - 28/12/2026 - 20:00</title>
+<description>Kool FM, broadcast 28 Dec 2026 20:00. Drum &amp; Bass, Liquid</description>
+<enclosure url="https://replay.rinse.fm/kool/SyndenyBryce080326.mp3" length="138306860" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-138306860</guid>
+<pubDate>Mon, 28 Dec 2026 20:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/160925_Sydney_CamdenStudio_Sept_7-Sydney-Bryce_2026-03-04-150422_krxi.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Rinse Friends &amp; Family - 28/12/2026 - 19:00</title>
+<description>Kool FM, broadcast 28 Dec 2026 19:00. Drum &amp; Bass, Jungle, Liquid</description>
+<enclosure url="https://replay.rinse.fm/kool/STLLRD281226.mp3" length="148117181" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-148117181</guid>
+<pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Whitagram-Image-2.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Metalheadz - 28/12/2026 - 00:00</title>
+<description>Kool FM, broadcast 28 Dec 2026 00:00</description>
+<enclosure url="https://replay.rinse.fm/kool/DocScott221224.mp3" length="144381921" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144381921</guid>
+<pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Doc-Scott.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>Metalheadz - 27/12/2026 - 22:00</title>
 <description>Kool FM, broadcast 27 Dec 2026 22:00</description>
 <enclosure url="https://replay.rinse.fm/kool/Digital221224.mp3" length="144362081" type="audio/mpeg"/>
@@ -2979,36 +3009,6 @@
 <itunes:author>Kool FM</itunes:author>
 <itunes:duration>7200</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/Screenshot-2026-10-09-at-19.20.36.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Eastman - 11/10/2026 - 10:00</title>
-<description>Kool FM, broadcast 11 Oct 2026 10:00</description>
-<enclosure url="https://replay.rinse.fm/kool/Eastman111026.mp3" length="284531755" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-284531755</guid>
-<pubDate>Sun, 11 Oct 2026 10:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Eastman-April-2023.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Spearhead Records - 10/10/2026 - 23:00</title>
-<description>Kool FM, broadcast 10 Oct 2026 23:00. Drum &amp; Bass, Liquid</description>
-<enclosure url="https://replay.rinse.fm/kool/SpearheadRecords101026__.mp3" length="288440755" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288440755</guid>
-<pubDate>Sat, 10 Oct 2026 23:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Steve-Bcee-2026-by-Chelone-Wolf-Low-Res-1-Steve-Jeffery.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Daddy Nature - 10/10/2026 - 21:00</title>
-<description>Kool FM, broadcast 10 Oct 2026 21:00. Jungle, Rollers, Drum &amp; Bass</description>
-<enclosure url="https://replay.rinse.fm/kool/DaddyNature101026.mp3" length="288010249" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288010249</guid>
-<pubDate>Sat, 10 Oct 2026 21:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/ME-PRESS-1-Concrete-PR.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>
