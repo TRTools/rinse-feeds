@@ -22,6 +22,26 @@
 <itunes:image href="https://image.rinse.fm/_/Ink.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 <item>
+<title>Pessimist &amp; Vega - 28/12/2026 - 20:00</title>
+<description>SWU FM, broadcast 28 Dec 2026 20:00</description>
+<enclosure url="https://replay.rinse.fm/swu/Shyrka281226.mp3" length="144010767" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144010767</guid>
+<pubDate>Mon, 28 Dec 2026 20:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/SHYRKA.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Pessimist &amp; Vega - 28/12/2026 - 18:30</title>
+<description>SWU FM, broadcast 28 Dec 2026 18:30</description>
+<enclosure url="https://replay.rinse.fm/swu/Vega&amp;Hydro281226.mp3" length="216010522" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-216010522</guid>
+<pubDate>Mon, 28 Dec 2026 18:30:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>5400</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Screenshot-2026-12-28-at-20.09.47.png?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>Pessimist &amp; Vega - 28/12/2026 - 16:30</title>
 <description>SWU FM, broadcast 28 Dec 2026 16:30</description>
 <enclosure url="https://replay.rinse.fm/swu/OuterHeaven281226.mp3" length="144010779" type="audio/mpeg"/>
@@ -389,7 +409,7 @@
 <pubDate>Tue, 22 Dec 2026 18:00:00 +0000</pubDate>
 <itunes:author>SWU FM</itunes:author>
 <itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Fonzo-Yemz.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+<itunes:image href="https://image.rinse.fm/_/FONZOYEMZ.png?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 <item>
 <title>SWU Christmas Specials - 22/12/2026 - 16:00</title>
@@ -2990,26 +3010,6 @@
 <itunes:author>SWU FM</itunes:author>
 <itunes:duration>7200</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/Hazel_Oct_2026.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Zen Arcade - 18/10/2026 - 07:00</title>
-<description>SWU FM, broadcast 17 Oct 2026 12:00. Disco, House</description>
-<enclosure url="https://replay.rinse.fm/swu/ZenArcade171026.mp3" length="281977677" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-281977677</guid>
-<pubDate>Sat, 17 Oct 2026 12:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/ZenArcade_01.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Time To Rush - 16/10/2026 - 21:00</title>
-<description>SWU FM, broadcast 16 Oct 2026 21:00. Hardcore, Jungle, Old Skool</description>
-<enclosure url="https://replay.rinse.fm/swu/TimeToRush161026.mp3" length="288010183" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288010183</guid>
-<pubDate>Fri, 16 Oct 2026 21:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Noli_OCT_2026.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

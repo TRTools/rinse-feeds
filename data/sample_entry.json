@@ -1,73 +1,66 @@
 {
  "entry": {
   "__typename": "episode_episode_Entry",
-  "artistTitle": "Rinse Friends & Family Takeover",
+  "artistTitle": "Rinse Friends & Family Takeover with Imogen B2B Kaelyn",
   "channel": [
    {
     "__typename": "channel_channel_Entry",
     "channelColour": [
      {
       "__typename": "colour_Entry",
-      "id": "1164956",
-      "slug": "kool-red",
-      "title": "Kool Red"
+      "id": "95198",
+      "slug": "rinse-cyan",
+      "title": "Rinse Cyan"
      }
     ],
-    "channelLaunchDateTime": "2023-04-23T11:00:00+00:00",
+    "channelLaunchDateTime": null,
     "channelPagePreviewDateTime": null,
     "defaultTimezoneOffset": "Europe/London",
-    "extract": null,
-    "id": "946125",
+    "extract": "Live from London",
+    "id": "35",
     "isPermanentChannel": true,
-    "lft": 10,
-    "slug": "kool",
-    "streamerMountPoint": "https://admin.stream.rinse.fm/proxy/kool/stream",
-    "title": "Kool FM"
+    "lft": 2,
+    "slug": "uk",
+    "streamerMountPoint": "https://admin.stream.rinse.fm/proxy/rinse_uk/stream",
+    "title": "UK"
    }
   ],
-  "displayTitle": "with STLLRD",
-  "episodeDate": "2026-12-28T00:00:00+00:00",
+  "displayTitle": null,
+  "episodeDate": "2026-12-29T00:00:00+00:00",
   "episodeLength": 60,
-  "episodeTime": "2026-12-28T19:00:00+00:00",
-  "extract": "takeover business with the fam",
+  "episodeTime": "2026-12-29T00:00:00+00:00",
+  "extract": "Tune in for our first ever b2b featuring some electro, bass and other fun stuff",
   "featuredImage": [
    {
     "__typename": "media_Asset",
-    "filename": "Whitagram-Image-2.JPG",
+    "filename": "940261f6-42e7-4ea4-9e03-d9aff14e2c3e-Imogen-Smith.jpeg",
     "focalPoint": [
      0.5,
      0.5
     ],
     "hasFocalPoint": false,
-    "height": 1169,
-    "width": 1169
+    "height": 4032,
+    "width": 3024
    }
   ],
-  "fileUrl": "https://replay.rinse.fm/kool/STLLRD281226.mp3",
+  "fileUrl": "https://replay.rinse.fm/uk/Imogen&Kaelyn281226.mp3",
   "genreTag": [
    {
     "__typename": "genre_Tag",
     "isFeaturedTag": true,
     "isVisibleTag": true,
-    "slug": "dnb",
-    "title": "Drum & Bass"
+    "slug": "electro",
+    "title": "Electro"
    },
    {
     "__typename": "genre_Tag",
     "isFeaturedTag": true,
     "isVisibleTag": true,
-    "slug": "jungle",
-    "title": "Jungle"
-   },
-   {
-    "__typename": "genre_Tag",
-    "isFeaturedTag": false,
-    "isVisibleTag": false,
-    "slug": "liquid",
-    "title": "Liquid"
+    "slug": "bass",
+    "title": "Bass"
    }
   ],
-  "id": "2337275",
+  "id": "2337251",
   "isRebroadcast": false,
   "originalEpisode": [],
   "parentShow": [
@@ -102,11 +95,11 @@
     "url": "https://admin.rinse.fm/shows/rinse-staff-friends-family-takeover"
    }
   ],
-  "slug": "rinse-friends-family-28-12-2026-1900-2",
+  "slug": "rinse-friends-family-29-12-2026-0000",
   "subtitle": null,
-  "title": "Rinse Friends & Family - 28/12/2026 - 19:00",
+  "title": "Rinse Friends & Family - 29/12/2026 - 00:00",
   "youtubeStreamUrl": null
  },
- "image": "https://image.rinse.fm/_/Whitagram-Image-2.JPG",
+ "image": "https://image.rinse.fm/_/940261f6-42e7-4ea4-9e03-d9aff14e2c3e-Imogen-Smith.jpeg",
  "image_found_at": ".featuredImage.filename"
 }

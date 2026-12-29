@@ -1,6 +1,6 @@
 {
  "france": {
-  "count": 19,
+  "count": 22,
   "sample_fields": {
    "channel": [
     {
@@ -26,10 +26,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/france/Mileyserious281226.mp3"
+  "sample_url": "https://replay.rinse.fm/france/ENTRANAS291226(VBR).mp3"
  },
  "kool": {
-  "count": 57,
+  "count": 59,
   "sample_fields": {
    "channel": [
     {
@@ -55,10 +55,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/kool/STLLRD281226.mp3"
+  "sample_url": "https://replay.rinse.fm/kool/L-Side221226.mp3"
  },
  "swu": {
-  "count": 87,
+  "count": 76,
   "sample_fields": {
    "channel": [
     {
@@ -84,10 +84,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/swu/Ink281226.mp3"
+  "sample_url": "https://replay.rinse.fm/swu/Gremlinz281226.mp3"
  },
  "uk": {
-  "count": 58,
+  "count": 65,
   "sample_fields": {
    "channel": [
     {
@@ -113,6 +113,6 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/uk/LuceHaz281226.mp3"
+  "sample_url": "https://replay.rinse.fm/uk/Imogen&Kaelyn281226.mp3"
  }
 }

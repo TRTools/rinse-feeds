@@ -12,6 +12,16 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/uk.jpg?v=543baf20</url><title>Rinse FM</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/uk.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Rinse Friends &amp; Family - 29/12/2026 - 00:00</title>
+<description>Rinse FM, broadcast 29 Dec 2026 00:00. Electro, Bass</description>
+<enclosure url="https://replay.rinse.fm/uk/Imogen&amp;Kaelyn281226.mp3" length="143766263" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-143766263</guid>
+<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/940261f6-42e7-4ea4-9e03-d9aff14e2c3e-Imogen-Smith.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>Rinse Friends &amp; Family - 28/12/2026 - 23:00</title>
 <description>Rinse FM, broadcast 28 Dec 2026 23:00. Footwork, Electro, Bass</description>
 <enclosure url="https://replay.rinse.fm/uk/LuceHaz281226.mp3" length="144983517" type="audio/mpeg"/>
@@ -22,6 +32,16 @@
 <itunes:image href="https://image.rinse.fm/_/Screenshot-2026-12-24-at-02.07.50.png?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 <item>
+<title>Rinse Friends &amp; Family - 28/12/2026 - 22:00</title>
+<description>Rinse FM, broadcast 28 Dec 2026 22:00. Techno, Experimental</description>
+<enclosure url="https://replay.rinse.fm/uk/dirtywavez281226.mp3" length="144129828" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144129828</guid>
+<pubDate>Mon, 28 Dec 2026 22:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/1798454497888581824-1.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>Rinse Friends &amp; Family - 28/12/2026 - 21:00</title>
 <description>Rinse FM, broadcast 28 Dec 2026 21:00</description>
 <enclosure url="https://replay.rinse.fm/uk/Parvex281226.mp3" length="144426144" type="audio/mpeg"/>
@@ -30,6 +50,36 @@
 <itunes:author>Rinse FM</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/IMG_7258.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Rinse Friends &amp; Family - 28/12/2026 - 20:00</title>
+<description>Rinse FM, broadcast 28 Dec 2026 20:00. Electronic, House, Bass</description>
+<enclosure url="https://replay.rinse.fm/uk/Mio281226.mp3" length="143281121" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-143281121</guid>
+<pubDate>Mon, 28 Dec 2026 20:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/852C07A4-07D6-4FA3-8124-99DBFE60EF97-mio.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Rinse Friends &amp; Family - 28/12/2026 - 19:00</title>
+<description>Rinse FM, broadcast 28 Dec 2026 19:00</description>
+<enclosure url="https://replay.rinse.fm/uk/Tibor281226.mp3" length="141558344" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-141558344</guid>
+<pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/WhatsApp-Image-2026-12-28-at-00.36.27.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Rinse Friends &amp; Family - 28/12/2026 - 18:00</title>
+<description>Rinse FM, broadcast 28 Dec 2026 18:00. Dance, Bass, Experimental</description>
+<enclosure url="https://replay.rinse.fm/uk/Aneeka281226.mp3" length="144249023" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144249023</guid>
+<pubDate>Mon, 28 Dec 2026 18:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/IMG_8835-Aneeka-Moheed.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 <item>
 <title>Rinse Friends &amp; Family - 28/12/2026 - 17:00</title>
@@ -2960,56 +3010,6 @@
 <itunes:author>Rinse FM</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/IMG_8419-Taro-Stones.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Jossy Mitsu - 09/11/2026 - 22:00</title>
-<description>Rinse FM, broadcast 09 Nov 2026 22:00</description>
-<enclosure url="https://replay.rinse.fm/uk/JossyMitsu091126.mp3" length="144089729" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-144089729</guid>
-<pubDate>Mon, 09 Nov 2026 22:00:00 +0000</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Jossy-Mitsu-April-2021.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Karl F Eugen - 09/11/2026 - 21:00</title>
-<description>Rinse FM, broadcast 09 Nov 2026 21:00. House, Techno, Breakbeat</description>
-<enclosure url="https://replay.rinse.fm/uk/KarlFEugen091126.mp3" length="143947029" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-143947029</guid>
-<pubDate>Mon, 09 Nov 2026 21:00:00 +0000</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Foto-2025-08-07-23-05-39-Kalle-Iwanow.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Main Phase - 09/11/2026 - 19:00</title>
-<description>Rinse FM, broadcast 09 Nov 2026 19:00. House, Bass, Techno</description>
-<enclosure url="https://replay.rinse.fm/uk/MainPhase091126.mp3" length="289350410" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-289350410</guid>
-<pubDate>Mon, 09 Nov 2026 19:00:00 +0000</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/000002-main-phase.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Sharnie - 09/11/2026 - 17:00</title>
-<description>Rinse FM, broadcast 09 Nov 2026 17:00</description>
-<enclosure url="https://replay.rinse.fm/uk/Sharnie091126.mp3" length="140813969" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-140813969</guid>
-<pubDate>Mon, 09 Nov 2026 17:00:00 +0000</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/IMG_2497-Sharnie-Brown.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Braga Circuit - 09/11/2026 - 14:00</title>
-<description>Rinse FM, broadcast 09 Nov 2026 14:00</description>
-<enclosure url="https://replay.rinse.fm/uk/BragaCircuit091126.mp3" length="143917336" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-143917336</guid>
-<pubDate>Mon, 09 Nov 2026 14:00:00 +0000</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/000252740019-Joe-Burrows.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>
