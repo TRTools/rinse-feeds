@@ -1,6 +1,6 @@
 {
  "france": {
-  "count": 22,
+  "count": 21,
   "sample_fields": {
    "channel": [
     {
@@ -26,10 +26,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/france/ENTRANAS291226(VBR).mp3"
+  "sample_url": "https://replay.rinse.fm/france/ASIANCORE301226(VBR).mp3"
  },
  "kool": {
-  "count": 59,
+  "count": 65,
   "sample_fields": {
    "channel": [
     {
@@ -55,10 +55,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/kool/L-Side221226.mp3"
+  "sample_url": "https://replay.rinse.fm/kool/DJFlight251226.mp3"
  },
  "swu": {
-  "count": 76,
+  "count": 59,
   "sample_fields": {
    "channel": [
     {
@@ -87,7 +87,7 @@
   "sample_url": "https://replay.rinse.fm/swu/Gremlinz281226.mp3"
  },
  "uk": {
-  "count": 65,
+  "count": 61,
   "sample_fields": {
    "channel": [
     {
@@ -113,6 +113,6 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/uk/Imogen&Kaelyn281226.mp3"
+  "sample_url": "https://replay.rinse.fm/uk/Gilla231226.mp3"
  }
 }

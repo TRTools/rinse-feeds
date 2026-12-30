@@ -293,6 +293,15 @@
   "size": 120829463,
   "title": "ARTEM - 18/12/2026 - 15:00"
  },
+ "https://replay.rinse.fm/france/ASIANCORE301226(VBR).mp3": {
+  "channel": "france",
+  "date": "2026-12-30T16:00:00+00:00",
+  "genres": [],
+  "image": null,
+  "minutes": 60,
+  "size": 125154451,
+  "title": "ASIAN CORE - 30/12/2026 - 16:00"
+ },
  "https://replay.rinse.fm/france/ASIANCOREINVITENHUXUANHUA250926(VBR)mp3.mp3": {
   "channel": "france",
   "date": "2026-09-25T19:00:00+01:00",
@@ -7470,6 +7479,15 @@
   "size": null,
   "title": "Rythme Brisé - 07/09/2026 - 17:00"
  },
+ "https://replay.rinse.fm/france/Rythmebrisé241126(320).mp3": {
+  "channel": "france",
+  "date": "2026-12-30T15:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/389bd69d-7d38-4346-8a13-566a3e878a4b-Antoine-Abi-Khalil.jpeg",
+  "minutes": 60,
+  "size": null,
+  "title": "Rythme Brisé - 30/12/2026 - 15:00"
+ },
  "https://replay.rinse.fm/france/SABORAMI141226.mp3": {
   "channel": "france",
   "date": "2026-12-14T16:00:00+00:00",
@@ -11977,8 +11995,11 @@
  "https://replay.rinse.fm/kool/ChineseDaughter271126.mp3": {
   "channel": "kool",
   "date": "2026-11-27T21:00:00+00:00",
-  "genres": [],
-  "image": "https://image.rinse.fm/_/Chinese-Daughter-March-2023.jpeg",
+  "genres": [
+   "Jungle",
+   "Drum & Bass"
+  ],
+  "image": "https://image.rinse.fm/_/Chinese-Daughter-B2B-Silva-Snipa-Website-Photo.png",
   "minutes": 120,
   "size": 289276710,
   "title": "Chinese Daughter - 27/11/2026 - 21:00"
@@ -13502,6 +13523,15 @@
   "minutes": 60,
   "size": 144706684,
   "title": "Eksman Presents Next Hype - 06/12/2026 - 21:00"
+ },
+ "https://replay.rinse.fm/kool/Eksman151026.mp3": {
+  "channel": "kool",
+  "date": "2026-12-30T21:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Eksman-with-Amplify-Website-Photo_2026-10-15-141006_fchb.png",
+  "minutes": 60,
+  "size": 143542657,
+  "title": "Eksman Presents Next Hype - 30/12/2026 - 21:00"
  },
  "https://replay.rinse.fm/kool/Eksman261025.mp3": {
   "channel": "kool",
@@ -29007,7 +29037,7 @@
   "channel": "swu",
   "date": "2026-12-23T21:00:00+00:00",
   "genres": [],
-  "image": "https://image.rinse.fm/_/Oh91.jpg",
+  "image": "https://image.rinse.fm/_/OH91.jpeg",
   "minutes": 60,
   "size": 100691088,
   "title": "SWU Christmas Specials - 23/12/2026 - 21:00"
@@ -31636,7 +31666,7 @@
   "channel": "swu",
   "date": "2026-12-23T22:00:00+00:00",
   "genres": [],
-  "image": "https://image.rinse.fm/_/Sir-Hiss-Jan-2026.jpg",
+  "image": "https://image.rinse.fm/_/Sylla.jpeg",
   "minutes": 60,
   "size": 144018757,
   "title": "SWU Christmas Specials - 23/12/2026 - 22:00"
