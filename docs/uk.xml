@@ -12,6 +12,25 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/uk.jpg?v=543baf20</url><title>Rinse FM</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/uk.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>NIKS - 31/12/2026 - 22:00</title>
+<description>Rinse FM, broadcast 31 Dec 2026 17:00. House, Techno</description>
+<enclosure url="https://replay.rinse.fm/uk/NIKS311222.mp3" length="289653498" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-289653498</guid>
+<pubDate>Thu, 31 Dec 2026 17:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/NIKS_Webite-Episode-_No-Text-Overlayed_-Square_2022-12-30-145537_hznx.png?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Supa D - 31/12/2022 - 15:00</title>
+<description>Rinse FM, broadcast 31 Dec 2026 15:00</description>
+<enclosure url="https://replay.rinse.fm/uk/SupaD311222.mp3" length="286638412" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-286638412</guid>
+<pubDate>Thu, 31 Dec 2026 15:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:image href="https://image.rinse.fm/_/Supa-D.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>Rinse Friends &amp; Family - 29/12/2026 - 00:00</title>
 <description>Rinse FM, broadcast 29 Dec 2026 00:00. Electro, Bass</description>
 <enclosure url="https://replay.rinse.fm/uk/Imogen&amp;Kaelyn281226.mp3" length="143766263" type="audio/mpeg"/>
@@ -2990,26 +3009,6 @@
 <itunes:author>Rinse FM</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/Space-Princess-Asset-Jordan-Mae-Antoinette.png?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Papaoul - 10/11/2026 - 10:00</title>
-<description>Rinse FM, broadcast 10 Nov 2026 10:00</description>
-<enclosure url="https://replay.rinse.fm/uk/Papoul101126.mp3" length="288012296" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288012296</guid>
-<pubDate>Tue, 10 Nov 2026 10:00:00 +0000</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Papaoul_07_Matilda-Hill-Jenkins-Gabriel-Gahan_2023-11-28-093144_vccr.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Stones Taro - 09/11/2026 - 23:00</title>
-<description>Rinse FM, broadcast 09 Nov 2026 23:00. Dubstep, Techno, Bass</description>
-<enclosure url="https://replay.rinse.fm/uk/StonesTaro091126.mp3" length="144314824" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-144314824</guid>
-<pubDate>Mon, 09 Nov 2026 23:00:00 +0000</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/IMG_8419-Taro-Stones.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

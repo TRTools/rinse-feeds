@@ -19469,6 +19469,19 @@
   "size": 288009898,
   "title": "A For Alpha - 29/07/2026 - 19:00"
  },
+ "https://replay.rinse.fm/swu/AForAlpha250524.mp3": {
+  "channel": "swu",
+  "date": "2026-12-31T13:00:00+00:00",
+  "genres": [
+   "House",
+   "Garage",
+   "Dance"
+  ],
+  "image": "https://image.rinse.fm/_/AFORALPHA.png",
+  "minutes": 60,
+  "size": 179736583,
+  "title": "A For Alpha - 31/12/2026 - 13:00"
+ },
  "https://replay.rinse.fm/swu/AGandFriendsPart1221224.mp3": {
   "channel": "swu",
   "date": "2026-12-24T18:00:00+00:00",
@@ -27073,7 +27086,7 @@
   "channel": "swu",
   "date": "2026-12-22T17:00:00+00:00",
   "genres": [],
-  "image": "https://image.rinse.fm/_/Kassian-1-Kassian.jpg",
+  "image": "https://image.rinse.fm/_/KASSIAN-Kassian-1.jpg",
   "minutes": 60,
   "size": 144011101,
   "title": "SWU Christmas Specials - 22/12/2026 - 17:00"
@@ -27441,6 +27454,19 @@
   "minutes": 60,
   "size": 144010692,
   "title": "LMajor - 08/08/2026 - 05:00"
+ },
+ "https://replay.rinse.fm/swu/LSTDNotion300923mp3.mp3": {
+  "channel": "swu",
+  "date": "2026-12-31T20:00:00+00:00",
+  "genres": [
+   "Garage",
+   "Bass",
+   "Dance"
+  ],
+  "image": "https://image.rinse.fm/_/notionpressshot2-NOTION-June23.JPG",
+  "minutes": 60,
+  "size": 144508905,
+  "title": "Notion - 31/12/2026 - 20:00"
  },
  "https://replay.rinse.fm/swu/LaLa261223.mp3": {
   "channel": "swu",
@@ -27877,6 +27903,19 @@
   "minutes": 60,
   "size": 144010409,
   "title": "MAMBA - 27/06/2026 - 18:00"
+ },
+ "https://replay.rinse.fm/swu/MESSIEB2BRedlight250525.mp3": {
+  "channel": "swu",
+  "date": "2026-12-31T16:30:00+00:00",
+  "genres": [
+   "Funky",
+   "Breakbeat",
+   "Bass"
+  ],
+  "image": "https://image.rinse.fm/_/Redlight-Feb-2020.jpeg",
+  "minutes": 90,
+  "size": 210620217,
+  "title": "Love Saves The Day - 31/12/2026 - 16:30"
  },
  "https://replay.rinse.fm/swu/MINNIM030726.mp3": {
   "channel": "swu",
@@ -33935,6 +33974,19 @@
   "size": 288009911,
   "title": "Western Lore - 27/08/2026 - 23:00"
  },
+ "https://replay.rinse.fm/swu/WilfyD240525.mp3": {
+  "channel": "swu",
+  "date": "2026-12-31T11:00:00+00:00",
+  "genres": [
+   "Funky",
+   "Bass",
+   "Electronic"
+  ],
+  "image": "https://image.rinse.fm/_/LSTD23_Sunday_MeganIp_0091-Web.jpeg",
+  "minutes": 60,
+  "size": 216010585,
+  "title": "Love Saves The Day - 31/12/2026 - 11:00"
+ },
  "https://replay.rinse.fm/swu/Winona020524.mp3": {
   "channel": "swu",
   "date": "2026-09-17T14:00:00+01:00",
@@ -33999,6 +34051,19 @@
   "minutes": 120,
   "size": 288011006,
   "title": "Worm Disco Club - 16/11/2026 - 12:00"
+ },
+ "https://replay.rinse.fm/swu/YUQT250524.mp3": {
+  "channel": "swu",
+  "date": "2026-12-31T19:00:00+00:00",
+  "genres": [
+   "Garage",
+   "House",
+   "Breakbeat"
+  ],
+  "image": "https://image.rinse.fm/_/yuqt.png",
+  "minutes": 60,
+  "size": 140691779,
+  "title": "Y U QT - 31/12/2026 - 19:00"
  },
  "https://replay.rinse.fm/swu/Yanari161026.mp3": {
   "channel": "swu",
@@ -43824,6 +43889,18 @@
   "size": 144173708,
   "title": "NIKS - 26/11/2026 - 22:00"
  },
+ "https://replay.rinse.fm/uk/NIKS311222.mp3": {
+  "channel": "uk",
+  "date": "2026-12-31T17:00:00+00:00",
+  "genres": [
+   "House",
+   "Techno"
+  ],
+  "image": "https://image.rinse.fm/_/NIKS_Webite-Episode-_No-Text-Overlayed_-Square_2022-12-30-145537_hznx.png",
+  "minutes": 120,
+  "size": 289653498,
+  "title": "NIKS - 31/12/2026 - 22:00"
+ },
  "https://replay.rinse.fm/uk/NLDC081126.mp3": {
   "channel": "uk",
   "date": "2026-11-08T20:00:00+00:00",
@@ -47380,6 +47457,15 @@
   "minutes": 120,
   "size": 287963268,
   "title": "Supa D - 21/09/2025 - 15:00"
+ },
+ "https://replay.rinse.fm/uk/SupaD311222.mp3": {
+  "channel": "uk",
+  "date": "2026-12-31T15:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Supa-D.jpg",
+  "minutes": null,
+  "size": 286638412,
+  "title": "Supa D - 31/12/2022 - 15:00"
  },
  "https://replay.rinse.fm/uk/Surusinghe150926.mp3": {
   "channel": "uk",

@@ -12,6 +12,56 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/swu.jpg?v=349c5b9a</url><title>SWU FM</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/swu.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Notion - 31/12/2026 - 20:00</title>
+<description>SWU FM, broadcast 31 Dec 2026 20:00. Garage, Bass, Dance</description>
+<enclosure url="https://replay.rinse.fm/swu/LSTDNotion300923mp3.mp3" length="144508905" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-144508905</guid>
+<pubDate>Thu, 31 Dec 2026 20:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/notionpressshot2-NOTION-June23.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Y U QT - 31/12/2026 - 19:00</title>
+<description>SWU FM, broadcast 31 Dec 2026 19:00. Garage, House, Breakbeat</description>
+<enclosure url="https://replay.rinse.fm/swu/YUQT250524.mp3" length="140691779" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-140691779</guid>
+<pubDate>Thu, 31 Dec 2026 19:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/yuqt.png?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Love Saves The Day - 31/12/2026 - 16:30</title>
+<description>SWU FM, broadcast 31 Dec 2026 16:30. Funky, Breakbeat, Bass</description>
+<enclosure url="https://replay.rinse.fm/swu/MESSIEB2BRedlight250525.mp3" length="210620217" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-210620217</guid>
+<pubDate>Thu, 31 Dec 2026 16:30:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>5400</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Redlight-Feb-2020.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>A For Alpha - 31/12/2026 - 13:00</title>
+<description>SWU FM, broadcast 31 Dec 2026 13:00. House, Garage, Dance</description>
+<enclosure url="https://replay.rinse.fm/swu/AForAlpha250524.mp3" length="179736583" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-179736583</guid>
+<pubDate>Thu, 31 Dec 2026 13:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/AFORALPHA.png?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Love Saves The Day - 31/12/2026 - 11:00</title>
+<description>SWU FM, broadcast 31 Dec 2026 11:00. Funky, Bass, Electronic</description>
+<enclosure url="https://replay.rinse.fm/swu/WilfyD240525.mp3" length="216010585" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-216010585</guid>
+<pubDate>Thu, 31 Dec 2026 11:00:00 +0000</pubDate>
+<itunes:author>SWU FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/LSTD23_Sunday_MeganIp_0091-Web.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>Pessimist &amp; Vega - 28/12/2026 - 23:00</title>
 <description>SWU FM, broadcast 28 Dec 2026 23:00</description>
 <enclosure url="https://replay.rinse.fm/swu/Ink281226.mp3" length="144010761" type="audio/mpeg"/>
@@ -2960,56 +3010,6 @@
 <itunes:author>SWU FM</itunes:author>
 <itunes:duration>7200</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/Kaotik-Kartel-Oct-26.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Stay Up Forever - 17/10/2026 - 23:00</title>
-<description>SWU FM, broadcast 17 Oct 2026 23:00. Techno, Acid</description>
-<enclosure url="https://replay.rinse.fm/swu/StayUpForever171026.mp3" length="286467609" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-286467609</guid>
-<pubDate>Sat, 17 Oct 2026 23:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Bahar-Canca_Oct_26.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>TOYS Berlin - 17/10/2026 - 21:00</title>
-<description>SWU FM, broadcast 17 Oct 2026 21:00. Multigenre, R&amp;B, Pop</description>
-<enclosure url="https://replay.rinse.fm/swu/ToysBerlin171026.mp3" length="288010937" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288010937</guid>
-<pubDate>Sat, 17 Oct 2026 21:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/ASA808_OCT_2026.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Banoffee Pies with DJ Autumn - 17/10/2026 - 19:00</title>
-<description>SWU FM, broadcast 17 Oct 2026 19:00. Techno, House, Dance</description>
-<enclosure url="https://replay.rinse.fm/swu/BanoffeePies171026.mp3" length="288010913" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288010913</guid>
-<pubDate>Sat, 17 Oct 2026 19:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Banoffee-Pies_AUGUST1_2023.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>YOSH - 17/10/2026 - 17:00</title>
-<description>SWU FM, broadcast 17 Oct 2026 17:00. Garage, House</description>
-<enclosure url="https://replay.rinse.fm/swu/Yosh171026.mp3" length="288010889" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288010889</guid>
-<pubDate>Sat, 17 Oct 2026 17:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/S.r._OCT_2026.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Hazel Marimba - 17/10/2026 - 14:00</title>
-<description>SWU FM, broadcast 17 Oct 2026 14:00. Bass, Techno, Dubstep</description>
-<enclosure url="https://replay.rinse.fm/swu/HazelMarimba171026.mp3" length="288010917" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288010917</guid>
-<pubDate>Sat, 17 Oct 2026 14:00:00 +0100</pubDate>
-<itunes:author>SWU FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Hazel_Oct_2026.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

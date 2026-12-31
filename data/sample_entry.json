@@ -1,244 +1,53 @@
 {
  "entry": {
   "__typename": "episode_episode_Entry",
-  "artistTitle": "DJ Flight B2B Mantra B2B Tasha",
+  "artistTitle": null,
   "channel": [
    {
     "__typename": "channel_channel_Entry",
     "channelColour": [
      {
       "__typename": "colour_Entry",
-      "id": "1164956",
-      "slug": "kool-red",
-      "title": "Kool Red"
+      "id": "95198",
+      "slug": "rinse-cyan",
+      "title": "Rinse Cyan"
      }
     ],
-    "channelLaunchDateTime": "2023-04-23T11:00:00+00:00",
+    "channelLaunchDateTime": null,
     "channelPagePreviewDateTime": null,
     "defaultTimezoneOffset": "Europe/London",
-    "extract": null,
-    "id": "946125",
+    "extract": "Live from London",
+    "id": "35",
     "isPermanentChannel": true,
-    "lft": 10,
-    "slug": "kool",
-    "streamerMountPoint": "https://admin.stream.rinse.fm/proxy/kool/stream",
-    "title": "Kool FM"
+    "lft": 2,
+    "slug": "uk",
+    "streamerMountPoint": "https://admin.stream.rinse.fm/proxy/rinse_uk/stream",
+    "title": "UK"
    }
   ],
-  "displayTitle": null,
-  "episodeDate": "2026-12-30T00:00:00+00:00",
-  "episodeLength": 120,
-  "episodeTime": "2026-12-30T17:00:00+00:00",
+  "displayTitle": "(2015)",
+  "episodeDate": "2022-12-31T00:00:00+00:00",
+  "episodeLength": null,
+  "episodeTime": "2026-12-31T15:00:00+00:00",
   "extract": null,
-  "featuredImage": [],
-  "fileUrl": "https://replay.rinse.fm/kool/DJFlight251226.mp3",
-  "genreTag": [],
-  "id": "2337074",
-  "isRebroadcast": true,
-  "originalEpisode": [
+  "featuredImage": [
    {
-    "__typename": "episode_episode_Entry",
-    "artistTitle": "DJ Flight B2B Mantra B2B Tasha",
-    "channel": [
-     {
-      "__typename": "channel_channel_Entry",
-      "channelColour": [
-       {
-        "__typename": "colour_Entry",
-        "id": "1164956",
-        "slug": "kool-red",
-        "title": "Kool Red"
-       }
-      ],
-      "channelLaunchDateTime": "2023-04-23T11:00:00+00:00",
-      "channelPagePreviewDateTime": null,
-      "defaultTimezoneOffset": "Europe/London",
-      "extract": null,
-      "id": "946125",
-      "isPermanentChannel": true,
-      "lft": 10,
-      "slug": "kool",
-      "streamerMountPoint": "https://admin.stream.rinse.fm/proxy/kool/stream",
-      "title": "Kool FM"
-     }
+    "__typename": "media_Asset",
+    "filename": "Supa-D.jpg",
+    "focalPoint": [
+     0.5,
+     0.5
     ],
-    "displayTitle": null,
-    "episodeDate": "2026-12-25T00:00:00+00:00",
-    "episodeLength": 120,
-    "episodeTime": "2026-12-30T19:00:00+00:00",
-    "extract": null,
-    "featuredImage": [
-     {
-      "__typename": "media_Asset",
-      "filename": "115c1b82-e9b4-43c8-8039-389f3d6aaf6d.JPG",
-      "focalPoint": [
-       0.5,
-       0.5
-      ],
-      "hasFocalPoint": false,
-      "height": 1600,
-      "width": 1200
-     }
-    ],
-    "fileUrl": "https://replay.rinse.fm/kool/DJFlight251226.mp3",
-    "genreTag": [],
-    "id": "2336521",
-    "isRebroadcast": false,
-    "parentShow": [
-     {
-      "__typename": "show_show_Entry",
-      "channel": [
-       {
-        "__typename": "channel_channel_Entry",
-        "slug": "kool"
-       }
-      ],
-      "defaultEpisodeImage": [],
-      "extract": "DJ Flight is widely regarded as one of the foundations of Drum & Bass and a pioneer of dance music. As a DJ and a radio presenter, she has been at the forefront of the scene’s transitional periods by championing underground music and eclectic producers.",
-      "featuredImage": [
-       {
-        "__typename": "media_Asset",
-        "filename": "DJ-Flight-April-2023.jpeg",
-        "focalPoint": [
-         0.5,
-         0.5
-        ],
-        "hasFocalPoint": false,
-        "height": 1365,
-        "width": 2048
-       }
-      ],
-      "genreTag": [
-       {
-        "__typename": "genre_Tag",
-        "slug": "dnb",
-        "title": "Drum & Bass"
-       },
-       {
-        "__typename": "genre_Tag",
-        "slug": "jungle",
-        "title": "Jungle"
-       }
-      ],
-      "id": "1042359",
-      "showStatus": "highlighted",
-      "slug": "dj-flight",
-      "title": "DJ Flight",
-      "url": "https://admin.rinse.fm/shows/dj-flight"
-     },
-     {
-      "__typename": "show_show_Entry",
-      "channel": [
-       {
-        "__typename": "channel_channel_Entry",
-        "slug": "uk"
-       }
-      ],
-      "defaultEpisodeImage": [],
-      "extract": "Techno focused, Tasha supplies her brand of solid grooves inspired by the bass of the UK, alongside 4x4 Techno forms born in Berlin and Detroit. The freshest cuts mixed in with some old gems and other styles in between.",
-      "featuredImage": [
-       {
-        "__typename": "media_Asset",
-        "filename": "Webite-Episode-_No-Text-Overlayed_-Square_2023-03-15-162118_zwyu.png",
-        "focalPoint": [
-         0.5,
-         0.5
-        ],
-        "hasFocalPoint": false,
-        "height": 1600,
-        "width": 1600
-       }
-      ],
-      "genreTag": [
-       {
-        "__typename": "genre_Tag",
-        "slug": "techno",
-        "title": "Techno"
-       },
-       {
-        "__typename": "genre_Tag",
-        "slug": "electronic",
-        "title": "Electronic"
-       },
-       {
-        "__typename": "genre_Tag",
-        "slug": "house",
-        "title": "House"
-       }
-      ],
-      "id": "11946",
-      "showStatus": "highlighted",
-      "slug": "tasha",
-      "title": "Tasha",
-      "url": "https://admin.rinse.fm/shows/tasha"
-     },
-     {
-      "__typename": "show_show_Entry",
-      "channel": [
-       {
-        "__typename": "channel_channel_Entry",
-        "slug": "kool"
-       }
-      ],
-      "defaultEpisodeImage": [],
-      "extract": null,
-      "featuredImage": [],
-      "genreTag": [],
-      "id": "1884150",
-      "showStatus": "highlighted",
-      "slug": "mantra",
-      "title": "Mantra",
-      "url": "https://admin.rinse.fm/shows/mantra"
-     }
-    ],
-    "slug": "dj-flight-25-12-2026-1900",
-    "subtitle": null,
-    "title": "DJ Flight - 25/12/2026 - 19:00",
-    "youtubeStreamUrl": null
+    "hasFocalPoint": false,
+    "height": 852,
+    "width": 852
    }
   ],
+  "fileUrl": "https://replay.rinse.fm/uk/SupaD311222.mp3",
+  "genreTag": [],
+  "id": "718894",
+  "isRebroadcast": false,
   "parentShow": [
-   {
-    "__typename": "show_show_Entry",
-    "channel": [
-     {
-      "__typename": "channel_channel_Entry",
-      "slug": "kool"
-     }
-    ],
-    "defaultEpisodeImage": [],
-    "extract": "DJ Flight is widely regarded as one of the foundations of Drum & Bass and a pioneer of dance music. As a DJ and a radio presenter, she has been at the forefront of the scene’s transitional periods by championing underground music and eclectic producers.",
-    "featuredImage": [
-     {
-      "__typename": "media_Asset",
-      "filename": "DJ-Flight-April-2023.jpeg",
-      "focalPoint": [
-       0.5,
-       0.5
-      ],
-      "hasFocalPoint": false,
-      "height": 1365,
-      "width": 2048
-     }
-    ],
-    "genreTag": [
-     {
-      "__typename": "genre_Tag",
-      "slug": "dnb",
-      "title": "Drum & Bass"
-     },
-     {
-      "__typename": "genre_Tag",
-      "slug": "jungle",
-      "title": "Jungle"
-     }
-    ],
-    "id": "1042359",
-    "showStatus": "highlighted",
-    "slug": "dj-flight",
-    "title": "DJ Flight",
-    "url": "https://admin.rinse.fm/shows/dj-flight"
-   },
    {
     "__typename": "show_show_Entry",
     "channel": [
@@ -247,68 +56,46 @@
       "slug": "uk"
      }
     ],
-    "defaultEpisodeImage": [],
-    "extract": "Techno focused, Tasha supplies her brand of solid grooves inspired by the bass of the UK, alongside 4x4 Techno forms born in Berlin and Detroit. The freshest cuts mixed in with some old gems and other styles in between.",
-    "featuredImage": [
+    "defaultEpisodeImage": [
      {
       "__typename": "media_Asset",
-      "filename": "Webite-Episode-_No-Text-Overlayed_-Square_2023-03-15-162118_zwyu.png",
+      "filename": "Supa-D.jpg",
       "focalPoint": [
        0.5,
        0.5
       ],
       "hasFocalPoint": false,
-      "height": 1600,
-      "width": 1600
+      "height": 852,
+      "width": 852
      }
     ],
-    "genreTag": [
-     {
-      "__typename": "genre_Tag",
-      "slug": "techno",
-      "title": "Techno"
-     },
-     {
-      "__typename": "genre_Tag",
-      "slug": "electronic",
-      "title": "Electronic"
-     },
-     {
-      "__typename": "genre_Tag",
-      "slug": "house",
-      "title": "House"
-     }
-    ],
-    "id": "11946",
-    "showStatus": "highlighted",
-    "slug": "tasha",
-    "title": "Tasha",
-    "url": "https://admin.rinse.fm/shows/tasha"
-   },
-   {
-    "__typename": "show_show_Entry",
-    "channel": [
-     {
-      "__typename": "channel_channel_Entry",
-      "slug": "kool"
-     }
-    ],
-    "defaultEpisodeImage": [],
     "extract": null,
-    "featuredImage": [],
+    "featuredImage": [
+     {
+      "__typename": "media_Asset",
+      "filename": "Supa-D.jpg",
+      "focalPoint": [
+       0.5,
+       0.5
+      ],
+      "hasFocalPoint": false,
+      "height": 852,
+      "width": 852
+     }
+    ],
     "genreTag": [],
-    "id": "1884150",
+    "id": "718890",
     "showStatus": "highlighted",
-    "slug": "mantra",
-    "title": "Mantra",
-    "url": "https://admin.rinse.fm/shows/mantra"
+    "slug": "supa-d",
+    "title": "Supa D",
+    "url": "https://admin.rinse.fm/shows/supa-d"
    }
   ],
-  "slug": "dj-flight-25-12-2026-1900-2",
+  "slug": "supa-d-30-12-2022-1500",
   "subtitle": null,
-  "title": "DJ Flight - 30/12/2026 - 17:00",
+  "title": "Supa D - 31/12/2022 - 15:00",
   "youtubeStreamUrl": null
  },
- "image": "https://image.rinse.fm/_/DJ-Flight-April-2023.jpeg",
- "image_found_at": ".parentShow.featuredImage.filename"
+ "image": "https://image.rinse.fm/_/Supa-D.jpg",
+ "image_found_at": ".featuredImage.filename"
 }
