@@ -12,6 +12,46 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/uk.jpg?v=543baf20</url><title>Rinse FM</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/uk.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Steel City Dance Discs - 01/01/2027 - 22:00</title>
+<description>Rinse FM, broadcast 01 Jan 2027 22:00. Electronic, Jungle</description>
+<enclosure url="https://replay.rinse.fm/uk/SteelCityDanceDiscs151026_.mp3" length="155965508" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-155965508</guid>
+<pubDate>Fri, 01 Jan 2027 22:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/WhatsApp-Image-2026-10-05-at-18.01.16-Sebastian-Swanborough.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Silva Bumpa - 01/01/2027 - 18:00</title>
+<description>Rinse FM, broadcast 01 Jan 2027 18:00. Garage</description>
+<enclosure url="https://replay.rinse.fm/uk/SilvaBumpa140426.mp3" length="286458616" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-286458616</guid>
+<pubDate>Fri, 01 Jan 2027 18:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/IMG_7743-Harry-Eagle.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Uncle Dugs - 01/01/2027 - 11:00</title>
+<description>Rinse FM, broadcast 01 Jan 2027 11:00</description>
+<enclosure url="https://replay.rinse.fm/uk/UncleDugs2440426.mp3" length="432217309" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-432217309</guid>
+<pubDate>Fri, 01 Jan 2027 11:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>10800</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/Uncle-Dugs-with-Frankie-Bones-Website-Photo.png?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Tasha - 01/01/2027 - 09:00</title>
+<description>Rinse FM, broadcast 01 Jan 2027 09:00. Dub, Reggae, Roots</description>
+<enclosure url="https://replay.rinse.fm/uk/Tasha010127.mp3" length="288082374" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288082374</guid>
+<pubDate>Fri, 01 Jan 2027 09:00:00 +0000</pubDate>
+<itunes:author>Rinse FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/9f3c4a22-a60e-4547-a14e-a2d1379058dd.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>NIKS - 31/12/2026 - 22:00</title>
 <description>Rinse FM, broadcast 31 Dec 2026 17:00. House, Techno</description>
 <enclosure url="https://replay.rinse.fm/uk/NIKS311222.mp3" length="289653498" type="audio/mpeg"/>
@@ -2969,46 +3009,6 @@
 <itunes:author>Rinse FM</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/FD87B0EC-2C29-41D3-8849-4A7F7995AAF1-Sophia-Ziskin.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Brighter Days Family - 10/11/2026 - 15:00</title>
-<description>Rinse FM, broadcast 10 Nov 2026 15:00</description>
-<enclosure url="https://replay.rinse.fm/uk/BrighterDaysFamilyTX101126.mp3" length="287409445" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-287409445</guid>
-<pubDate>Tue, 10 Nov 2026 15:00:00 +0000</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Brighter-Days-March-2023.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>HABITAT - 10/11/2026 - 14:00</title>
-<description>Rinse FM, broadcast 10 Nov 2026 14:00. House, Funky, Amapiano</description>
-<enclosure url="https://replay.rinse.fm/uk/HabitatTX101126.mp3" length="145182054" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-145182054</guid>
-<pubDate>Tue, 10 Nov 2026 14:00:00 +0000</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Yung_omz_Press-Shot_1600x.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Meena Sears - 10/11/2026 - 13:00</title>
-<description>Rinse FM, broadcast 10 Nov 2026 13:00</description>
-<enclosure url="https://replay.rinse.fm/uk/MeenaTX101126.mp3" length="137089346" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-137089346</guid>
-<pubDate>Tue, 10 Nov 2026 13:00:00 +0000</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Meena-Sears-July-2025.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Jordan Mae - 10/11/2026 - 12:00</title>
-<description>Rinse FM, broadcast 10 Nov 2026 12:00. Soul, Jazz, Funk</description>
-<enclosure url="https://replay.rinse.fm/uk/JORDANMAETX101126.mp3" length="145486156" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-145486156</guid>
-<pubDate>Tue, 10 Nov 2026 12:00:00 +0000</pubDate>
-<itunes:author>Rinse FM</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Space-Princess-Asset-Jordan-Mae-Antoinette.png?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

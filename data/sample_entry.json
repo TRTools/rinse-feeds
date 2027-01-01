@@ -1,7 +1,7 @@
 {
  "entry": {
   "__typename": "episode_episode_Entry",
-  "artistTitle": null,
+  "artistTitle": "Tasha & Ben Sims",
   "channel": [
    {
     "__typename": "channel_channel_Entry",
@@ -25,28 +25,51 @@
     "title": "UK"
    }
   ],
-  "displayTitle": "(2015)",
-  "episodeDate": "2022-12-31T00:00:00+00:00",
-  "episodeLength": null,
-  "episodeTime": "2026-12-31T15:00:00+00:00",
+  "displayTitle": "NYD Roots & Dub Special",
+  "episodeDate": "2027-01-01T00:00:00+00:00",
+  "episodeLength": 120,
+  "episodeTime": "2027-01-01T09:00:00+00:00",
   "extract": null,
   "featuredImage": [
    {
     "__typename": "media_Asset",
-    "filename": "Supa-D.jpg",
+    "filename": "9f3c4a22-a60e-4547-a14e-a2d1379058dd.jpeg",
     "focalPoint": [
      0.5,
      0.5
     ],
     "hasFocalPoint": false,
-    "height": 852,
-    "width": 852
+    "height": 1600,
+    "width": 1600
    }
   ],
-  "fileUrl": "https://replay.rinse.fm/uk/SupaD311222.mp3",
-  "genreTag": [],
-  "id": "718894",
+  "fileUrl": "https://replay.rinse.fm/uk/Tasha010127.mp3",
+  "genreTag": [
+   {
+    "__typename": "genre_Tag",
+    "isFeaturedTag": false,
+    "isVisibleTag": true,
+    "slug": "dub",
+    "title": "Dub"
+   },
+   {
+    "__typename": "genre_Tag",
+    "isFeaturedTag": false,
+    "isVisibleTag": true,
+    "slug": "reggae",
+    "title": "Reggae"
+   },
+   {
+    "__typename": "genre_Tag",
+    "isFeaturedTag": false,
+    "isVisibleTag": false,
+    "slug": "roots",
+    "title": "Roots"
+   }
+  ],
+  "id": "2337647",
   "isRebroadcast": false,
+  "originalEpisode": [],
   "parentShow": [
    {
     "__typename": "show_show_Entry",
@@ -56,46 +79,50 @@
       "slug": "uk"
      }
     ],
-    "defaultEpisodeImage": [
-     {
-      "__typename": "media_Asset",
-      "filename": "Supa-D.jpg",
-      "focalPoint": [
-       0.5,
-       0.5
-      ],
-      "hasFocalPoint": false,
-      "height": 852,
-      "width": 852
-     }
-    ],
-    "extract": null,
+    "defaultEpisodeImage": [],
+    "extract": "Techno focused, Tasha supplies her brand of solid grooves inspired by the bass of the UK, alongside 4x4 Techno forms born in Berlin and Detroit. The freshest cuts mixed in with some old gems and other styles in between.",
     "featuredImage": [
      {
       "__typename": "media_Asset",
-      "filename": "Supa-D.jpg",
+      "filename": "Webite-Episode-_No-Text-Overlayed_-Square_2023-03-15-162118_zwyu.png",
       "focalPoint": [
        0.5,
        0.5
       ],
       "hasFocalPoint": false,
-      "height": 852,
-      "width": 852
+      "height": 1600,
+      "width": 1600
      }
     ],
-    "genreTag": [],
-    "id": "718890",
+    "genreTag": [
+     {
+      "__typename": "genre_Tag",
+      "slug": "techno",
+      "title": "Techno"
+     },
+     {
+      "__typename": "genre_Tag",
+      "slug": "electronic",
+      "title": "Electronic"
+     },
+     {
+      "__typename": "genre_Tag",
+      "slug": "house",
+      "title": "House"
+     }
+    ],
+    "id": "11946",
     "showStatus": "highlighted",
-    "slug": "supa-d",
-    "title": "Supa D",
-    "url": "https://admin.rinse.fm/shows/supa-d"
+    "slug": "tasha",
+    "title": "Tasha",
+    "url": "https://admin.rinse.fm/shows/tasha"
    }
   ],
-  "slug": "supa-d-30-12-2022-1500",
+  "slug": "tasha-01-01-2027-0900",
   "subtitle": null,
-  "title": "Supa D - 31/12/2022 - 15:00",
+  "title": "Tasha - 01/01/2027 - 09:00",
   "youtubeStreamUrl": null
  },
- "image": "https://image.rinse.fm/_/Supa-D.jpg",
+ "image": "https://image.rinse.fm/_/9f3c4a22-a60e-4547-a14e-a2d1379058dd.jpeg",
  "image_found_at": ".featuredImage.filename"
 }

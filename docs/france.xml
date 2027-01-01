@@ -12,6 +12,36 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/france.jpg?v=423662cb</url><title>Rinse France</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/france.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Mariad - 01/01/2027 - 19:00</title>
+<description>Rinse France, broadcast 01 Jan 2027 19:00</description>
+<enclosure url="https://replay.rinse.fm/france/MARIAD010127(320).mp3" length="142839344" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-142839344</guid>
+<pubDate>Fri, 01 Jan 2027 19:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/mariad1.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>LA CREOLE - 01/01/2027 - 17:00</title>
+<description>Rinse France, broadcast 01 Jan 2027 17:00. Shatta, dennery segment, Bouyon</description>
+<enclosure url="https://replay.rinse.fm/france/LACREOLEinviteSylvere010126(VBR).mp3" length="141464628" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-141464628</guid>
+<pubDate>Fri, 01 Jan 2027 17:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/32A7408-V2-Fanny-Viguier.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Underground Explorer Radioshow - 01/01/2027 - 14:00</title>
+<description>Rinse France, broadcast 01 Jan 2027 14:00. Hip-Hop, Rap, Oldskool</description>
+<enclosure url="https://replay.rinse.fm/france/FAB_UEBestof2026(VBR).mp3" length="102874373" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-102874373</guid>
+<pubDate>Fri, 01 Jan 2027 14:00:00 +0000</pubDate>
+<itunes:author>Rinse France</itunes:author>
+<itunes:duration>3600</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/IMG_2517-Underground-Explorer_2026-12-18-154540_fwvi.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>ASIAN CORE - 30/12/2026 - 16:00</title>
 <description>Rinse France, broadcast 30 Dec 2026 16:00</description>
 <enclosure url="https://replay.rinse.fm/france/ASIANCORE301226(VBR).mp3" length="125154451" type="audio/mpeg"/>
@@ -2973,36 +3003,6 @@
 <itunes:author>Rinse France</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/Nyege-Glowy-Po%CC%88-Beda.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>LE MOM - 20/10/2026 - 18:00</title>
-<description>Rinse France, broadcast 20 Oct 2026 18:00. Electronic, Bass, Multigenre</description>
-<enclosure url="https://replay.rinse.fm/france/LEMOM201026(VBR).mp3" length="137491802" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-137491802</guid>
-<pubDate>Tue, 20 Oct 2026 18:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/LE-MOM-10_2026-LE-MOM.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Rinse France Guest Show - 20/10/2026 - 16:00</title>
-<description>Rinse France, broadcast 20 Oct 2026 16:00. House, Dub, Electronic</description>
-<enclosure url="https://replay.rinse.fm/france/Illi(320).mp3" length="149683779" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-149683779</guid>
-<pubDate>Tue, 20 Oct 2026 16:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>3600</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/illi-19_10-liam-binks.JPG?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Charlie 3000 - 20/10/2026 - 14:00</title>
-<description>Rinse France, broadcast 20 Oct 2026 14:00. Ambient, Experimental, Breakbeat</description>
-<enclosure url="https://replay.rinse.fm/france/Charlie3000201026(VBR).mp3" length="204910086" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-204910086</guid>
-<pubDate>Tue, 20 Oct 2026 14:00:00 +0100</pubDate>
-<itunes:author>Rinse France</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Charlie-3000-octobre-2026-Charlotte-Calamel-Duprey.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

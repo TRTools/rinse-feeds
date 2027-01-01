@@ -1,6 +1,6 @@
 {
  "france": {
-  "count": 20,
+  "count": 18,
   "sample_fields": {
    "channel": [
     {
@@ -26,10 +26,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/france/ASIANCORE301226(VBR).mp3"
+  "sample_url": "https://replay.rinse.fm/france/MARIAD010127(320).mp3"
  },
  "kool": {
-  "count": 60,
+  "count": 62,
   "sample_fields": {
    "channel": [
     {
@@ -55,10 +55,10 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/kool/Sweetpea031226.mp3"
+  "sample_url": "https://replay.rinse.fm/kool/Millz131226.mp3"
  },
  "swu": {
-  "count": 51,
+  "count": 54,
   "sample_fields": {
    "channel": [
     {
@@ -84,7 +84,7 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/swu/MESSIEB2BRedlight250525.mp3"
+  "sample_url": "https://replay.rinse.fm/swu/NeffaTb2bPlastician25052025.mp3"
  },
  "uk": {
   "count": 67,
@@ -113,6 +113,6 @@
     }
    ]
   },
-  "sample_url": "https://replay.rinse.fm/uk/SupaD311222.mp3"
+  "sample_url": "https://replay.rinse.fm/uk/Tasha010127.mp3"
  }
 }

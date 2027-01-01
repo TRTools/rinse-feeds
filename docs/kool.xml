@@ -12,6 +12,26 @@
 <image><url>https://TRTools.github.io/rinse-feeds/covers/kool.jpg?v=33b207a6</url><title>Kool FM</title><link>https://www.rinse.fm</link></image>
 <atom:link href="https://TRTools.github.io/rinse-feeds/kool.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Zar - 01/01/2027 - 23:00</title>
+<description>Kool FM, broadcast 01 Jan 2027 23:00. Garage, broken beats, drum n bass</description>
+<enclosure url="https://replay.rinse.fm/kool/Zar091026.mp3" length="288460558" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288460558</guid>
+<pubDate>Fri, 01 Jan 2027 23:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/2026_Zar_IndiaShan_Artist_LeonieBalloni_SIN04977.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
+<title>Sweetpea - 01/01/2027 - 07:00</title>
+<description>Kool FM, broadcast 01 Jan 2027 07:00. Jungle, Drum &amp; Bass</description>
+<enclosure url="https://replay.rinse.fm/kool/Sweetpea080326.mp3" length="288790066" type="audio/mpeg"/>
+<guid isPermaLink="false">rinse-size-288790066</guid>
+<pubDate>Fri, 01 Jan 2027 07:00:00 +0000</pubDate>
+<itunes:author>Kool FM</itunes:author>
+<itunes:duration>7200</itunes:duration>
+<itunes:image href="https://image.rinse.fm/_/IMG_3045-Sweetpea.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
+</item>
+<item>
 <title>Eksman Presents Next Hype - 30/12/2026 - 21:00</title>
 <description>Kool FM, broadcast 30 Dec 2026 21:00</description>
 <enclosure url="https://replay.rinse.fm/kool/Eksman151026.mp3" length="143542657" type="audio/mpeg"/>
@@ -2989,26 +3009,6 @@
 <itunes:author>Kool FM</itunes:author>
 <itunes:duration>3600</itunes:duration>
 <itunes:image href="https://image.rinse.fm/_/IMG_6781-2-Emma-Bluck.jpg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>AMA - 06/03/2025 - 15:00</title>
-<description>Kool FM, broadcast 11 Oct 2026 15:00. Jungle, Liquid</description>
-<enclosure url="https://replay.rinse.fm/kool/AMA060325.mp3" length="288247159" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288247159</guid>
-<pubDate>Sun, 11 Oct 2026 15:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/Ama14-Ama_2025-03-05-201309_ufag.jpeg?w=1400&amp;h=1400&amp;fit=crop"/>
-</item>
-<item>
-<title>Devious D - 11/10/2026 - 14:00</title>
-<description>Kool FM, broadcast 11 Oct 2026 14:00. Jungle, Drum &amp; Bass, Oldskool</description>
-<enclosure url="https://replay.rinse.fm/kool/DeviousD111026.mp3" length="288158595" type="audio/mpeg"/>
-<guid isPermaLink="false">rinse-size-288158595</guid>
-<pubDate>Sun, 11 Oct 2026 14:00:00 +0100</pubDate>
-<itunes:author>Kool FM</itunes:author>
-<itunes:duration>7200</itunes:duration>
-<itunes:image href="https://image.rinse.fm/_/exec-14233ec0-adaf-4ad5-b714-ccc191c5f58d-Adrian-Davis.png?w=1400&amp;h=1400&amp;fit=crop"/>
 </item>
 </channel>
 </rss>

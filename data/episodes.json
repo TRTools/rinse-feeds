@@ -2364,6 +2364,19 @@
   "size": null,
   "title": "Élise Massoni - 09/07/2026 - 20:00"
  },
+ "https://replay.rinse.fm/france/FAB_UEBestof2026(VBR).mp3": {
+  "channel": "france",
+  "date": "2027-01-01T14:00:00+00:00",
+  "genres": [
+   "Hip-Hop",
+   "Rap",
+   "Oldskool"
+  ],
+  "image": "https://image.rinse.fm/_/IMG_2517-Underground-Explorer_2026-12-18-154540_fwvi.jpg",
+  "minutes": 60,
+  "size": 102874373,
+  "title": "Underground Explorer Radioshow - 01/01/2027 - 14:00"
+ },
  "https://replay.rinse.fm/france/FEADZ231226(320).mp3": {
   "channel": "france",
   "date": "2026-12-23T18:00:00+00:00",
@@ -3912,6 +3925,19 @@
   "size": 143656006,
   "title": "LA CREOLE - 04/09/2026 - 17:00"
  },
+ "https://replay.rinse.fm/france/LACREOLEinviteSylvere010126(VBR).mp3": {
+  "channel": "france",
+  "date": "2027-01-01T17:00:00+00:00",
+  "genres": [
+   "Shatta",
+   "dennery segment",
+   "Bouyon"
+  ],
+  "image": "https://image.rinse.fm/_/32A7408-V2-Fanny-Viguier.jpg",
+  "minutes": 60,
+  "size": 141464628,
+  "title": "LA CREOLE - 01/01/2027 - 17:00"
+ },
  "https://replay.rinse.fm/france/LAHORDE290626(VBR).mp3": {
   "channel": "france",
   "date": "2026-06-29T10:00:00+01:00",
@@ -4925,6 +4951,15 @@
   "minutes": 60,
   "size": 143881714,
   "title": "MABOUL BASMATI - 17/09/2026 - 14:00"
+ },
+ "https://replay.rinse.fm/france/MARIAD010127(320).mp3": {
+  "channel": "france",
+  "date": "2027-01-01T19:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/mariad1.jpg",
+  "minutes": 60,
+  "size": 142839344,
+  "title": "Mariad - 01/01/2027 - 19:00"
  },
  "https://replay.rinse.fm/france/MARIAD041226(VBR).mp3": {
   "channel": "france",
@@ -18268,6 +18303,18 @@
   "size": 288606868,
   "title": "Sweetpea - 06/08/2026 - 19:00"
  },
+ "https://replay.rinse.fm/kool/Sweetpea080326.mp3": {
+  "channel": "kool",
+  "date": "2027-01-01T07:00:00+00:00",
+  "genres": [
+   "Jungle",
+   "Drum & Bass"
+  ],
+  "image": "https://image.rinse.fm/_/IMG_3045-Sweetpea.jpeg",
+  "minutes": 120,
+  "size": 288790066,
+  "title": "Sweetpea - 01/01/2027 - 07:00"
+ },
  "https://replay.rinse.fm/kool/SweetpeaTX031226.mp3": {
   "channel": "kool",
   "date": "2026-12-03T19:00:00+00:00",
@@ -19049,6 +19096,19 @@
   "minutes": 120,
   "size": 265282645,
   "title": "Young Head - 11/10/2026 - 12:00"
+ },
+ "https://replay.rinse.fm/kool/Zar091026.mp3": {
+  "channel": "kool",
+  "date": "2027-01-01T23:00:00+00:00",
+  "genres": [
+   "Garage",
+   "broken beats",
+   "drum n bass"
+  ],
+  "image": "https://image.rinse.fm/_/2026_Zar_IndiaShan_Artist_LeonieBalloni_SIN04977.jpg",
+  "minutes": 120,
+  "size": 288460558,
+  "title": "Zar - 01/01/2027 - 23:00"
  },
  "https://replay.rinse.fm/kool/Zar100726.mp3": {
   "channel": "kool",
@@ -21287,6 +21347,19 @@
   "size": 288009996,
   "title": "Born On Road - 09/10/2026 - 01:00"
  },
+ "https://replay.rinse.fm/swu/Brakery250525.mp3": {
+  "channel": "swu",
+  "date": "2027-01-01T08:00:00+00:00",
+  "genres": [
+   "World",
+   "Jazz",
+   "Soul"
+  ],
+  "image": "https://image.rinse.fm/_/Brakery.png",
+  "minutes": 60,
+  "size": 216010206,
+  "title": "Brakery - 01/01/2027 - 08:00"
+ },
  "https://replay.rinse.fm/swu/Breakage_XMAS211226.mp3": {
   "channel": "swu",
   "date": "2026-12-21T20:00:00+00:00",
@@ -21849,6 +21922,19 @@
   "minutes": 120,
   "size": 288010219,
   "title": "Club Djembe - 20/09/2026 - 12:00"
+ },
+ "https://replay.rinse.fm/swu/Conducta240525.mp3": {
+  "channel": "swu",
+  "date": "2027-01-01T13:00:00+00:00",
+  "genres": [
+   "Garage",
+   "House",
+   "Bass"
+  ],
+  "image": "https://image.rinse.fm/_/Kiwi-Records-January-2023_Conducta_2-2.jpg",
+  "minutes": 60,
+  "size": 144010852,
+  "title": "CONDUCTA - 01/01/2027 - 13:00"
  },
  "https://replay.rinse.fm/swu/CongoIain_FIX271226.mp3": {
   "channel": "swu",
@@ -22994,6 +23080,15 @@
   "minutes": 120,
   "size": 288000305,
   "title": "EM + STAV - 08/12/2026 - 21:00"
+ },
+ "https://replay.rinse.fm/swu/Eich150524.mp3": {
+  "channel": "swu",
+  "date": "2027-01-01T19:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Webite-Episode-_No-Text-Overlayed_-Square_2022-06-12-194708_uktf.png",
+  "minutes": 60,
+  "size": 142685172,
+  "title": "Eich - 01/01/2027 - 23:00"
  },
  "https://replay.rinse.fm/swu/ElderIsland251126.mp3": {
   "channel": "swu",
@@ -24832,6 +24927,15 @@
   "size": 144022761,
   "title": "SWU Christmas Specials - 22/12/2026 - 18:00"
  },
+ "https://replay.rinse.fm/swu/FonzoB2BYemz250524.mp3": {
+  "channel": "swu",
+  "date": "2027-01-01T15:30:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/FONZOYEMZ.png",
+  "minutes": 90,
+  "size": 115760470,
+  "title": "Fonzo - 01/01/2027 - 15:30"
+ },
  "https://replay.rinse.fm/swu/FoundationAudio021126.mp3": {
   "channel": "swu",
   "date": "2026-11-02T22:00:00+00:00",
@@ -26309,6 +26413,15 @@
   "size": 288009916,
   "title": "Ishmael Ensemble - 28/09/2026 - 14:00"
  },
+ "https://replay.rinse.fm/swu/IzcoReeko260524.mp3": {
+  "channel": "swu",
+  "date": "2027-01-01T12:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/IZCOREEK0.png",
+  "minutes": 60,
+  "size": 152453258,
+  "title": "IZCO - 01/01/2027 - 12:00"
+ },
  "https://replay.rinse.fm/swu/Iziein010826.mp3": {
   "channel": "swu",
   "date": "2026-08-01T10:00:00+01:00",
@@ -27454,6 +27567,19 @@
   "minutes": 60,
   "size": 144010692,
   "title": "LMajor - 08/08/2026 - 05:00"
+ },
+ "https://replay.rinse.fm/swu/LSTDGhostPhone290923.mp3": {
+  "channel": "swu",
+  "date": "2027-01-01T10:30:00+00:00",
+  "genres": [
+   "Garage",
+   "Funky",
+   "Hip-Hop"
+  ],
+  "image": "https://image.rinse.fm/_/Ghost-Phone-logo-3-Feb-2023.jpeg",
+  "minutes": 90,
+  "size": 213950969,
+  "title": "Ghost Phone - 01/01/2027 - 10:30"
  },
  "https://replay.rinse.fm/swu/LSTDNotion300923mp3.mp3": {
   "channel": "swu",
@@ -28603,6 +28729,19 @@
   "size": 144009483,
   "title": "Mornings with... - 23/09/2025 - 09:00"
  },
+ "https://replay.rinse.fm/swu/MyNuLeng&DreadMCLSTD2230923.mp3": {
+  "channel": "swu",
+  "date": "2027-01-01T19:30:00+00:00",
+  "genres": [
+   "Breakbeat",
+   "Bass",
+   "Drum & Bass"
+  ],
+  "image": "https://image.rinse.fm/_/My-Nu-Leng-2-June-23.jpg",
+  "minutes": 90,
+  "size": 212666940,
+  "title": "My Nu Leng - 01/01/2027 - 19:30"
+ },
  "https://replay.rinse.fm/swu/MysticState161126.mp3": {
   "channel": "swu",
   "date": "2026-11-16T19:00:00+00:00",
@@ -28724,6 +28863,15 @@
   "minutes": 60,
   "size": 144011736,
   "title": "Rodney - 03/09/2026 - 12:00"
+ },
+ "https://replay.rinse.fm/swu/NalaBrown260524.mp3": {
+  "channel": "swu",
+  "date": "2027-01-01T17:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Nala-Brown-October-2023.jpeg",
+  "minutes": 60,
+  "size": 143990622,
+  "title": "Nala Brown - 01/01/2027 - 22:00"
  },
  "https://replay.rinse.fm/swu/Nectax151026.mp3": {
   "channel": "swu",
@@ -28854,6 +29002,15 @@
   "minutes": 120,
   "size": 288010164,
   "title": "Nicky Blackmarket - 06/11/2026 - 14:00"
+ },
+ "https://replay.rinse.fm/swu/NikkiNair250524.mp3": {
+  "channel": "swu",
+  "date": "2027-01-01T07:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/NIKKINAIR.png",
+  "minutes": 60,
+  "size": 146005264,
+  "title": "Nikki Nair - 01/01/2027 - 07:00"
  },
  "https://replay.rinse.fm/swu/NoNation100726.mp3": {
   "channel": "swu",
@@ -30398,6 +30555,19 @@
   "minutes": 120,
   "size": 288010167,
   "title": "Roo - 01/09/2026 - 05:00"
+ },
+ "https://replay.rinse.fm/swu/Roo240525.mp3": {
+  "channel": "swu",
+  "date": "2027-01-01T09:00:00+00:00",
+  "genres": [
+   "House",
+   "Broken Beat",
+   "Old Skool"
+  ],
+  "image": "https://image.rinse.fm/_/FB_IMG_1644416271761-Rachael-Finch_2025-05-26-153243_okha.jpg",
+  "minutes": 60,
+  "size": 216010577,
+  "title": "Roo - 01/01/2027 - 09:00"
  },
  "https://replay.rinse.fm/swu/RooPresentsMissMash111224.mp3": {
   "channel": "swu",
@@ -36913,7 +37083,7 @@
    "Rock",
    "Electronic"
   ],
-  "image": "https://image.rinse.fm/_/Charles-Green-July-2026.jpg",
+  "image": "https://image.rinse.fm/_/IMG_3546.jpeg",
   "minutes": 120,
   "size": 289286869,
   "title": "Charles Green - 22/08/2026 - 10:00"
@@ -46965,6 +47135,17 @@
   "size": 285893986,
   "title": "Silva Bumpa - 10/03/2026 - 20:00"
  },
+ "https://replay.rinse.fm/uk/SilvaBumpa140426.mp3": {
+  "channel": "uk",
+  "date": "2027-01-01T18:00:00+00:00",
+  "genres": [
+   "Garage"
+  ],
+  "image": "https://image.rinse.fm/_/IMG_7743-Harry-Eagle.jpg",
+  "minutes": 120,
+  "size": 286458616,
+  "title": "Silva Bumpa - 01/01/2027 - 18:00"
+ },
  "https://replay.rinse.fm/uk/SilvaBumpa261225_.mp3": {
   "channel": "uk",
   "date": "2026-12-26T18:00:00+00:00",
@@ -47131,6 +47312,18 @@
   "minutes": 60,
   "size": 144590701,
   "title": "Steel City Dance Discs - 15/10/2026 - 22:00"
+ },
+ "https://replay.rinse.fm/uk/SteelCityDanceDiscs151026_.mp3": {
+  "channel": "uk",
+  "date": "2027-01-01T22:00:00+00:00",
+  "genres": [
+   "Electronic",
+   "Jungle"
+  ],
+  "image": "https://image.rinse.fm/_/WhatsApp-Image-2026-10-05-at-18.01.16-Sebastian-Swanborough.jpeg",
+  "minutes": 60,
+  "size": 155965508,
+  "title": "Steel City Dance Discs - 01/01/2027 - 22:00"
  },
  "https://replay.rinse.fm/uk/SteelCityDanceDiscs160726.mp3": {
   "channel": "uk",
@@ -47681,6 +47874,19 @@
   "minutes": 120,
   "size": 287505947,
   "title": "Taiki Nulight - 26/11/2025 - 20:00"
+ },
+ "https://replay.rinse.fm/uk/Tasha010127.mp3": {
+  "channel": "uk",
+  "date": "2027-01-01T09:00:00+00:00",
+  "genres": [
+   "Dub",
+   "Reggae",
+   "Roots"
+  ],
+  "image": "https://image.rinse.fm/_/9f3c4a22-a60e-4547-a14e-a2d1379058dd.jpeg",
+  "minutes": 120,
+  "size": 288082374,
+  "title": "Tasha - 01/01/2027 - 09:00"
  },
  "https://replay.rinse.fm/uk/Tasha160625.mp3": {
   "channel": "uk",
@@ -48796,6 +49002,15 @@
   "minutes": 180,
   "size": 417879693,
   "title": "Uncle Dugs - 24/07/2026 - 11:00"
+ },
+ "https://replay.rinse.fm/uk/UncleDugs2440426.mp3": {
+  "channel": "uk",
+  "date": "2027-01-01T11:00:00+00:00",
+  "genres": [],
+  "image": "https://image.rinse.fm/_/Uncle-Dugs-with-Frankie-Bones-Website-Photo.png",
+  "minutes": 180,
+  "size": 432217309,
+  "title": "Uncle Dugs - 01/01/2027 - 11:00"
  },
  "https://replay.rinse.fm/uk/UncleDugs250926.mp3": {
   "channel": "uk",
